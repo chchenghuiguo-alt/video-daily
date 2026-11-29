@@ -1,0 +1,55 @@
+{
+  "schema_version": 2,
+  "id": "002",
+  "date": "2026-11-29",
+  "title": "蚂蚁灵波开源 LingBot-Navi：会“记路”的机器人导航模型，同时发布 LingBot-Map 2.0",
+  "summary": "@TheHumanoidHub（启用账号）11 月 28 日 17:00（UTC+8）发约 2 分 37 秒 1080p 横屏演示：蚂蚁集团旗下具身智能公司蚂蚁灵波（Robbyant，@robbyant_brain）开源导航模型 LingBot-Navi，特点是跨任务保留空间记忆——机器人之前看过、记住的房间，下次任务可以直接导航过去，不用重新搜索；在熟悉环境里干得越多，找目标越快。它与 LingBot-Map 2.0 前后脚发布：Map 2.0 负责建立并修正空间记忆（流式 3D 重建），Navi 用这份记忆找目标、导航。Navi 的模型权重和推理代码已开源。片中是人形机器人在办公楼大堂、电梯间执行多段任务，并叠加 3D 地图画面。",
+  "category": "具身智能/导航模型/开源",
+  "company": "蚂蚁灵波 Robbyant（蚂蚁集团）",
+  "source": "X：@TheHumanoidHub（启用聚合号；视频疑为蚂蚁灵波官方素材）",
+  "source_url": "https://x.com/TheHumanoidHub/status/2126602239439466924",
+  "published_at": "2026-11-28T17:00:58+08:00",
+  "collected_at": "2026-11-29T08:52:37+08:00",
+  "engagement": {
+    "likes": 91,
+    "reposts": 8,
+    "replies": 16,
+    "views": 7918
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "发布日期：多个帖子说 11 月 26 日或 27 日开源，口播只说“本周”",
+    "多帖转述 LingBot-Map 2.0 在 5.2 公里城市路线上平均轨迹误差从 31.12 米降到 4.72 米，是公司自报数字，未独立核实",
+    "视频里的机器人型号未标明"
+  ],
+  "credit": "来源：X @TheHumanoidHub",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 608,
+      "codec": "h264",
+      "fps": 25.0,
+      "has_audio": true,
+      "duration": 157.4,
+      "transcoded": true,
+      "bytes": 26341297,
+      "sha256": "ca283da1c9793a7ddbbdd4c5994730b4b525f005b959ecd07f79958d2c6415f1",
+      "orig_name": "002_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 676,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 66076,
+      "sha256": "e4931dc4d18dac9838388ec6078479fc541b8cee9c1be0b56d95b4aa57e7dd43",
+      "orig_name": "002_1_thumb.jpg"
+    }
+  ]
+}

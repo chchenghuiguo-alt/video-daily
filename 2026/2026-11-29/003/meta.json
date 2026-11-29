@@ -1,0 +1,51 @@
+{
+  "schema_version": 2,
+  "id": "003",
+  "date": "2026-11-29",
+  "title": "Figure 新专利申请曝光：背上“机器人手臂背包”，人干活就能给人形机器人采数据",
+  "summary": "@TheHumanoidHub（启用账号）11 月 28 日 18:06（UTC+8）发帖称 Figure 提交了一项专利申请（公开号 US 2026/0364774 A1）：一套可穿戴装置，人背上带仿机器人手臂的背架、戴上带传感器的手套，正常干活就能把动作记录下来教机器人，也可以实时遥控机器人。帖子列出的要点：不需要动捕棚、外部相机或线缆；手臂用和机器人相同的传感器，动作几乎可以直接映射为机器人控制；手套有触觉反馈；分无电机的被动版和能“顶回来”让人感受机器人受力的电机版；还有 AI“离合”预测人的停顿并冻结机器人，避免照抄人的小动作。附两张专利图（含头显、背架、双臂和手套）。帖子 24 小时内约 240 赞、1.9 万浏览。",
+  "category": "人形机器人/数据采集/专利",
+  "company": "Figure AI",
+  "source": "X：@TheHumanoidHub（启用聚合号，转述专利文件）",
+  "source_url": "https://x.com/TheHumanoidHub/status/2126618653827412236",
+  "published_at": "2026-11-28T18:06:12+08:00",
+  "collected_at": "2026-11-29T08:52:37+08:00",
+  "engagement": {
+    "likes": 239,
+    "reposts": 29,
+    "replies": 23,
+    "views": 18728
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "专利公开号和各项功能描述来自 @TheHumanoidHub 转述，未查到专利原文；Figure 官方没有发帖",
+    "专利申请不代表产品已在用，口播用“专利申请显示”"
+  ],
+  "credit": "来源：X @TheHumanoidHub",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 539,
+      "h": 536,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 55021,
+      "sha256": "7836eb9cc20e7b633ac7baa858bb420766fdc00b1c82569b7b1853cb6d05d9e9",
+      "orig_name": "003_1.jpg"
+    },
+    {
+      "file": "images/02.jpg",
+      "type": "image",
+      "w": 836,
+      "h": 846,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 100954,
+      "sha256": "0ec3cf5804802116244d5bde6c195f85d75e9073218b90ff4f8fff4b24e1c295",
+      "orig_name": "003_2.jpg"
+    }
+  ]
+}

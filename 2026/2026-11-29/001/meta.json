@@ -1,0 +1,55 @@
+{
+  "schema_version": 2,
+  "id": "001",
+  "date": "2026-11-29",
+  "title": "加速进化 Booster T2 新演示：SuperMimic 仿真训练，10 分钟部署到真机，空翻加三段舞",
+  "summary": "加速进化（Booster Robotics，@boosterobotics）11 月 28 日 16:42（UTC+8）发布约 2 分 44 秒 4K 横屏视频，标题“Next-Level Sim2Real”：用 SuperMimic 训练动作，再部署到 Booster T2 上“只需 10 分钟”。片中左右分屏对比“SuperMimic 仿真训练”和“10 分钟后真机部署”，展示四个新动作：前空翻（Front Flip）、查尔斯顿舞（Charleston Dance）、醉步舞（Drunk Dance）等。官方配文称这套流程让动作开发从仿真到真机更快更高效。另据 @ZimingLiu11 11 月 27 日帖，SuperMimic 是 @qiayuanliao、@pabbeel（启用账号）等人的工作，他所在的 MetaCircle 改了架构后把训练从 3 小时压到 26.6 分钟（“SuperMimic Speedrun”）。",
+  "category": "人形机器人/仿真到真机",
+  "company": "加速进化 Booster Robotics",
+  "source": "X：@boosterobotics（官方，第一手）；背景 @ZimingLiu11",
+  "source_url": "https://x.com/boosterobotics/status/2126597481463222640",
+  "published_at": "2026-11-28T16:42:04+08:00",
+  "collected_at": "2026-11-29T08:52:37+08:00",
+  "engagement": {
+    "likes": 85,
+    "reposts": 8,
+    "replies": 1,
+    "views": 2782
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "“10 分钟部署到真机”是厂商说法；第三方解读指这是训练好后上机的时间，不等于从零训练只要 10 分钟，口播用“官方称”",
+    "SuperMimic 的作者/出处以 @ZimingLiu11 帖子为准，Booster 官方配文没写作者",
+    "有转述号称训练只需一张 RTX 4090D（@clankrmedia），官方配文未写，不要用"
+  ],
+  "credit": "来源：X @boosterobotics",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 608,
+      "codec": "h264",
+      "fps": 25.0,
+      "has_audio": true,
+      "duration": 164.18,
+      "transcoded": true,
+      "bytes": 21437805,
+      "sha256": "ccb1e350292ad035874492e8d46252498eae3bdaafee22bf69777f1c18cfe1ef",
+      "orig_name": "001_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 676,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 32547,
+      "sha256": "054f1ea7ded6a87ee605cf6983f23abde527cf4ace06debe8a14ee33a32a8244",
+      "orig_name": "001_1_thumb.jpg"
+    }
+  ]
+}

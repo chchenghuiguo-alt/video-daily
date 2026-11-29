@@ -1,0 +1,55 @@
+{
+  "schema_version": 2,
+  "id": "005",
+  "date": "2026-11-29",
+  "title": "人形机器人在阿布扎比跳阿联酋传统 Al Ayyalah 棍舞",
+  "summary": "RT 视频号 @RT_Visual_on_X 11 月 28 日 14:29（UTC+8）发约 43 秒竖屏视频，配文“AI 驱动的机器人在阿布扎比加入阿联酋传统 Al Ayyalah 棍舞”。画面中两台白黑配色的人形机器人和穿白袍的当地人一起排队、挥手、做舞步，最后单膝跪地，周围人群围观拍摄。@spaceandtech_ 转发时称机器人是智元（AGIBOT）A3。",
+  "category": "人形机器人/文化表演",
+  "company": "智元 AGIBOT（据转述）",
+  "source": "X：@RT_Visual_on_X（媒体视频号，来源网络）；机型说法来自 @spaceandtech_",
+  "source_url": "https://x.com/RT_Visual_on_X/status/2126564153930207328",
+  "published_at": "2026-11-28T14:29:38+08:00",
+  "collected_at": "2026-11-29T08:52:37+08:00",
+  "engagement": {
+    "likes": 34,
+    "reposts": 7,
+    "replies": 10,
+    "views": 8053
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "机型是智元 A3 只是 @spaceandtech_ 的说法，RT 原帖没写品牌",
+    "具体活动名称、时间、地点（阿布扎比哪里）未核实",
+    "动作是自主还是遥控/预编程不清楚，口播不要说“自主跳舞”"
+  ],
+  "credit": "来源：X @RT_Visual_on_X",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 720,
+      "h": 976,
+      "codec": "h264",
+      "fps": 24.0,
+      "has_audio": true,
+      "duration": 43.28,
+      "transcoded": true,
+      "bytes": 9789245,
+      "sha256": "869934484135c7b6863f593d3c395250c9a4bea6a61ac346b529c551a80f6984",
+      "orig_name": "005_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 720,
+      "h": 976,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 73058,
+      "sha256": "d5640c780e94180c450f01634c25e9d8fd077a01c34d9097d40bcbf77d7b8b67",
+      "orig_name": "005_1_thumb.jpg"
+    }
+  ]
+}

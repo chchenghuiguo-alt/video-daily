@@ -1,0 +1,70 @@
+{
+  "schema_version": 2,
+  "date": "2026-11-29",
+  "timezone": "Asia/Singapore",
+  "episode": 1,
+  "status": "pending",
+  "selection": "unknown",
+  "items": [
+    {
+      "id": "001",
+      "title": "加速进化 Booster T2 新演示：SuperMimic 仿真训练，10 分钟部署到真机，空翻加三段舞",
+      "selected": null,
+      "bytes": 21470352,
+      "has_video": true,
+      "duration": 164.18
+    },
+    {
+      "id": "002",
+      "title": "蚂蚁灵波开源 LingBot-Navi：会“记路”的机器人导航模型，同时发布 LingBot-Map 2.0",
+      "selected": null,
+      "bytes": 26407373,
+      "has_video": true,
+      "duration": 157.4
+    },
+    {
+      "id": "003",
+      "title": "Figure 新专利申请曝光：背上“机器人手臂背包”，人干活就能给人形机器人采数据",
+      "selected": null,
+      "bytes": 155975,
+      "has_video": false,
+      "duration": null
+    },
+    {
+      "id": "004",
+      "title": "以色列 Tevel “飞行机器人”在意大利果园摘苹果：系绳无人机识别成熟果实、吸住摘下",
+      "selected": null,
+      "bytes": 13294929,
+      "has_video": true,
+      "duration": 51.9
+    },
+    {
+      "id": "005",
+      "title": "人形机器人在阿布扎比跳阿联酋传统 Al Ayyalah 棍舞",
+      "selected": null,
+      "bytes": 9862303,
+      "has_video": true,
+      "duration": 43.28
+    },
+    {
+      "id": "006",
+      "title": "两台宇树 G1 组队打乒乓球双打：PingpongDuo 让人形机器人轮流击球对战真人",
+      "selected": null,
+      "bytes": 5570229,
+      "has_video": true,
+      "duration": 42.8
+    },
+    {
+      "id": "007",
+      "title": "新华社探访天津人形机器人测试车间：出厂前要过拳击擂台、老化工位、行走跑道几道关",
+      "selected": null,
+      "bytes": 13651201,
+      "has_video": true,
+      "duration": 123.72
+    }
+  ],
+  "order": [],
+  "total_bytes": 90412362,
+  "updated_at": "2026-11-29T08:52:37+08:00",
+  "notes": "用户尚未选择条目：上传了当天收集的全部条目，selected=null，order 为空。"
+}
