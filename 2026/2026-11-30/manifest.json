@@ -1,0 +1,62 @@
+{
+  "schema_version": 2,
+  "date": "2026-11-30",
+  "timezone": "Asia/Singapore",
+  "episode": 1,
+  "status": "pending",
+  "selection": "unknown",
+  "items": [
+    {
+      "id": "001",
+      "title": "特斯拉 Optimus 突然现身横滨 X Takeover Japan 舞台，把白色袋子递给工作人员",
+      "selected": null,
+      "bytes": 2642051,
+      "has_video": true,
+      "duration": 17.09
+    },
+    {
+      "id": "002",
+      "title": "路透社：三星首款人形机器人原型已向董事会演示，计划 2027 年 1 月 CES 亮相",
+      "selected": null,
+      "bytes": 224601,
+      "has_video": false,
+      "duration": null
+    },
+    {
+      "id": "003",
+      "title": "NablaMimic：可微分仿真训练人形机器人动作跟踪，1.2 分钟追上 PPO 6 小时的效果",
+      "selected": null,
+      "bytes": 6479178,
+      "has_video": true,
+      "duration": 44.39
+    },
+    {
+      "id": "004",
+      "title": "Bastian Solutions 卸车机器人：自己开进货柜车厢，从地上抓箱子卸货",
+      "selected": null,
+      "bytes": 3704944,
+      "has_video": true,
+      "duration": 23.15
+    },
+    {
+      "id": "005",
+      "title": "代尔夫特理工 SkyDreamer：在世界模型里学会飞，竞速无人机直接“像素进、电机指令出”",
+      "selected": null,
+      "bytes": 12101323,
+      "has_video": true,
+      "duration": 62.11
+    },
+    {
+      "id": "006",
+      "title": "ETH 苏黎世 HEAP 自主挖掘机砌干石墙：65 米长、6 米高，900 多块石头",
+      "selected": null,
+      "bytes": 4984294,
+      "has_video": true,
+      "duration": 17.6
+    }
+  ],
+  "order": [],
+  "total_bytes": 30136391,
+  "updated_at": "2026-11-30T09:00:27+08:00",
+  "notes": "用户尚未选择条目：上传了当天收集的全部条目，selected=null，order 为空。"
+}

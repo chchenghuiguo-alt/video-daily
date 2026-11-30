@@ -1,0 +1,53 @@
+{
+  "schema_version": 2,
+  "id": "005",
+  "date": "2026-11-30",
+  "title": "代尔夫特理工 SkyDreamer：在世界模型里学会飞，竞速无人机直接“像素进、电机指令出”",
+  "summary": "@IlirAliu_（启用账号）11 月 29 日 22:01（UTC+8）发约 62 秒横屏视频（注明“视频：TU Delft”）：荷兰代尔夫特理工大学的 SkyDreamer 竞速无人机不用传统的感知-估计-控制分层，摄像头画面直接输入，输出电机指令。团队先在仿真中训练一个世界模型，再让策略在这个模型“里面”学习飞行；真机上只用一个摄像头和陀螺仪，不用加速度计，也没有卡尔曼滤波。画面是无人机穿越紫色灯光竞速门的实飞镜头。",
+  "category": "空中机器人/世界模型/端到端控制",
+  "company": "TU Delft 代尔夫特理工大学",
+  "source": "X：@IlirAliu_（启用聚合号，转发研究视频）",
+  "source_url": "https://x.com/IlirAliu_/status/2127040298832347239",
+  "published_at": "2026-11-29T22:01:40+08:00",
+  "collected_at": "2026-11-30T09:00:27+08:00",
+  "engagement": {
+    "likes": 97,
+    "reposts": 19,
+    "replies": 3,
+    "views": 7832
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "技术细节来自 @IlirAliu_ 转述，未找到论文原文核对；研究发布时间不明，可能不是本周新成果"
+  ],
+  "credit": "来源：X @IlirAliu_",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 608,
+      "codec": "h264",
+      "fps": 30.0,
+      "has_audio": true,
+      "duration": 62.11,
+      "transcoded": true,
+      "bytes": 12041539,
+      "sha256": "10f76acd18da0ad03f785be07ccbedf2918ce438fc684e6439817f782e76b6a5",
+      "orig_name": "005_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1138,
+      "h": 640,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 59784,
+      "sha256": "52f5116baf86498631c7449dd3d1687d4202add117771f06fe39bcb4ebbfd45d",
+      "orig_name": "005_1_thumb.jpg"
+    }
+  ]
+}

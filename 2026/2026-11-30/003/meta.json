@@ -1,0 +1,80 @@
+{
+  "schema_version": 2,
+  "id": "003",
+  "date": "2026-11-30",
+  "title": "NablaMimic：可微分仿真训练人形机器人动作跟踪，1.2 分钟追上 PPO 6 小时的效果",
+  "summary": "Yubei Chen（@Yubei_Chen）11 月 29 日 06:42（UTC+8）发布约 28 秒横屏视频，介绍 NablaMimic（∇Mimic）：基于 Nabla Engine 可微分仿真器，直接用仿真器的精确梯度训练人形机器人全身动作跟踪策略，“在一张 GPU 上 1.2 分钟达到 PPO 训练 6 小时的回报”。项目页（sailab.ai/nablamimic）称：在 BONES-SEED 动作库 12.9 万段、263 小时动作上，一个策略约 12 分钟学会；一段 30 秒舞蹈“盲跟”结束时只偏离约 5 厘米，而训练 6 小时的 PPO 偏离 1.9 米；同一方法还能几分钟内训练多地形行走、搬箱子、爬楼梯等技能。第二段竖屏视频来自 @omidsaffari 11 月 30 日的转述帖，称团队把仿真里训练的控制直接放到实体宇树 G1 上，系着安全带在 5 段动作、7 次试验中都没有摔倒。",
+  "category": "具身智能/仿真训练/人形机器人",
+  "company": "NablaMimic 团队（Nabla Engine）",
+  "source": "X：@Yubei_Chen（作者本人，第一手）；补充 @omidsaffari；项目页 sailab.ai/nablamimic",
+  "source_url": "https://x.com/Yubei_Chen/status/2126809087560257822",
+  "published_at": "2026-11-29T06:42:55+08:00",
+  "collected_at": "2026-11-30T09:00:27+08:00",
+  "engagement": {
+    "likes": 239,
+    "reposts": 19,
+    "replies": 17,
+    "views": 14972
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "“1.2 分钟追上 PPO 6 小时”“比 SuperMimic 快 14 倍以上”等是作者团队自己的测试结果，尚无第三方复现",
+    "团队归属：@omidsaffari 称是 UC Davis 研究者，作者帖和项目页摘录里没写明机构，口播可只说“研究团队”",
+    "实体 G1 “7 次试验都没摔倒”来自 @omidsaffari 转述，第二段视频原始出处待核实"
+  ],
+  "credit": "来源：X @Yubei_Chen",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 608,
+      "codec": "h264",
+      "fps": 50.0,
+      "has_audio": false,
+      "duration": 28.02,
+      "transcoded": true,
+      "bytes": 4868426,
+      "sha256": "67976e4b6d79d4ef65feff1144ae5b874d744ae40d2be98c9a9f6176bce71725",
+      "orig_name": "003_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 676,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 51734,
+      "sha256": "924ee0db06c0fca62a21500619df4745d54ba77b50a4f0bbd1c699a032b62f77",
+      "orig_name": "003_1_thumb.jpg"
+    },
+    {
+      "file": "videos/02.mp4",
+      "type": "video",
+      "w": 608,
+      "h": 1080,
+      "codec": "h264",
+      "fps": 59.92,
+      "has_audio": false,
+      "duration": 16.37,
+      "transcoded": true,
+      "bytes": 1528226,
+      "sha256": "38b118aebbd6de12ee1ac491f61a6654e5d7ae9d28009bb433c70e20923c0091",
+      "orig_name": "003_2.mp4"
+    },
+    {
+      "file": "images/02.jpg",
+      "type": "image",
+      "w": 675,
+      "h": 1200,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 30792,
+      "sha256": "1197a040d947874e55de5540fa4b7fd9307346f9fd5334d937b3a189baf5fb41",
+      "orig_name": "003_2_thumb.jpg"
+    }
+  ]
+}

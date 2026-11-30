@@ -1,0 +1,54 @@
+{
+  "schema_version": 2,
+  "id": "006",
+  "date": "2026-11-30",
+  "title": "ETH 苏黎世 HEAP 自主挖掘机砌干石墙：65 米长、6 米高，900 多块石头",
+  "summary": "@IlirAliu_（启用账号）11 月 29 日 15:00（UTC+8）发约 18 秒横屏视频（注明“视频：ETH Zurich, Robotic Systems Lab”）：苏黎世联邦理工学院机器人系统实验室的自主液压挖掘机 HEAP 建起一道 65 米长、6 米高的干砌石墙（不用砂浆）。帖子说它先扫描每块石头，再放置了 900 多块，其中有的超过 1000 公斤。画面是挖掘机在碎石场地抓取、摆放大石块。帖子 24 小时内约 370 赞、3.4 万浏览。",
+  "category": "建筑机器人/自主工程机械",
+  "company": "ETH Zurich 机器人系统实验室",
+  "source": "X：@IlirAliu_（启用聚合号，转发研究视频）",
+  "source_url": "https://x.com/IlirAliu_/status/2126934353896685602",
+  "published_at": "2026-11-29T15:00:41+08:00",
+  "collected_at": "2026-11-30T09:00:27+08:00",
+  "engagement": {
+    "likes": 368,
+    "reposts": 33,
+    "replies": 13,
+    "views": 33637
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "疑似旧研究再推：HEAP 干石墙项目不是本周新发布，原始发表时间待核实，口播不要说“刚刚”",
+    "65 米、6 米、900 多块、单块超 1000 公斤等数字来自 @IlirAliu_ 转述，未核对论文原文"
+  ],
+  "credit": "来源：X @IlirAliu_",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 608,
+      "codec": "h264",
+      "fps": 30.0,
+      "has_audio": false,
+      "duration": 17.6,
+      "transcoded": true,
+      "bytes": 4911723,
+      "sha256": "05a2d9f2ca03c6224210cf289cb754db85850de57382c9ad3cc1310c1a7580d5",
+      "orig_name": "006_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1138,
+      "h": 640,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 72571,
+      "sha256": "2c72fa22efc75e265a412b2e57a8b95fa4ddb0a2010221d9602cfe3239353674",
+      "orig_name": "006_1_thumb.jpg"
+    }
+  ]
+}
