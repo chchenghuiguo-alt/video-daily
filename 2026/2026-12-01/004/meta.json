@@ -1,0 +1,110 @@
+{
+  "schema_version": 2,
+  "id": "004",
+  "date": "2026-12-01",
+  "title": "逐际动力 LIMX DAY 2026：发布机器人“技能商城”，现场装上技能约 30 秒学会递水",
+  "summary": "逐际动力 11 月 30 日在深圳举办 LIMX DAY 2026。据金融界、凤凰网（机器人前瞻）等报道，创始人张巍发布 LimX Skill Store 技能商城（为 Oli、Luna 等机型下载、部署技能）和 LimX Skill Studio 技能工坊（上传示范视频几分钟教会新动作，张巍称训练通常不到 10 分钟，过去要约两周），并与基石资本设立 X-World 生态基金、启动全球伙伴计划；现场演示中，机器人起初不会递水，装上“抓取物品”技能后把桌上的水递给张巍。张巍还判断 2026 年是场景落地元年、2027 年是 PMF 攻坚之年，并提出“机器人净值 RNV”指标。X 上 @timsemelin 在现场发 6 张照片（主舞台、户外展台人形机器人、吧台调酒机械臂、TRON2 网球场、与 Oli 互动），称发布了技能商店和“看一遍就会”的 ShowME 能力。视频为逐际官方 11 月 30 日 12:31（UTC+8）发的会前预热片（约 39 秒）。",
+  "category": "人形机器人/产品发布",
+  "company": "逐际动力 LimX Dynamics",
+  "source": "X：@timsemelin（现场照片）、@LimX_Dynamics（官方预热视频）；金融界、凤凰网报道",
+  "source_url": "https://x.com/timsemelin/status/2127305347891331289",
+  "published_at": "2026-11-30T15:34:53+08:00",
+  "collected_at": "2026-12-01T08:52:48+08:00",
+  "engagement": {
+    "likes": 7,
+    "reposts": 0,
+    "replies": 0,
+    "views": 358
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "“30 秒/约一分钟学会递水”“训练效率提升近百倍”“服务 400 多家客户、30 多个国家”是公司现场说法",
+    "没有拿到官方发布会现场视频，官方视频只是会前预热片；“ShowME”名称来自 @timsemelin，中文报道未见此名",
+    "X-World 生态基金规模未公布"
+  ],
+  "credit": "来源：X @timsemelin",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 608,
+      "codec": "h264",
+      "fps": 30.0,
+      "has_audio": true,
+      "duration": 38.62,
+      "transcoded": true,
+      "bytes": 11404330,
+      "sha256": "74f8e1b75b383066db82c4d818d050033b3db7570713093b92410a8a8b74e980",
+      "orig_name": "004_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 676,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 104523,
+      "sha256": "a7b5f487999df4fd862422f285e2f5e58917e28c7d7178d97a2f7e34279f08d4",
+      "orig_name": "004_1_thumb.jpg"
+    },
+    {
+      "file": "images/02.jpg",
+      "type": "image",
+      "w": 1536,
+      "h": 2048,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 314751,
+      "sha256": "7f141f232d53a80330544a0921d7854928d07632eb2cfa11a66033a8feb131ef",
+      "orig_name": "004_img1.jpg"
+    },
+    {
+      "file": "images/03.jpg",
+      "type": "image",
+      "w": 1536,
+      "h": 2048,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 378696,
+      "sha256": "b280fc84945c4e4b547e51c0685b89ca4ccb868b0eb2ac60ef5449984a56004f",
+      "orig_name": "004_img2.jpg"
+    },
+    {
+      "file": "images/04.jpg",
+      "type": "image",
+      "w": 1536,
+      "h": 2048,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 670721,
+      "sha256": "d798788b89fc12feee0c3d6f997555808ee83b71fd1aee6b7ecd06dc97ca5733",
+      "orig_name": "004_img3.jpg"
+    },
+    {
+      "file": "images/05.jpg",
+      "type": "image",
+      "w": 1536,
+      "h": 2048,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 326049,
+      "sha256": "a68962c10a1f09b08f5cf2c6059843cd406a974a034f94ed34bac74474fa6557",
+      "orig_name": "004_img4.jpg"
+    },
+    {
+      "file": "images/06.jpg",
+      "type": "image",
+      "w": 1536,
+      "h": 2048,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 545796,
+      "sha256": "53601037b5b285fea6a0f920b085230881501b02649d052adcd85dc285485723",
+      "orig_name": "004_img5.jpg"
+    }
+  ]
+}

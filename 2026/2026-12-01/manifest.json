@@ -1,0 +1,70 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-01",
+  "timezone": "Asia/Singapore",
+  "episode": 1,
+  "status": "pending",
+  "selection": "unknown",
+  "items": [
+    {
+      "id": "001",
+      "title": "“如果有人遥控它，就白送”：YC 初创 Rhem Labs 发布居家照护机器人 Rhosie",
+      "selected": null,
+      "bytes": 14795136,
+      "has_video": true,
+      "duration": 91.26
+    },
+    {
+      "id": "002",
+      "title": "Verne Robotics 发布双臂机器人 Ardan：圆润“可以抱一抱”的外形，已进工厂和服装店",
+      "selected": null,
+      "bytes": 22747612,
+      "has_video": true,
+      "duration": 169.73
+    },
+    {
+      "id": "003",
+      "title": "商务部、海关总署：12 月 29 日起对部分高性能腿式机器人及关节、软件、技术实施出口管制",
+      "selected": null,
+      "bytes": 435862,
+      "has_video": false,
+      "duration": null
+    },
+    {
+      "id": "004",
+      "title": "逐际动力 LIMX DAY 2026：发布机器人“技能商城”，现场装上技能约 30 秒学会递水",
+      "selected": null,
+      "bytes": 13744866,
+      "has_video": true,
+      "duration": 38.62
+    },
+    {
+      "id": "005",
+      "title": "一个策略控制没见过的机械臂：华盛顿大学等发布 OmniAct，用 100 万种程序生成的机械臂训练",
+      "selected": null,
+      "bytes": 13933765,
+      "has_video": true,
+      "duration": 81.13
+    },
+    {
+      "id": "006",
+      "title": "会“躲”的宇树 G1：上海科技大学 BARE 预测哪块身体要被打中，只动那一部分",
+      "selected": null,
+      "bytes": 1495375,
+      "has_video": true,
+      "duration": 12.83
+    },
+    {
+      "id": "007",
+      "title": "机器人数据“理解引擎”Qualia Robotics 融资 900 万美元",
+      "selected": null,
+      "bytes": 15535370,
+      "has_video": true,
+      "duration": 175.0
+    }
+  ],
+  "order": [],
+  "total_bytes": 82687986,
+  "updated_at": "2026-12-01T08:52:48+08:00",
+  "notes": "用户尚未选择条目：上传了当天收集的全部条目，selected=null，order 为空。"
+}

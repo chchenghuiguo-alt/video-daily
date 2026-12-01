@@ -1,0 +1,79 @@
+{
+  "schema_version": 2,
+  "id": "002",
+  "date": "2026-12-01",
+  "title": "Verne Robotics 发布双臂机器人 Ardan：圆润“可以抱一抱”的外形，已进工厂和服装店",
+  "summary": "旧金山公司 Verne Robotics（@VerneRobotics）11 月 30 日 23:00（UTC+8）发布约 152 秒横屏发布片：“认识 Ardan，为维持企业运转的工作而造的机器人……一个你会想抱一下的机器人。”同一串帖子介绍：Ardan 能直接放进人们已在用的工位，不用改造产线、不用自己雇工程师；底层是 Verne 的物理 AI，用超过 200 万个示范训练，熟练工人穿上公司的“技能采集服”示范一遍就能教它新任务；在电子制造商 Delphon，Verne 机器人从采数据到自主生产用了三周；服装品牌 À main levée 和 Kynd Society 计划把 Ardan 放进门店。第二段约 18 秒视频展示穿采集服示范和机器人装盒。主帖约 201 赞、10.7 万浏览，@TheHumanoidHub、@IlirAliu_ 均转发评论。",
+  "category": "工业/商用机器人",
+  "company": "Verne Robotics",
+  "source": "X：@VerneRobotics（官方，第一手）",
+  "source_url": "https://x.com/VerneRobotics/status/2127417389834740215",
+  "published_at": "2026-11-30T23:00:05+08:00",
+  "collected_at": "2026-12-01T08:52:48+08:00",
+  "engagement": {
+    "likes": 201,
+    "reposts": 103,
+    "replies": 32,
+    "views": 106900
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "“200 万个示范”“三周从采数据到自主生产”和客户引语均来自公司发布，未见第三方报道",
+    "服装门店部署是“计划”，不是已落地"
+  ],
+  "credit": "来源：X @VerneRobotics",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 540,
+      "codec": "h264",
+      "fps": 23.98,
+      "has_audio": true,
+      "duration": 151.7,
+      "transcoded": true,
+      "bytes": 19006315,
+      "sha256": "d1040d0390431ba2290e37b7ce607881a4d7096288351731204ca0bf274652c6",
+      "orig_name": "002_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 600,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 30115,
+      "sha256": "5cf1794566edaad3b0e3ac39d24336bfb5545502548c993016b74dcb92364d9e",
+      "orig_name": "002_1_thumb.jpg"
+    },
+    {
+      "file": "videos/02.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 608,
+      "codec": "h264",
+      "fps": 23.98,
+      "has_audio": true,
+      "duration": 18.03,
+      "transcoded": true,
+      "bytes": 3649927,
+      "sha256": "02ce60a4904f26e4ab1d16f04a87fb579bace6b6d257513737658704822d2faa",
+      "orig_name": "002_2.mp4"
+    },
+    {
+      "file": "images/02.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 676,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 61255,
+      "sha256": "0df3d05b05d8c8dc806a36f43ef68b0956cc3bf0edf72376429dae44c7a76b40",
+      "orig_name": "002_2_thumb.jpg"
+    }
+  ]
+}

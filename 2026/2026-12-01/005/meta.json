@@ -1,0 +1,54 @@
+{
+  "schema_version": 2,
+  "id": "005",
+  "date": "2026-12-01",
+  "title": "一个策略控制没见过的机械臂：华盛顿大学等发布 OmniAct，用 100 万种程序生成的机械臂训练",
+  "summary": "@DJiafei（段佳飞，论文作者之一）11 月 30 日 22:46（UTC+8）发布约 81 秒横屏视频介绍 OmniAct：一个机器人操作策略，在约 100 万种程序生成的机械臂上训练，可零样本控制没见过的真实机械臂。项目页（omniact.github.io）作者来自华盛顿大学、北卡大学教堂山分校、艾伦人工智能研究所和新加坡国立大学：把每台机器人的关节结构画成“运动学图”输入策略，4 亿参数模型可驱动 6、7、8 自由度的手臂；在没见过的真实 OpenYAM 手臂上 20 次抓放成功 13 次，次优方法 7 次；仿真里没见过的手臂+场景成功率 63.0%，最强基线 57.9%。视频里有成千上万种生成手臂的拼图和 Franka、OpenYAM 真机抓放画面。帖子约 128 赞、7500 浏览。",
+  "category": "具身智能/跨本体策略",
+  "company": "华盛顿大学等 OmniAct 团队",
+  "source": "X：@DJiafei（作者，第一手）；项目页 omniact.github.io",
+  "source_url": "https://x.com/DJiafei/status/2127414086187282552",
+  "published_at": "2026-11-30T22:46:58+08:00",
+  "collected_at": "2026-12-01T08:52:48+08:00",
+  "engagement": {
+    "likes": 128,
+    "reposts": 18,
+    "replies": 9,
+    "views": 7534
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "成功率数字来自作者论文和项目页，尚无第三方复现；真机测试每台只有 20 次",
+    "论文为 arXiv 预印本，未经同行评审"
+  ],
+  "credit": "来源：X @DJiafei",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 608,
+      "codec": "h264",
+      "fps": 30.0,
+      "has_audio": true,
+      "duration": 81.13,
+      "transcoded": true,
+      "bytes": 13784292,
+      "sha256": "4fe42c27742bb54ca3efe03961ddbd085114407e6976f47d510cad9284cd9c79",
+      "orig_name": "005_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 676,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 149473,
+      "sha256": "0e581f4f964fd4cb59467cd2aeb0ff67627b26908ff80fe29cb8cd97164a9dd1",
+      "orig_name": "005_1_thumb.jpg"
+    }
+  ]
+}

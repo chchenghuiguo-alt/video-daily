@@ -1,0 +1,55 @@
+{
+  "schema_version": 2,
+  "id": "001",
+  "date": "2026-12-01",
+  "title": "“如果有人遥控它，就白送”：YC 初创 Rhem Labs 发布居家照护机器人 Rhosie",
+  "summary": "Rhem Labs 创始人 Jacob Shenn（@jacobshenn）12 月 1 日 01:00（UTC+8）发布约 91 秒横屏发布片，配文“很多公司是在把人力劳动伪装成机器人卖”，称 Rhosie 是“全球首个自主照护机器人”，并承诺“只要有人远程操控过 Rhosie，它就归你，免费”。发布片开头有人戴 VR 头显藏在箱子里，暗讽靠遥操作的演示；Rhosie 是轮式底盘加双臂、带屏幕头部的机器人，画面里它在家中挂外套、从柜子里取物、帮人拿东西。他在后续帖子里列出 beta 版四项功能：照护（看护家人、管理健康）、整理（把物品放回原处）、取物（记住东西放哪儿并拿过来）、数字助手（语音处理数字任务）。他在回复中说会让 Rhosie 的远程连接日志可审计，方便用户自己核实，并称外形“不是最终设计”。帖子约 364 赞、17 万浏览。",
+  "category": "家用/照护机器人",
+  "company": "Rhem Labs",
+  "source": "X：@jacobshenn（Rhem Labs 创始人，第一手）",
+  "source_url": "https://x.com/jacobshenn/status/2127447642456371452",
+  "published_at": "2026-12-01T01:00:18+08:00",
+  "collected_at": "2026-12-01T08:52:48+08:00",
+  "engagement": {
+    "likes": 364,
+    "reposts": 22,
+    "replies": 123,
+    "views": 171429
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "“全球首个自主照护机器人”“完全自主、无人遥控”都是公司自述，暂无第三方验证；口播用“公司称”",
+    "“有人遥控就免费”的具体条款、价格、上市时间官方帖未写明；创始人在回复中只写了“2027!”，指什么待核实",
+    "转发帖称价格约为传统居家护理的三分之一、YC 投资等说法未在创始人帖中核对到"
+  ],
+  "credit": "来源：X @jacobshenn",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 810,
+      "codec": "h264",
+      "fps": 23.98,
+      "has_audio": true,
+      "duration": 91.26,
+      "transcoded": true,
+      "bytes": 14685960,
+      "sha256": "ec41de8e67bd2745f631a104ed10dc4d6b35488254935ad86b7a1044c003225a",
+      "orig_name": "001_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 900,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 109176,
+      "sha256": "2cb6e9a648bd9f745dbfa016c9308a1dd36a1a7890d79dd81fc7a2c6991fc5de",
+      "orig_name": "001_1_thumb.jpg"
+    }
+  ]
+}
