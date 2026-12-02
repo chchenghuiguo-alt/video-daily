@@ -1,0 +1,51 @@
+{
+  "schema_version": 2,
+  "id": "007",
+  "date": "2026-12-02",
+  "title": "DeepSeek 官网挂出具身智能岗位：多模态理解研究员要求懂机器人控制、仿真和真机调试",
+  "summary": "12 月 1 日，DeepSeek 招聘官网（talent.deepseek.com）出现具身智能相关岗位：「多模态理解（数据/算法/具身）研究员」（北京、杭州，实习/全职），团队使命写着要“赋予模型眼睛与身体”，要求之一是理解具身数据、模型训练和机器人控制，有人类操作视频、UMI 与动捕数据、机器人操作轨迹、仿真或真机联调等经验；另有「Agent 数据策略工程师（芯片/安全/游戏/具身等）」。投资界当天下午先报道猎头称 DeepSeek 11 月中旬开始私下招具身人才，第一财经、科创板日报晚间跟进报道官网岗位。X 上 @_FORAB 发帖（配招聘页截图和投资界文章截图）约 80 赞、2.1 万浏览，@jasonsunhz 英文帖约 92 赞。素材为两张截图，无视频。",
+  "category": "具身智能/行业动态",
+  "company": "DeepSeek",
+  "source": "DeepSeek 招聘官网；第一财经、科创板日报报道；X：@_FORAB（个人号，截图出处）",
+  "source_url": "https://x.com/_FORAB/status/2127747255138660535",
+  "published_at": "2026-12-01T20:50:51+08:00",
+  "collected_at": "2026-12-02T09:00:19+08:00",
+  "engagement": {
+    "likes": 80,
+    "reposts": 5,
+    "replies": 35,
+    "views": 20858
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "官网岗位已核对；但“DeepSeek 要造人形机器人”“要做硬件本体”是猎头和网友说法，官方没表态，口播只说“在招具身方向人才”",
+    "@jasonsunhz 提到的“DeepSeek 8 月投资宇树 IPO 约 2100 万美元并合作开发模型”未核实"
+  ],
+  "credit": "来源：X @_FORAB",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1002,
+      "h": 1328,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 205343,
+      "sha256": "d3d460338a161b3b2e052b38e8a6b3439c9514f549ecfc643014741892a91e02",
+      "orig_name": "007_img1.jpg"
+    },
+    {
+      "file": "images/02.jpg",
+      "type": "image",
+      "w": 896,
+      "h": 1192,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 157359,
+      "sha256": "6924ba9364f638ef6a7b36bb568ed389fb17a4dcb9e24279897e148c954ca44c",
+      "orig_name": "007_img2.jpg"
+    }
+  ]
+}

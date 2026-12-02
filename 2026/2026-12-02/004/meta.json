@@ -1,0 +1,91 @@
+{
+  "schema_version": 2,
+  "id": "004",
+  "date": "2026-12-02",
+  "title": "Dreamer 作者的 Embo 发布 Cortex：350 亿参数“人形机器人大脑”，不剪辑连做 40 多种家务",
+  "summary": "Embo（@EmboAI）12 月 1 日 01:22（UTC+8）发布 Cortex，称是“世界上最大的人形机器人大脑”：一个 350 亿参数的统一 Transformer，直接输出底层动作控制人形机器人完成长任务序列；真实世界成功率随算力可预测地提升，出了意外会恢复继续。创始人 Danijar Hafner（@danijar，Dreamer 系列作者）同串帖子补充：从零在互联网视频上预训练、在公司人形机器人车队上后训练，在云端以 30 Hz 运行；能完成 40 多种任务并组合成一分钟级的长序列；瓶子倒了、有人中途关上洗碗机门，它会一直尝试到成功，而且没专门训练过这类干扰；在 400 倍算力范围内观察到成功率的缩放规律。官方主帖约 820 赞、16 万浏览，Hafner 的帖子约 1281 赞、129 万浏览。素材：约 62 秒横屏发布片，以及约 158 秒方形“不剪辑”视频（开柜取碗、放桌上、装进洗碗机、再取出放回柜子）。注：该消息 12 月 1 日凌晨发布，昨天的收集漏掉了，今天补收；Embo 11-24 的 1.1 亿美元种子轮已收过。",
+  "category": "具身智能/机器人基础模型",
+  "company": "Embo",
+  "source": "X：@EmboAI（官方，第一手）；@danijar（创始人）",
+  "source_url": "https://x.com/EmboAI/status/2127453237804740788",
+  "published_at": "2026-12-01T01:22:32+08:00",
+  "collected_at": "2026-12-02T09:00:19+08:00",
+  "engagement": {
+    "likes": 820,
+    "reposts": 113,
+    "replies": 38,
+    "views": 162862
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "“世界最大人形机器人大脑”、40 多种任务、缩放规律都是公司自述和自测，没有独立评测",
+    "模型跑在云端，网络延迟和断网时表现没说明",
+    "机器人本体型号帖子没写"
+  ],
+  "credit": "来源：X @EmboAI",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 608,
+      "codec": "h264",
+      "fps": 23.98,
+      "has_audio": true,
+      "duration": 61.65,
+      "transcoded": true,
+      "bytes": 11058024,
+      "sha256": "c8379bcbd7be2192b2aa5507aa63c7a18027098aa0d1c08a3bbc38fad86c4745",
+      "orig_name": "004_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 676,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 45785,
+      "sha256": "86f9206a8c94d3c4f026729bb2908c8d11519bc685911a89f3e24abae45378fa",
+      "orig_name": "004_1_thumb.jpg"
+    },
+    {
+      "file": "videos/02.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 1080,
+      "codec": "h264",
+      "fps": 23.98,
+      "has_audio": true,
+      "duration": 158.04,
+      "transcoded": true,
+      "bytes": 35774472,
+      "sha256": "bc9f316a90d276252e5b76a98ee892978396d67df6602c588e766721f2e9f280",
+      "orig_name": "004_2.mp4"
+    },
+    {
+      "file": "images/02.jpg",
+      "type": "image",
+      "w": 1080,
+      "h": 1080,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 65271,
+      "sha256": "2bc2bc08e903370bd18285df01893dc40aef34014f9aae41ccc0f751d294dc17",
+      "orig_name": "004_2_thumb.jpg"
+    },
+    {
+      "file": "images/03.jpg",
+      "type": "image",
+      "w": 1920,
+      "h": 1080,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 421459,
+      "sha256": "cb57a5db498f68936e6338f0f22414aec95aa8ff4b71a24701933a75ea77ff57",
+      "orig_name": "004_img1.jpg"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "schema_version": 2,
+  "id": "002",
+  "date": "2026-12-02",
+  "title": "前特斯拉 Optimus 工程师创业：Proception 在 Humanoids Summit 发布双臂机器人 Pro-1，售价 6.5 万美元",
+  "summary": "Proception 创始人兼 CEO Jay Li（@JayLiStanford，前特斯拉 Optimus 触觉负责人）12 月 2 日 01:00（UTC+8）发布约 95 秒横屏发布片：“五个月前我们交付了第一批 ProHands，之后被问最多的是：手很棒，能装到机器人上吗？认识 Pro-1，一台围绕最重要的部分——手——打造的双臂机器人。”约 318 赞、14 万浏览。The Robot Report 当天报道：Pro-1 售价 6.5 万美元，含两只腱驱动 ProHand Gen 2 灵巧手（手单卖 5 万美元，约占整机价 77%），已开始发货，面向研究机构和工业客户；全机 59 个自由度（每只手 20、每条臂 7、腰 3、颈 2），单臂负载 5 kg，上半身装在无动力的带轮支架上。公司 2024 年成立，25 人，种子轮融资 1100 万美元。发布在 12 月 1–2 日加州圣马特奥的 Humanoids Summit 上进行（展位 49）。另附一张同场峰会照片：Robert Scoble（@Scobleizer）拍到的特斯拉 Optimus 展位，他写道“特斯拉在正门口，但没展示新东西”。",
+  "category": "灵巧手/双臂机器人/展会",
+  "company": "Proception",
+  "source": "X：@JayLiStanford（Proception CEO，第一手）；The Robot Report 报道；峰会照片 @Scobleizer",
+  "source_url": "https://x.com/JayLiStanford/status/2127810082020954478",
+  "published_at": "2026-12-02T01:00:31+08:00",
+  "collected_at": "2026-12-02T09:00:19+08:00",
+  "engagement": {
+    "likes": 318,
+    "reposts": 102,
+    "replies": 45,
+    "views": 141216
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "“200 万次循环测试”“散热余量提升 6 倍”等是公司说法（The Robot Report 转述）",
+    "发布片是宣传片，画面里的操作是否自主完成没说明",
+    "特斯拉 Optimus 在峰会上只有展位照片，没拿到演示视频，Scoble 称“没有新东西”"
+  ],
+  "credit": "来源：X @JayLiStanford",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 608,
+      "codec": "h264",
+      "fps": 24.0,
+      "has_audio": true,
+      "duration": 94.95,
+      "transcoded": true,
+      "bytes": 8458683,
+      "sha256": "c179edbf0c1ab86500582ae2b3bda2b1e8e97d078ecd84b063ed07a87da52862",
+      "orig_name": "002_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 676,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 39980,
+      "sha256": "3991608dcaeb558b93a4966a070a6301580401737bde332432cd19b41f9ee125",
+      "orig_name": "002_1_thumb.jpg"
+    },
+    {
+      "file": "images/02.jpg",
+      "type": "image",
+      "w": 1920,
+      "h": 840,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 256927,
+      "sha256": "4220a3dee2c42f70a1703b93fcf6db8e5c820bbf6a1a487735d0e8ef5adcaf26",
+      "orig_name": "002_img1.jpg"
+    }
+  ]
+}

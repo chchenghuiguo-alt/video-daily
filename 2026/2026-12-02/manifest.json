@@ -1,0 +1,70 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-02",
+  "timezone": "Asia/Singapore",
+  "episode": 1,
+  "status": "pending",
+  "selection": "unknown",
+  "items": [
+    {
+      "id": "001",
+      "title": "英伟达 GTC 华盛顿：Figure 人形机器人在展馆人群中穿行，Skild AI 现场让双臂组装 GPU 服务器",
+      "selected": null,
+      "bytes": 5050158,
+      "has_video": true,
+      "duration": 12.75
+    },
+    {
+      "id": "002",
+      "title": "前特斯拉 Optimus 工程师创业：Proception 在 Humanoids Summit 发布双臂机器人 Pro-1，售价 6.5 万美元",
+      "selected": null,
+      "bytes": 8755590,
+      "has_video": true,
+      "duration": 94.95
+    },
+    {
+      "id": "003",
+      "title": "远程开挖掘机的“机器人施工队”：前 SpaceX 工程师创办的 TerraFirma 融资 2.9 亿美元，估值 29 亿",
+      "selected": null,
+      "bytes": 13897550,
+      "has_video": true,
+      "duration": 56.34
+    },
+    {
+      "id": "004",
+      "title": "Dreamer 作者的 Embo 发布 Cortex：350 亿参数“人形机器人大脑”，不剪辑连做 40 多种家务",
+      "selected": null,
+      "bytes": 47365011,
+      "has_video": true,
+      "duration": 219.69
+    },
+    {
+      "id": "005",
+      "title": "斯洛文尼亚 Sunrise Robotics 融资 4000 万美元：双臂机器人工作单元已在真实工厂跑了 18 个月",
+      "selected": null,
+      "bytes": 1366980,
+      "has_video": true,
+      "duration": 10.05
+    },
+    {
+      "id": "006",
+      "title": "印度喀拉拉邦 iHub Robotics 的双足人形机器人 KARNA 走红：62 公斤、24 自由度，明年 1 月扩产",
+      "selected": null,
+      "bytes": 6775650,
+      "has_video": true,
+      "duration": 22.8
+    },
+    {
+      "id": "007",
+      "title": "DeepSeek 官网挂出具身智能岗位：多模态理解研究员要求懂机器人控制、仿真和真机调试",
+      "selected": null,
+      "bytes": 362702,
+      "has_video": false,
+      "duration": null
+    }
+  ],
+  "order": [],
+  "total_bytes": 83573641,
+  "updated_at": "2026-12-02T09:00:19+08:00",
+  "notes": "用户尚未选择条目：上传了当天收集的全部条目，selected=null，order 为空。"
+}
