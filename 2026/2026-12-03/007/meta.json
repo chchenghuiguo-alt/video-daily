@@ -1,0 +1,55 @@
+{
+  "schema_version": 2,
+  "id": "007",
+  "date": "2026-12-03",
+  "title": "Cléo：让大模型当“机器人开发工程师”，自己搭仿真、造数据、训策略，零人工示范学会打冰球、乒乓",
+  "summary": "研究者 Junyi Zhang（@junyi42）12 月 2 日 03:21（UTC+8）发布约 65 秒横屏视频，与 @_wenlixiao、@Z1hanW、@jiaxin_ge_ 合作推出 Cléo：“前沿模型能做的远不只是操纵机器人。”Cléo 是一个机器人开发智能体，会搭建仿真、生成数据、训练实时策略并反复迭代，全程不需要针对任务的人类示范。X 新闻汇总称，它从一次观察重建真实场景到仿真里做成千上万次试验，演示任务包括空气曲棍球、乒乓球、精密装配、写字、抛物和多臂协作，延迟比让大模型直接控制低约 100 倍。原帖约 686 赞、7.7 万浏览、372 收藏。",
+  "category": "具身智能/机器人学习研究",
+  "company": "Cléo 研究团队",
+  "source": "X：@junyi42（作者，第一手）；@IlirAliu_ 转述",
+  "source_url": "https://x.com/junyi42/status/2127845681163599947",
+  "published_at": "2026-12-02T03:21:58+08:00",
+  "collected_at": "2026-12-03T08:56:59+08:00",
+  "engagement": {
+    "likes": 686,
+    "reposts": 105,
+    "replies": 33,
+    "views": 76751
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "发布于 12-02 03:21，在昨天的收集窗口内但漏收，今天补录",
+    "任务列表和“延迟降低 100 倍”来自 X 新闻汇总，未核对论文",
+    "作者所属机构帖子没写，本稿不写机构"
+  ],
+  "credit": "来源：X @junyi42",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 608,
+      "codec": "h264",
+      "fps": 30.0,
+      "has_audio": true,
+      "duration": 65.15,
+      "transcoded": true,
+      "bytes": 19832937,
+      "sha256": "d7b6cda13aeec875ca142b2f79e614b929ee976075a347225075c5d033914395",
+      "orig_name": "007_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 676,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 40069,
+      "sha256": "7b34e9755a22a2b4a4ae46a14b3db02fe586be0c8bce1a54f1f63b453d9ff675",
+      "orig_name": "007_1_thumb.jpg"
+    }
+  ]
+}

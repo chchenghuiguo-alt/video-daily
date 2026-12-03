@@ -1,0 +1,70 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-03",
+  "timezone": "Asia/Singapore",
+  "episode": 1,
+  "status": "pending",
+  "selection": "unknown",
+  "items": [
+    {
+      "id": "001",
+      "title": "波士顿动力 Stretch 卸货突破 5000 万箱，官方放出“非标准货物”庆祝片",
+      "selected": null,
+      "bytes": 6061549,
+      "has_video": true,
+      "duration": 51.43
+    },
+    {
+      "id": "002",
+      "title": "珠海航展开幕前：央视军事探馆，迷彩战术背心人形机器人“大圣”和机器狼同台",
+      "selected": null,
+      "bytes": 13260753,
+      "has_video": true,
+      "duration": 41.91
+    },
+    {
+      "id": "003",
+      "title": "三菱地所在东京总部公开人形机器人物流实证：用智元双足+轮式机型，发布会上 Wi-Fi 掉线机器人“瘫倒”",
+      "selected": null,
+      "bytes": 1942650,
+      "has_video": true,
+      "duration": 12.86
+    },
+    {
+      "id": "004",
+      "title": "小米开源 340 亿参数具身模型 Xiaomi-Robotics-U1：一句话同步改写机器人三路摄像头画面，用来扩充训练数据",
+      "selected": null,
+      "bytes": 15079578,
+      "has_video": true,
+      "duration": 160.22
+    },
+    {
+      "id": "005",
+      "title": "LG 宣布 CES 2027 首次亮相双足版 CLOiD 人形机器人，1 月 5 日发布会直播",
+      "selected": null,
+      "bytes": 925202,
+      "has_video": false,
+      "duration": null
+    },
+    {
+      "id": "006",
+      "title": "苏黎世大学无人机“甩绳投送”：强化学习让吊绳包裹落点误差 8 厘米",
+      "selected": null,
+      "bytes": 3681593,
+      "has_video": true,
+      "duration": 68.57
+    },
+    {
+      "id": "007",
+      "title": "Cléo：让大模型当“机器人开发工程师”，自己搭仿真、造数据、训策略，零人工示范学会打冰球、乒乓",
+      "selected": null,
+      "bytes": 19873006,
+      "has_video": true,
+      "duration": 65.15
+    }
+  ],
+  "order": [],
+  "total_bytes": 60824331,
+  "updated_at": "2026-12-03T08:56:59+08:00",
+  "notes": "用户尚未选择条目：上传了当天收集的全部条目，selected=null，order 为空。"
+}

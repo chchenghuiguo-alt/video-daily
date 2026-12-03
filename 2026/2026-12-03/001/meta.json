@@ -1,0 +1,54 @@
+{
+  "schema_version": 2,
+  "id": "001",
+  "date": "2026-12-03",
+  "title": "波士顿动力 Stretch 卸货突破 5000 万箱，官方放出“非标准货物”庆祝片",
+  "summary": "波士顿动力（@BostonDynamics）12 月 2 日 23:05（UTC+8）发布约 51 秒横屏视频：Stretch 卸货机器人累计卸下 5000 万箱、搬运 48.5 万吨（485 kilotons）货物、商业运营超过 10 万小时。为了庆祝，官方让 Stretch 处理了一些“非标准货物”，并感谢每天把货交给 Stretch 的客户，还调侃“你们的货会被温柔对待”。同一天官方另发 5 张图，讲 Stretch 从研发到客户仓库的团队。约 281 赞、1.8 万浏览。",
+  "category": "物流机器人/里程碑",
+  "company": "Boston Dynamics",
+  "source": "X：@BostonDynamics（官方）",
+  "source_url": "https://x.com/BostonDynamics/status/2128143554799161616",
+  "published_at": "2026-12-02T23:05:37+08:00",
+  "collected_at": "2026-12-03T08:56:59+08:00",
+  "engagement": {
+    "likes": 281,
+    "reposts": 27,
+    "replies": 31,
+    "views": 18306
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "5000 万箱、48.5 万吨、10 万小时均为官方自报数字",
+    "视频是庆祝宣传片，画面中的“非标准货物”场景属于摆拍演示"
+  ],
+  "credit": "来源：X @BostonDynamics",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 608,
+      "codec": "h264",
+      "fps": 23.98,
+      "has_audio": true,
+      "duration": 51.43,
+      "transcoded": true,
+      "bytes": 5979521,
+      "sha256": "98b80f8e4ede43d4aaf0055208d38d230c96fa2b5084bb7cce3c70e2287e2d58",
+      "orig_name": "001_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 676,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 82028,
+      "sha256": "bb527c6fca0bdbe331ee906a1d9b9f6d1b067401a74357687cee885db6ae8326",
+      "orig_name": "001_1_thumb.jpg"
+    }
+  ]
+}

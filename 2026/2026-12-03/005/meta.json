@@ -1,0 +1,62 @@
+{
+  "schema_version": 2,
+  "id": "005",
+  "date": "2026-12-03",
+  "title": "LG 宣布 CES 2027 首次亮相双足版 CLOiD 人形机器人，1 月 5 日发布会直播",
+  "summary": "LG 电子 12 月 1 日新闻稿（LG Australia 账号 12 月 2 日 10:49 UTC+8 转发）：CES 2027 主题为“Life's Good. Where Physical AI Moves Life Forward”；LG World Premiere 发布会定于 1 月 5 日 8:00（美国太平洋时间，新加坡时间 1 月 6 日 0:00）在拉斯维加斯 Mandalay Bay 举行并全球直播，届时将首次公开双足形态的人形机器人 LG CLOiD，展品 1 月 6–9 日在 LVCC 中央馆 #21108 展位展出。科技账号 @CyberRobooo 补充背景：CES 2026 上的 CLOiD 是人形上身加轮式底盘，演示过往洗衣机里装衣服、叠衣服，并在 LG 田纳西洗衣机工厂测试过。",
+  "category": "人形机器人/展会预告",
+  "company": "LG 电子",
+  "source": "LG Global Newsroom 新闻稿；X：@LG_Australia（官方）、@CyberRobooo",
+  "source_url": "https://x.com/LG_Australia/status/2127958252352938169",
+  "published_at": "2026-12-02T10:49:17+08:00",
+  "collected_at": "2026-12-03T08:56:59+08:00",
+  "engagement": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "views": 444
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "目前只有邀请函，双足 CLOiD 本体还没有公开图片或视频，画面里的机器人图都不是双足版",
+    "005_img3 是 CES 2026 的轮式旧版 CLOiD，只能作背景对照"
+  ],
+  "credit": "来源：X @LG_Australia",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1125,
+      "h": 2000,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 522887,
+      "sha256": "587f7bf8251627dcb21a7f9c2a18a9b2ce6d7502bd77813a603b4e9f344cfeed",
+      "orig_name": "005_img1.jpg"
+    },
+    {
+      "file": "images/02.jpg",
+      "type": "image",
+      "w": 1600,
+      "h": 1174,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 367682,
+      "sha256": "ce2efd65567310950072117e950f27f05654adcb995994deb46ce8570a05a86f",
+      "orig_name": "005_img2.jpg"
+    },
+    {
+      "file": "images/03.jpg",
+      "type": "image",
+      "w": 654,
+      "h": 368,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 34633,
+      "sha256": "09e9c9cb0a66d51225e3cafa58904c19fd9511176c8e044cea6217801b3b5818",
+      "orig_name": "005_img3.jpg"
+    }
+  ]
+}

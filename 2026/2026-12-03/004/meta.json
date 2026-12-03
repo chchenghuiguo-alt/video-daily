@@ -1,0 +1,55 @@
+{
+  "schema_version": 2,
+  "id": "004",
+  "date": "2026-12-03",
+  "title": "小米开源 340 亿参数具身模型 Xiaomi-Robotics-U1：一句话同步改写机器人三路摄像头画面，用来扩充训练数据",
+  "summary": "小米（@XiaomiTech_）12 月 2 日 20:00（UTC+8）发布约 160 秒横屏介绍视频，推出 Xiaomi-Robotics-U1：把“由机器人状态驱动的场景生成”和“按指令的多视角编辑”放进一个模型，用来解决真实机器人数据采集贵的问题。多家账号转述的要点：340 亿参数、纯自回归（非扩散）模型；一句自然语言指令可同时改写头部摄像头和左右手腕摄像头三路画面，支持迁移、替换、添加、移除、移动五类编辑（如换桌布、灯光、加杯子），不改机器人和任务物体，所以动作标注可以沿用；每项任务只有 1–8 小时真实示范时，用编辑后的数据训练小米 XR-1 策略，陌生环境平均成功率从 11.1% 提到 82.2%；权重已开源。官方帖约 105 赞、6000 浏览，@ModelScope2022 转发版约 1500 浏览。",
+  "category": "具身智能/开源模型",
+  "company": "小米",
+  "source": "X：@XiaomiTech_（官方）；@ModelScope2022、@Chinazhidx、@yeyu0i 等转述",
+  "source_url": "https://x.com/XiaomiTech_/status/2128096853220593905",
+  "published_at": "2026-12-02T20:00:02+08:00",
+  "collected_at": "2026-12-03T08:56:59+08:00",
+  "engagement": {
+    "likes": 105,
+    "reposts": 18,
+    "replies": 8,
+    "views": 6009
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "11.1%→82.2% 是小米在自家 XR-1 五个双臂任务上的自测结果，能否迁移到其他机器人未经验证",
+    "“Apache 2.0 开源”“提速 13.1 倍”来自转述帖，未在本次核对官方页面",
+    "“在自建评测集上三项最高”是小米说法"
+  ],
+  "credit": "来源：X @XiaomiTech_",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 608,
+      "codec": "h264",
+      "fps": 30.0,
+      "has_audio": true,
+      "duration": 160.22,
+      "transcoded": true,
+      "bytes": 15055961,
+      "sha256": "6c9419b1e272224c72a7146034790bd68c4a4d8922de7bfe620221e45c557a40",
+      "orig_name": "004_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 676,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 23617,
+      "sha256": "da6df3c21fb3f9f046e89cf189176818b1eabfedb89c8fc4bee521c3f82afc09",
+      "orig_name": "004_1_thumb.jpg"
+    }
+  ]
+}

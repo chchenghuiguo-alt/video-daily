@@ -1,0 +1,56 @@
+{
+  "schema_version": 2,
+  "id": "002",
+  "date": "2026-12-03",
+  "title": "珠海航展开幕前：央视军事探馆，迷彩战术背心人形机器人“大圣”和机器狼同台",
+  "summary": "第十六届中国航展将于 12 月 7–13 日在珠海举行。12 月 2 日起 X 上流传一段约 42 秒竖屏视频，画面带“央视军事”水印：女记者戴安全帽在展馆里介绍一台穿迷彩战术背心、戴头盔的人形机器人，机器人敬礼、挥手，还有趴地持物的姿态；背景可见 NORINCO（中国兵器工业集团）展台、“班组特战 SPECIAL OPERATIONS”展区，以及标牌写着“机器狼 ROBOT WOLVES”的轮足机器人和无人机。中文账号 @WenJian0922 19:25（UTC+8）发帖称“‘大圣’出世！人形机器人亮相第 16 届中国航展”（约 204 赞、2.6 万浏览）；@GothicOrnate 21:26 发了同一段视频的 1080p 版本（本素材取自此版本）。外国账号 @dana916 称这是中国首次展出“军用级人形机器人”。",
+  "category": "人形机器人/军事展会",
+  "company": "中国兵器工业集团（NORINCO）展台（研制单位未确认）",
+  "source": "X：@WenJian0922、@GothicOrnate 转发；画面水印“央视军事”（来源网络）",
+  "source_url": "https://x.com/WenJian0922/status/2128088202732859457",
+  "published_at": "2026-12-02T19:25:40+08:00",
+  "collected_at": "2026-12-03T08:56:59+08:00",
+  "engagement": {
+    "likes": 204,
+    "reposts": 43,
+    "replies": 5,
+    "views": 26549
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "“大圣”这个名字只来自转发帖文案，研制单位和型号未见官方说明",
+    "“首次展出军用级人形机器人”是外国账号说法，未核实",
+    "画面中有戴安全帽的工作人员，看起来是布展/开幕前探馆，航展正式开幕是 12 月 7 日",
+    "机器人是否自主、能做什么，视频没有说明"
+  ],
+  "credit": "来源：X @WenJian0922",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 608,
+      "h": 1080,
+      "codec": "h264",
+      "fps": 30.0,
+      "has_audio": true,
+      "duration": 41.91,
+      "transcoded": true,
+      "bytes": 13102220,
+      "sha256": "9fe3abcb0928292509d2d711798ed3eb7dfaba019dee913e12f8f2bb53c78877",
+      "orig_name": "002_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 675,
+      "h": 1200,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 158533,
+      "sha256": "8204d416bc3fb6a47d955a81e7627fc1b32cb059af41c6e1d63a863ea6df476d",
+      "orig_name": "002_1_thumb.jpg"
+    }
+  ]
+}
