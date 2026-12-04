@@ -1,0 +1,70 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-04",
+  "timezone": "Asia/Singapore",
+  "episode": 1,
+  "status": "pending",
+  "selection": "unknown",
+  "items": [
+    {
+      "id": "001",
+      "title": "Sunday 家务机器人 Memo 进驻 20 个真实家庭叠衣服：99.8% 时间无人遥控，扩大内测招募",
+      "selected": null,
+      "bytes": 12693797,
+      "has_video": true,
+      "duration": 82.09
+    },
+    {
+      "id": "002",
+      "title": "特斯拉股东大会：马斯克称弗里蒙特 Optimus 产线开始爬坡，目标年产 100 万台，约一年后开卖",
+      "selected": null,
+      "bytes": 1746078,
+      "has_video": true,
+      "duration": 24.32
+    },
+    {
+      "id": "003",
+      "title": "Optimus 工厂新画面 + 马斯克回应“百万台需 1400 万个谐波减速器”：特斯拉自研新造齿轮方法",
+      "selected": null,
+      "bytes": 21875570,
+      "has_video": true,
+      "duration": 219.87
+    },
+    {
+      "id": "004",
+      "title": "Flexion 发布 FUSE：机器人技能全在仿真里用强化学习练，真机成功率 96% 以上，成本降到百分之一",
+      "selected": null,
+      "bytes": 17235044,
+      "has_video": true,
+      "duration": 105.19
+    },
+    {
+      "id": "005",
+      "title": "美国空军合同：Agility 人形机器人 Digit 将和无人机、机器狗组队检查飞机",
+      "selected": null,
+      "bytes": 102999,
+      "has_video": false,
+      "duration": null
+    },
+    {
+      "id": "006",
+      "title": "Physical Intelligence 开放 API 首批用户：YC 初创 Rodeo 用 π 模型让机械臂给汽车做保养",
+      "selected": null,
+      "bytes": 529030,
+      "has_video": true,
+      "duration": 6.51
+    },
+    {
+      "id": "007",
+      "title": "苏黎世联邦理工：现成灵巧手“用手指走路”，像《亚当斯一家》里的“小手”，能爬 14 种地面还会推箱子",
+      "selected": null,
+      "bytes": 20259779,
+      "has_video": true,
+      "duration": 102.29
+    }
+  ],
+  "order": [],
+  "total_bytes": 74442297,
+  "updated_at": "2026-12-04T09:00:55+08:00",
+  "notes": "用户尚未选择条目：上传了当天收集的全部条目，selected=null，order 为空。"
+}

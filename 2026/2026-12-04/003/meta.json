@@ -1,0 +1,81 @@
+{
+  "schema_version": 2,
+  "id": "003",
+  "date": "2026-12-04",
+  "title": "Optimus 工厂新画面 + 马斯克回应“百万台需 1400 万个谐波减速器”：特斯拉自研新造齿轮方法",
+  "summary": "同场股东大会放出的 Optimus 制造画面：@TheHumanoidHub 12 月 4 日 05:56（UTC+8）转发约 28 秒 4K 短片（画面字幕“Robots, assemble”），可见穿“OPTIMUS MANUFACTURING”背心的工人、关节和机身组装、金色外壳的 Optimus 上半身；博主观察到这一版双脚似乎没有可弯曲的脚趾。另一段约 192 秒问答（06:13 发布，约 311 赞）：机器人博主 Scott Walter（@GoingBallistic5）提问，一百万台 Optimus 约需 1400 万个谐波减速器，相当于全球产量的 6 倍，问特斯拉是扩大旧工艺还是重新发明；马斯克回答“两者都有”，Optimus 里齿轮非常多，特斯拉发明了新的造齿轮方法，有些比现有方法效率高一个数量级以上，并承认“这极其困难”。",
+  "category": "人形机器人/制造与供应链",
+  "company": "Tesla",
+  "source": "X：@TheHumanoidHub（聚合，画面来自 Tesla 股东大会）",
+  "source_url": "https://x.com/TheHumanoidHub/status/2128609434603774194",
+  "published_at": "2026-12-04T05:56:51+08:00",
+  "collected_at": "2026-12-04T09:00:55+08:00",
+  "engagement": {
+    "likes": 173,
+    "reposts": 14,
+    "replies": 13,
+    "views": 17880
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "制造画面里是第几代 Optimus 官方没说明；“没有脚趾关节”是博主观察",
+    "“1400 万个谐波减速器、全球产量 6 倍”是提问者估算",
+    "“新齿轮工艺效率高一个数量级以上”为马斯克自述，无公开细节",
+    "问答文字依据 @TheHumanoidHub 整理的转写，可能有口误"
+  ],
+  "credit": "来源：X @TheHumanoidHub",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 608,
+      "codec": "h264",
+      "fps": 24.0,
+      "has_audio": true,
+      "duration": 27.68,
+      "transcoded": true,
+      "bytes": 1965916,
+      "sha256": "8cf6ff7aadb58a171dead0e6e6bb2eb647eafb3311e313a0fb8821f20be788c9",
+      "orig_name": "003_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 676,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 52310,
+      "sha256": "0b2910d0638f0a6a8224202a82fb053abe0d97a196e536f87fa0a4696c1acc38",
+      "orig_name": "003_1_thumb.jpg"
+    },
+    {
+      "file": "videos/02.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 608,
+      "codec": "h264",
+      "fps": 60.0,
+      "has_audio": true,
+      "duration": 192.19,
+      "transcoded": true,
+      "bytes": 19812119,
+      "sha256": "73e36a8c9f934446bdd175869cc3f8d4b0f6e9d1add74ff9c57d54b59cda0c0e",
+      "orig_name": "003_2.mp4"
+    },
+    {
+      "file": "images/02.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 676,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 45225,
+      "sha256": "0e677955b742e98be8f8fb9f79dc61f9849421b6a25a06cf0ac29e03b6f7f8b4",
+      "orig_name": "003_2_thumb.jpg"
+    }
+  ]
+}

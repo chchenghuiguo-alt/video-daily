@@ -1,0 +1,56 @@
+{
+  "schema_version": 2,
+  "id": "002",
+  "date": "2026-12-04",
+  "title": "特斯拉股东大会：马斯克称弗里蒙特 Optimus 产线开始爬坡，目标年产 100 万台，约一年后开卖",
+  "summary": "特斯拉 2026 年度股东大会（美国时间 12 月 3 日）上，马斯克谈 Optimus。@teslaownersSV 12 月 4 日 06:30（UTC+8）发布约 24 秒带字幕片段（标注视频来自 @Tesla）：“我们开始在弗里蒙特启动产线，最终目标是年产一百万台，并在大幅改进 Optimus 的 AI”，“AI5 芯片希望明年二季度量产”。@TheHumanoidHub 整理的更长片段要点：长期看 Optimus 可能占特斯拉收入的 80%；大概一年后开始销售；机电是超级难题，可靠性难，制造比设计难 10 倍；已有“Optimus Academy”教机器人做任务；有信心明年四季度让它变得有用。",
+  "category": "人形机器人/公司动态",
+  "company": "Tesla",
+  "source": "X：@teslaownersSV（粉丝号，片段来自 Tesla 股东大会直播）；要点参考 @TheHumanoidHub",
+  "source_url": "https://x.com/teslaownersSV/status/2128617855222415814",
+  "published_at": "2026-12-04T06:30:19+08:00",
+  "collected_at": "2026-12-04T09:00:55+08:00",
+  "engagement": {
+    "likes": 19,
+    "reposts": 3,
+    "replies": 4,
+    "views": 3688
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "“年产 100 万台”是最终目标，马斯克原话是“开始启动产线”，不是已经达产",
+    "@TheHumanoidHub 称特斯拉会上发过一条写着“弗里蒙特 Optimus 产线已安装调试完成（年产 100 万）、德州 1000 万台工厂在建”的帖子后又删除，原因不明，删帖内容只有截图",
+    "“一年后开卖”“占收入 80%”“明年 Q4 变得有用”均为马斯克预测，特斯拉过往时间表多次推迟",
+    "片段来自粉丝号剪辑，非 @Tesla 官方帖"
+  ],
+  "credit": "来源：X @teslaownersSV",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 608,
+      "codec": "h264",
+      "fps": 30.0,
+      "has_audio": true,
+      "duration": 24.32,
+      "transcoded": true,
+      "bytes": 1691497,
+      "sha256": "3170f70ee50443603e3bcf9be28f3e40a6d68a4c93c79fbf413fa6538e091d98",
+      "orig_name": "002_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 676,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 54581,
+      "sha256": "0752c909db148d00b42e62cd9d26d92d13b02444d4aa53f231ed37f30bfac17f",
+      "orig_name": "002_1_thumb.jpg"
+    }
+  ]
+}

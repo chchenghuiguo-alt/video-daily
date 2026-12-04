@@ -1,0 +1,55 @@
+{
+  "schema_version": 2,
+  "id": "006",
+  "date": "2026-12-04",
+  "title": "Physical Intelligence 开放 API 首批用户：YC 初创 Rodeo 用 π 模型让机械臂给汽车做保养",
+  "summary": "Physical Intelligence（@physical_int）12 月 4 日 05:57（UTC+8）发帖：Rodeo Robotics（YC F26）正用 Pi API 打造汽车保养机器人（约 166 赞、1.3 万浏览）。Rodeo 创始人 Michael Hazard（@michael_hazard_）05:12 在 YC Demo Day 当天宣布与 Physical Intelligence 合作，称 Pi 最新模型的细粒度指令跟随和记忆能力，让 Rodeo 能准确完成长流程保养任务，“更多内容即将公布”。约 7 秒视频：双臂机械臂在发动机舱里拿漏斗加注液体、夹电池线等操作，画面角标“Rodeo × π”。",
+  "category": "具身智能/模型商用",
+  "company": "Physical Intelligence、Rodeo Robotics",
+  "source": "X：@physical_int（官方）、@michael_hazard_（Rodeo 创始人，第一手）",
+  "source_url": "https://x.com/michael_hazard_/status/2128598322395115596",
+  "published_at": "2026-12-04T05:12:42+08:00",
+  "collected_at": "2026-12-04T09:00:55+08:00",
+  "engagement": {
+    "likes": 72,
+    "reposts": 3,
+    "replies": 8,
+    "views": 17341
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "视频只有约 7 秒，是否全自主、是否加速未说明",
+    "具体能做哪些保养项目、是否已有客户未公布",
+    "Pi API 的开放范围、价格未在帖中说明"
+  ],
+  "credit": "来源：X @michael_hazard_",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 608,
+      "codec": "h264",
+      "fps": 23.98,
+      "has_audio": false,
+      "duration": 6.51,
+      "transcoded": true,
+      "bytes": 466724,
+      "sha256": "12aec3e054efaa93e65c062e00adc549838d4c1cec893f97510678be47782311",
+      "orig_name": "006_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 676,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 62306,
+      "sha256": "bd87958b4d2a6c4fe6dd70e3f19d43d8389279883642a206e95affacc6b21cb3",
+      "orig_name": "006_1_thumb.jpg"
+    }
+  ]
+}

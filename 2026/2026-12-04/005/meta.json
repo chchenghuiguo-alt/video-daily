@@ -1,0 +1,42 @@
+{
+  "schema_version": 2,
+  "id": "005",
+  "date": "2026-12-04",
+  "title": "美国空军合同：Agility 人形机器人 Digit 将和无人机、机器狗组队检查飞机",
+  "summary": "Agility Robotics（@agilityrobotics）12 月 4 日 05:14（UTC+8）发帖：Asylon Robotics（@asylonrobotics）拿下美国空军 SBIR 合同，将把 Digit 人形机器人接入佐治亚州罗宾斯空军基地的飞机检查。官方新闻稿（12-03）称：这是一份为期 18 个月的 SBIR 直通二期合同，Asylon 主导，把 Digit 接入其 DroneIQ 指挥控制平台，与已在基地做目视检查的 Guardian 无人机、DroneDog 四足机器人协同；还要开发“智能体 AI 车队管理器”，让一名操作员同时指派空中、地面和人形机器人；目标是任务时间最多缩短 50%、一人监管 5 台以上机器人，把检查从数天/数周缩短到数小时。配图为虚化的 Digit 加 Agility 与 Asylon 两家 logo 的合作海报。约 52 赞。",
+  "category": "人形机器人/国防应用",
+  "company": "Agility Robotics、Asylon Robotics",
+  "source": "X：@agilityrobotics（官方）；Agility 官网新闻稿",
+  "source_url": "https://x.com/agilityrobotics/status/2128598699513446885",
+  "published_at": "2026-12-04T05:14:12+08:00",
+  "collected_at": "2026-12-04T09:00:55+08:00",
+  "engagement": {
+    "likes": 52,
+    "reposts": 7,
+    "replies": 2,
+    "views": 5263
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "新闻稿称“数百万美元级”合同；MEKAWIRE 引空军公告称金额 1,999,698 美元（不到 200 万），两者说法不一，金额以公告为准待核实",
+    "缩短 50%、一人管 5 台是项目目标，不是已有结果",
+    "Digit 具体做哪些检查、用第几代 Digit 未公布",
+    "只有一张合作海报（非实拍作业画面），无视频"
+  ],
+  "credit": "来源：X @agilityrobotics",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1920,
+      "h": 1280,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 102999,
+      "sha256": "91d8be3c5d3b95f7226c318ffad586470e3e1aad30fc9f73667c235d2e86d02d",
+      "orig_name": "005_img1.jpg"
+    }
+  ]
+}
