@@ -1,0 +1,54 @@
+{
+  "schema_version": 2,
+  "id": "001",
+  "date": "2026-12-05",
+  "title": "特斯拉英国预告 Optimus 本周末现身伦敦 Battersea 电站：6 秒“手部”短片近 88 万浏览",
+  "summary": "特斯拉英国官方账号 @tesla_uk 12 月 5 日 02:54（UTC+8）发布 6 秒横屏短片，配文只有一句“Getting ready for tomorrow”（为明天做准备），画面是暗光里一只类人机械手的手指动作，并引用了此前预告“有位特别嘉宾要来”的帖子。多个账号据此转述：Optimus 将在 12 月 5 日至 6 日（周六、周日）9:30–23:00 出现在伦敦 Battersea Power Station 的节日冰场活动 Glide，可与机器人合影，现场还有 Cybertruck 等展示。该帖约 1.1 万赞、88 万浏览，是今天互动最高的机器人帖子。",
+  "category": "人形机器人/公开亮相",
+  "company": "Tesla",
+  "source": "X：@tesla_uk（特斯拉英国官方）；活动时间地点参考 @HessCone、@ExactSolid 等转述",
+  "source_url": "https://x.com/tesla_uk/status/2128925910955085884",
+  "published_at": "2026-12-05T02:54:25+08:00",
+  "collected_at": "2026-12-05T08:53:09+08:00",
+  "engagement": {
+    "likes": 11199,
+    "reposts": 964,
+    "replies": 232,
+    "views": 879850
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "短片没有说明是哪一代 Optimus，网上“Gen 3 首秀”的猜测没有官方依据（Grok 回复也称并非新一代发布）",
+    "活动时间 12 月 5–6 日 9:30–23:00、可合影等细节来自转述帖，被引用的原预告帖本次没有单独核对"
+  ],
+  "credit": "来源：X @tesla_uk",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 608,
+      "codec": "h264",
+      "fps": 100.0,
+      "has_audio": false,
+      "duration": 5.89,
+      "transcoded": true,
+      "bytes": 468996,
+      "sha256": "b26fd40fc273bb08a5823bcbc73702dc460593656edb8815a9ad2bec18054d27",
+      "orig_name": "001_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 676,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 26655,
+      "sha256": "63a914180859cfd7f2a506a532b4b9bc417c87b4b2be0f514321490697801eba",
+      "orig_name": "001_1_thumb.jpg"
+    }
+  ]
+}

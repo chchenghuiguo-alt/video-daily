@@ -1,0 +1,78 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-05",
+  "timezone": "Asia/Singapore",
+  "episode": 1,
+  "status": "pending",
+  "selection": "unknown",
+  "items": [
+    {
+      "id": "001",
+      "title": "特斯拉英国预告 Optimus 本周末现身伦敦 Battersea 电站：6 秒“手部”短片近 88 万浏览",
+      "selected": null,
+      "bytes": 495651,
+      "has_video": true,
+      "duration": 5.89
+    },
+    {
+      "id": "002",
+      "title": "特斯拉股东会期间发的“弗里蒙特 Optimus 产线已装好、年产 100 万”帖子被删除",
+      "selected": null,
+      "bytes": 142540,
+      "has_video": false,
+      "duration": null
+    },
+    {
+      "id": "003",
+      "title": "亚马逊 FAR 发布 FAR-1：620 亿参数全离散多模态基座模型，可实时感知、还能预测未来画面",
+      "selected": null,
+      "bytes": 3018064,
+      "has_video": true,
+      "duration": 43.599999999999994
+    },
+    {
+      "id": "004",
+      "title": "Machina Labs 在亚拉巴马州亨茨维尔开新厂 MACH-HAMMER：50 个机器人钣金单元造导弹部件，获超 8000 万美元",
+      "selected": null,
+      "bytes": 9365343,
+      "has_video": true,
+      "duration": 69.32
+    },
+    {
+      "id": "005",
+      "title": "地平线机器人 HoloBrain-0.5 + HoloMotion-2 上宇树 G1：开冰箱取水 20 次成功 16 次，乒乓球连续回球 18 拍",
+      "selected": null,
+      "bytes": 2077138,
+      "has_video": true,
+      "duration": 18.83
+    },
+    {
+      "id": "006",
+      "title": "Foundation 内斗升级：CEO 开除联合创始人 LeBlanc，对方起诉称其“连环欺诈”",
+      "selected": null,
+      "bytes": 82586,
+      "has_video": false,
+      "duration": null
+    },
+    {
+      "id": "007",
+      "title": "深圳街头机器人冰淇淋摊：一台陪聊、一台做冰淇淋，扫码 18 元一杯",
+      "selected": null,
+      "bytes": 12513172,
+      "has_video": true,
+      "duration": 74.91
+    },
+    {
+      "id": "008",
+      "title": "工信部拟定《人形机器人伦理设计要求》等 9 项强制性国标：开机要持续提示“我是机器人”，限制过度情感陪伴",
+      "selected": null,
+      "bytes": 0,
+      "has_video": false,
+      "duration": null
+    }
+  ],
+  "order": [],
+  "total_bytes": 27694494,
+  "updated_at": "2026-12-05T08:53:09+08:00",
+  "notes": "用户尚未选择条目：上传了当天收集的全部条目，selected=null，order 为空。"
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": 2,
+  "id": "007",
+  "date": "2026-12-05",
+  "title": "深圳街头机器人冰淇淋摊：一台陪聊、一台做冰淇淋，扫码 18 元一杯",
+  "summary": "个人用户 @hiroe_yoshida 12 月 5 日 00:58（UTC+8）发布约 75 秒竖屏视频：在深圳带女儿买冰淇淋，遇到两台机器人摆的摊，扫码下单 18 元人民币一杯，一台机器人负责聊天，一台负责做冰淇淋；家里老人和机器人聊了半天，说过几年机器人便宜了要买两台，一台陪聊天、一台干家务。适合作为“机器人进入日常生活”的街拍 B-roll。",
+  "category": "服务机器人/街头实拍",
+  "company": "未知品牌",
+  "source": "X：@hiroe_yoshida（个人号实拍）",
+  "source_url": "https://x.com/hiroe_yoshida/status/2128896830255906921",
+  "published_at": "2026-12-05T00:58:51+08:00",
+  "collected_at": "2026-12-05T08:53:09+08:00",
+  "engagement": {
+    "likes": 18,
+    "reposts": 2,
+    "replies": 1,
+    "views": 918
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "机器人品牌、具体地点未说明",
+    "价格 18 元为发帖人自述"
+  ],
+  "credit": "来源：X @hiroe_yoshida",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 608,
+      "h": 1080,
+      "codec": "h264",
+      "fps": 30.0,
+      "has_audio": true,
+      "duration": 74.91,
+      "transcoded": true,
+      "bytes": 12439189,
+      "sha256": "3d9ca450fd4e43bee3edc59760aca1db2df551be9c77432cd1a8a5e0062498be",
+      "orig_name": "007_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 675,
+      "h": 1200,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 73983,
+      "sha256": "38c89e7adc439b884ebf68ad3dc6680c3c912b7cee058959c089c30546d97ea7",
+      "orig_name": "007_1_thumb.jpg"
+    }
+  ]
+}

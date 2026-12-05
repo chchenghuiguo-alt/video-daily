@@ -1,0 +1,52 @@
+{
+  "schema_version": 2,
+  "id": "002",
+  "date": "2026-12-05",
+  "title": "特斯拉股东会期间发的“弗里蒙特 Optimus 产线已装好、年产 100 万”帖子被删除",
+  "summary": "接昨天（12-04）002 条。@TheHumanoidHub 12 月 4 日 08:46（UTC+8）发帖指出：特斯拉官方账号在股东大会期间发过一条帖子，随后删除。截图里的原文是：“弗里蒙特工厂的 Optimus 产线已安装并调试完成（100 万台/年），德州年产 1000 万台的工厂也在推进中；首个 Optimus Academy 目前正被用于……”，第二张截图是帖子已打不开的页面。马斯克在台上的说法是“开始启动弗里蒙特产线，最终目标年产 100 万台”。HumanoidHub 推测删帖是因为“已装好、100 万/年”的措辞不准确。该帖约 131 赞、1.7 万浏览。",
+  "category": "人形机器人/量产",
+  "company": "Tesla",
+  "source": "X：@TheHumanoidHub（聚合号，含删帖截图）",
+  "source_url": "https://x.com/TheHumanoidHub/status/2128652145927098781",
+  "published_at": "2026-12-04T08:46:34+08:00",
+  "collected_at": "2026-12-05T08:53:09+08:00",
+  "engagement": {
+    "likes": 131,
+    "reposts": 6,
+    "replies": 14,
+    "views": 17191
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "删帖原因特斯拉没有说明，“措辞不准确”是 HumanoidHub 的推测",
+    "截图来自 HumanoidHub，原帖已删除，无法直接核对全文",
+    "剪辑时注意：昨天 002 条里“年产 100 万”是长期目标，不是已建成产能"
+  ],
+  "credit": "来源：X @TheHumanoidHub",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1290,
+      "h": 1232,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 108113,
+      "sha256": "6060406b32254957f25d3134f3ba603f3999fe3d12e7ff73c24d6eff661c595b",
+      "orig_name": "002_img1.jpg"
+    },
+    {
+      "file": "images/02.jpg",
+      "type": "image",
+      "w": 1290,
+      "h": 1448,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 34427,
+      "sha256": "b884d194d32e175fb0271d3575eb53551228387ea447cee46e753a7c35e194ad",
+      "orig_name": "002_img2.jpg"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "schema_version": 2,
+  "id": "003",
+  "date": "2026-12-05",
+  "title": "亚马逊 FAR 发布 FAR-1：620 亿参数全离散多模态基座模型，可实时感知、还能预测未来画面",
+  "summary": "亚马逊 FAR（Frontier AI & Robotics）研究员 @largelymfs 12 月 5 日 03:22（UTC+8）发布 7 条长帖：FAR-1 是一个 620 亿参数（62B）的“全离散全模态模型”，是 FAR 所有产品背后的基座模型，面向通用感知、开放世界理解与推理和快速推理。帖子称：在开放词汇分割、任意视角深度估计、相机位姿估计等任务上比肩或超过专用模型和前沿 VLM；开放世界理解明显强于主流 VLA 背后的基座模型；能以约 5 Hz 实时出答案，比前沿 VLM 更快更省；它也是世界模型，能为机器人任务生成未来 RGB 画面及对应分割掩码和深度图（第 5 条视频演示叠裤子、叠帽子）。后续会介绍如何以 FAR-1 为基础做机器人导航等。同在亚马逊 FAR 的 @pabbeel 转发称，近几个月 AI/机器人最清楚的教训是强大的多模态基座模型将是关键。首帖约 488 赞、4.2 万浏览。",
+  "category": "具身智能/基座模型",
+  "company": "Amazon FAR",
+  "source": "X：@largelymfs（亚马逊 FAR 研究员，发布长帖）、@pabbeel；博客和技术报告见帖内链接",
+  "source_url": "https://x.com/largelymfs/status/2128933078093717749",
+  "published_at": "2026-12-05T03:22:54+08:00",
+  "collected_at": "2026-12-05T08:53:09+08:00",
+  "engagement": {
+    "likes": 16,
+    "reposts": 0,
+    "replies": 1,
+    "views": 2590
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "所有基准对比、“约 5 Hz”均为团队自报，技术报告本次未细读核对",
+    "是否开源未说明，回复区有人询问，暂无官方答复",
+    "演示视频中的叠衣/叠帽画面是 FAR-1 生成的未来帧，不是真机实拍，剪辑时须注明"
+  ],
+  "credit": "来源：X @largelymfs",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 608,
+      "codec": "h264",
+      "fps": 30.0,
+      "has_audio": true,
+      "duration": 36.8,
+      "transcoded": true,
+      "bytes": 2412363,
+      "sha256": "2aea45c6ccfd8d6670957e73e4f60f3bc425400322fa034c6d4a1d52dd5626a3",
+      "orig_name": "003_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 676,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 58046,
+      "sha256": "1b718fa58fe31c19078e8a1b92ff0ac9934b56eccf508541a13409c382c03e8e",
+      "orig_name": "003_1_thumb.jpg"
+    },
+    {
+      "file": "videos/02.mp4",
+      "type": "video",
+      "w": 976,
+      "h": 720,
+      "codec": "h264",
+      "fps": 30.0,
+      "has_audio": false,
+      "duration": 6.8,
+      "transcoded": true,
+      "bytes": 385637,
+      "sha256": "fbcbc34441cb9c7d70608e6ce456a03ffd6ab8b10b8974d2c4f79cba166a2f47",
+      "orig_name": "003_2.mp4"
+    },
+    {
+      "file": "images/02.jpg",
+      "type": "image",
+      "w": 976,
+      "h": 720,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 95192,
+      "sha256": "ac79bc48fa62faa5dcfd982fbd8f8a6b2c415414c5f40d221dd6b2b46868b2ce",
+      "orig_name": "003_2_thumb.jpg"
+    },
+    {
+      "file": "images/03.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 520,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 66826,
+      "sha256": "ded80e8494354c2fbbd08f96120ed438b4ea783b927a6aceff0ba3d51cde550a",
+      "orig_name": "003_img1.jpg"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": 2,
+  "id": "005",
+  "date": "2026-12-05",
+  "title": "地平线机器人 HoloBrain-0.5 + HoloMotion-2 上宇树 G1：开冰箱取水 20 次成功 16 次，乒乓球连续回球 18 拍",
+  "summary": "@XRoboHub 12 月 4 日 16:18（UTC+8）发布约 19 秒视频：地平线机器人（Horizon Robotics）把两个模型配在一台宇树 G1 上，HoloBrain-0.5 规划下一步动作，HoloMotion-2 负责全身协调迈步、伸手和抓取。帖子称在真机实验中，G1 从冰箱里取出一瓶水 20 次成功 16 次（视频为 2 倍速），拿起衣服递给人 20 次成功 17 次；团队还把 HoloMotion-2 改用于乒乓球，最多连续回球 18 拍。其他转述补充：地平线实验室同时公布 LoFT（视频几何基础模型）、HoloBrain-0.5（具身操作基座）、HoloMotion-2（全身控制）三项成果；HoloMotion-2 技术报告日期为 11 月 30 日，使用约 2970 小时动作数据、50 Hz 运行。",
+  "category": "人形机器人/全身控制",
+  "company": "Horizon Robotics（地平线）",
+  "source": "X：@XRoboHub（搬运/聚合号，原始出处为地平线技术报告与演示视频）；补充参考 @OmnimesOfficial、@suchagreatthing",
+  "source_url": "https://x.com/XRoboHub/status/2128765760235520309",
+  "published_at": "2026-12-04T16:18:02+08:00",
+  "collected_at": "2026-12-05T08:53:09+08:00",
+  "engagement": {
+    "likes": 41,
+    "reposts": 6,
+    "replies": 7,
+    "views": 2233
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "成功率、18 拍连续回球均为地平线自报（经转述），技术报告未直接核对",
+    "技术报告 11 月 30 日已发布，本条不是 24 小时内首发，近两天才在 X 上扩散",
+    "视频由聚合号发布，未找到地平线官方 X 原帖"
+  ],
+  "credit": "来源：X @XRoboHub",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 608,
+      "codec": "h264",
+      "fps": 30.0,
+      "has_audio": false,
+      "duration": 18.83,
+      "transcoded": true,
+      "bytes": 1990787,
+      "sha256": "b3a7b51e348ff1c65c888137b0fc7cca9e4d1c9e6491be2b0c075b86c9294511",
+      "orig_name": "005_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 676,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 86351,
+      "sha256": "bafb269293c0e2483b4c87feed017825a81482a772b65bb3748cc3a8c5622114",
+      "orig_name": "005_1_thumb.jpg"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 2,
+  "id": "006",
+  "date": "2026-12-05",
+  "title": "Foundation 内斗升级：CEO 开除联合创始人 LeBlanc，对方起诉称其“连环欺诈”",
+  "summary": "据 @TheHumanoidHub 12 月 4 日 12:07（UTC+8）转述 CNBC 报道：人形机器人公司 Foundation 的 CEO Sankaet Pathak 开除了联合创始人 Mike LeBlanc，起因是 LeBlanc 要求追回 Pathak 用来买房的 460 万美元公司借款；LeBlanc 已提起不当解雇和诽谤诉讼，称 Pathak 是“连环欺诈者”。CNBC 上月曾报道 Pathak 向公司借款 460 万美元买豪宅，约一年后公司因资金压力拖欠工资。@mikekalilmfg 补充：一同被开除的还有数名员工，诉讼在洛杉矶提起；另一位联合创始人、Tribe Capital 的 Arjun Sethi 也已离开；公司 11 月底补发了拖欠的工资，但之后又一次未按时发薪。配图为 Pathak 与 LeBlanc 和 Phantom 机器人的合照。",
+  "category": "行业/公司治理",
+  "company": "Foundation",
+  "source": "X：@TheHumanoidHub、@mikekalilmfg（均转述 CNBC）",
+  "source_url": "https://x.com/TheHumanoidHub/status/2128702801647948127",
+  "published_at": "2026-12-04T12:07:51+08:00",
+  "collected_at": "2026-12-05T08:53:09+08:00",
+  "engagement": {
+    "likes": 70,
+    "reposts": 0,
+    "replies": 4,
+    "views": 8762
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "“连环欺诈者”等为诉状中的指控，未经法院认定",
+    "CNBC 原文本次未直接打开核对，内容来自两个转述帖",
+    "“再次未按时发薪”“Eric Trump 是否仍参与”来自 @mikekalilmfg，未核对"
+  ],
+  "credit": "来源：X @TheHumanoidHub",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 978,
+      "h": 578,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 82586,
+      "sha256": "3d535e3051e7db43a2a3cccf518c11d8a1bcb97eb3ebc7b5679547d50e5bef0a",
+      "orig_name": "006_img1.jpg"
+    }
+  ]
+}
