@@ -1,0 +1,54 @@
+{
+  "schema_version": 2,
+  "id": "002",
+  "date": "2026-12-06",
+  "title": "Figure 机器人自主推开园区“最重的门”走出去：Brett Adcock 发 8 秒视频，12 万浏览",
+  "summary": "Figure 创始人 @adcock_brett 12 月 6 日 03:18（UTC+8）发布 8 秒竖屏视频，配文只有一句“Heaviest door on campus, autonomous”（园区里最重的门，自主完成）。画面是 Figure 人形机器人用手推开一扇厚重的玻璃门，走到室外。@TheHumanoidHub 转发同一视频称“机器人逃出了实验室”。该帖约 1983 赞、12 万浏览，是今天互动最高的机器人帖子。",
+  "category": "人形机器人/自主操作",
+  "company": "Figure",
+  "source": "X：@adcock_brett（Figure 创始人）",
+  "source_url": "https://x.com/adcock_brett/status/2129294449184563449",
+  "published_at": "2026-12-06T03:18:51+08:00",
+  "collected_at": "2026-12-06T08:50:55+08:00",
+  "engagement": {
+    "likes": 1983,
+    "reposts": 122,
+    "replies": 148,
+    "views": 120340
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "“自主完成”为创始人自述，未说明是否剪辑、是否多次尝试",
+    "视频中机器人型号未说明（可能是 F.03，未确认）"
+  ],
+  "credit": "来源：X @adcock_brett",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 714,
+      "h": 1080,
+      "codec": "h264",
+      "fps": 60.0,
+      "has_audio": true,
+      "duration": 7.96,
+      "transcoded": true,
+      "bytes": 2200968,
+      "sha256": "33540f405915fce149f523d0467626f00839d6b645ad45b29a957b89332e46e3",
+      "orig_name": "002_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 793,
+      "h": 1200,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 121996,
+      "sha256": "3de39cd9126679853df2a294fc92bd60555f15df7d96f5acf992e05a8329fddf",
+      "orig_name": "002_1_thumb.jpg"
+    }
+  ]
+}

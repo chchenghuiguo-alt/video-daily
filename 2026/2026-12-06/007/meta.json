@@ -1,0 +1,55 @@
+{
+  "schema_version": 2,
+  "id": "007",
+  "date": "2026-12-06",
+  "title": "宇树 G1 学会打网球：ATHLETE 策略让人形机器人跑位并正反手回球",
+  "summary": "@LeoKharon 12 月 5 日 21:04（UTC+8）发布约 53 秒视频，介绍研究 ATHLETE：一个反应式策略，让宇树 G1 人形机器人跑向来球、用固定在右手上的球拍（3D 打印接头）打正手和反手。帖子称参考动作来自 16 段 LAFAN1 走跑片段和从一段 10 分钟练习视频里切出的 164 次击球（97 次正手、67 次反手），用 GVHMR 重建、GMR 重定向到 G1；训练分三步（教师策略、在线 DAgger 蒸馏学生策略、PPO 网球奖励微调），在 mjlab（MuJoCo）里完成。真机上球和机器人位置来自外部动作捕捉系统，29 关节策略在一台 RTX 5070 Ti 笔记本上以 50 Hz 运行。",
+  "category": "人形机器人/运动控制",
+  "company": "研究团队（使用宇树 G1）",
+  "source": "X：@LeoKharon（聚合/解读号，原始出处为 ATHLETE 论文团队）",
+  "source_url": "https://x.com/LeoKharon/status/2129200270970118279",
+  "published_at": "2026-12-05T21:04:37+08:00",
+  "collected_at": "2026-12-06T08:50:55+08:00",
+  "engagement": {
+    "likes": 13,
+    "reposts": 0,
+    "replies": 6,
+    "views": 905
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "论文作者、单位和发布日期帖子未写明，本次未核对",
+    "真机依赖外部动作捕捉，不是机器人自带视觉",
+    "视频中有人脸被模糊处理"
+  ],
+  "credit": "来源：X @LeoKharon",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 608,
+      "codec": "h264",
+      "fps": 30.0,
+      "has_audio": false,
+      "duration": 53.0,
+      "transcoded": true,
+      "bytes": 3882311,
+      "sha256": "34b92c63e24d8f22888d2c07f72593f4dca177c33dba7932fc93dd06cf2faea6",
+      "orig_name": "007_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 676,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 117602,
+      "sha256": "f3cc04aedd5d5a7436cab4d514cf066d6ed5eda5f94b957547cfe19aabd6a8d5",
+      "orig_name": "007_1_thumb.jpg"
+    }
+  ]
+}

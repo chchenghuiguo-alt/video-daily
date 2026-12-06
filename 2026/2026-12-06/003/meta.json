@@ -1,0 +1,55 @@
+{
+  "schema_version": 2,
+  "id": "003",
+  "date": "2026-12-06",
+  "title": "银河通用 Galbot 机器人手转笔：从仿真直迁 0% 到真机 98% 成功率，10 种花式",
+  "summary": "@IlirAliu_ 12 月 5 日 15:00（UTC+8）转发银河通用（@GalbotRobotics）的 RoboPSer 演示视频（约 5 分钟，横屏）：灵巧手转笔，直接从仿真迁移到真机成功率是 0%；靠人工引导纠错、混合仿真器和在真机上做残差强化学习，最终 10 种转笔花式平均成功率 98%。帖子称转速约为此前工作的近 3 倍，真机试验 500 次、可连续转笔 20 多分钟；部署时只用手自身的关节传感，不用摄像头看笔，也没有触觉皮肤。另有账号称论文 12 月 1 日更新、Galbot 12 月 4 日发布演示，合作方有清华、北大。",
+  "category": "具身智能/灵巧手",
+  "company": "Galbot（银河通用）",
+  "source": "X：@IlirAliu_（聚合号，视频来自 @GalbotRobotics）；补充参考 @MPhuong609、@verukhimov",
+  "source_url": "https://x.com/IlirAliu_/status/2129108607702610255",
+  "published_at": "2026-12-05T15:00:23+08:00",
+  "collected_at": "2026-12-06T08:50:55+08:00",
+  "engagement": {
+    "likes": 51,
+    "reposts": 8,
+    "replies": 10,
+    "views": 4015
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "98% 成功率、近 3 倍转速等数字均为团队自报",
+    "Galbot 官方原帖发于 12 月 4 日，本次未直接核对；本条是 24 小时内在 X 上扩散的版本",
+    "视频约 5 分钟，含大量图表页面，剪辑时挑真机转笔片段"
+  ],
+  "credit": "来源：X @IlirAliu_",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 608,
+      "codec": "h264",
+      "fps": 30.0,
+      "has_audio": true,
+      "duration": 296.84,
+      "transcoded": true,
+      "bytes": 29967475,
+      "sha256": "a9217c9825404b7d90298588b3ae01cd2d9af476bb2c712606230434d131c93e",
+      "orig_name": "003_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 676,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 54757,
+      "sha256": "60160a85ef01d59880136f946426c3540733c89e5079671bd5b4460cc5084fd8",
+      "orig_name": "003_1_thumb.jpg"
+    }
+  ]
+}

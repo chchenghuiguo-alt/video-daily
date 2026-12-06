@@ -1,0 +1,70 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-06",
+  "timezone": "Asia/Singapore",
+  "episode": 1,
+  "status": "pending",
+  "selection": "unknown",
+  "items": [
+    {
+      "id": "001",
+      "title": "特斯拉 Optimus 现身伦敦 Battersea 电站圣诞活动：挥手、递小盒子，今天（12 月 6 日）还在",
+      "selected": null,
+      "bytes": 5726818,
+      "has_video": true,
+      "duration": 26.75
+    },
+    {
+      "id": "002",
+      "title": "Figure 机器人自主推开园区“最重的门”走出去：Brett Adcock 发 8 秒视频，12 万浏览",
+      "selected": null,
+      "bytes": 2322964,
+      "has_video": true,
+      "duration": 7.96
+    },
+    {
+      "id": "003",
+      "title": "银河通用 Galbot 机器人手转笔：从仿真直迁 0% 到真机 98% 成功率，10 种花式",
+      "selected": null,
+      "bytes": 30022232,
+      "has_video": true,
+      "duration": 296.84
+    },
+    {
+      "id": "004",
+      "title": "2026 人形机器人与具身智能实景实训挑战赛在马鞍山开幕：13 个赛项、百余支队伍",
+      "selected": null,
+      "bytes": 22358646,
+      "has_video": true,
+      "duration": 114.81
+    },
+    {
+      "id": "005",
+      "title": "珠海航展上的云深处 DR02 人形机器人：双手换成了自动步枪？",
+      "selected": null,
+      "bytes": 387320,
+      "has_video": false,
+      "duration": null
+    },
+    {
+      "id": "006",
+      "title": "腾讯开源分层具身智能架构 Apexio-1.0：大模型按需唤醒，认知算力省约 74%，长程任务成功率 95%",
+      "selected": null,
+      "bytes": 76011,
+      "has_video": false,
+      "duration": null
+    },
+    {
+      "id": "007",
+      "title": "宇树 G1 学会打网球：ATHLETE 策略让人形机器人跑位并正反手回球",
+      "selected": null,
+      "bytes": 3999913,
+      "has_video": true,
+      "duration": 53.0
+    }
+  ],
+  "order": [],
+  "total_bytes": 64893904,
+  "updated_at": "2026-12-06T08:50:55+08:00",
+  "notes": "用户尚未选择条目：上传了当天收集的全部条目，selected=null，order 为空。"
+}

@@ -1,0 +1,63 @@
+{
+  "schema_version": 2,
+  "id": "005",
+  "date": "2026-12-06",
+  "title": "珠海航展上的云深处 DR02 人形机器人：双手换成了自动步枪？",
+  "summary": "制造业博主 @mikekalilmfg 12 月 6 日 01:31（UTC+8）发了 3 张照片，称云深处（Deep Robotics）的 DR02 人形机器人出现在中国珠海航展，“手部装的是自动步枪，而不是机械手”。照片里是一台深灰色人形机器人，前臂末端装有枪械状装置。同日多条帖子转述“中国发布人形机器人士兵”的视频报道。该帖约 61 赞、5800 浏览。",
+  "category": "人形机器人/军事",
+  "company": "Deep Robotics（云深处）",
+  "source": "X：@mikekalilmfg（个人号，照片原始出处未注明）",
+  "source_url": "https://x.com/mikekalilmfg/status/2129267417436307658",
+  "published_at": "2026-12-06T01:31:26+08:00",
+  "collected_at": "2026-12-06T08:50:55+08:00",
+  "engagement": {
+    "likes": 61,
+    "reposts": 7,
+    "replies": 4,
+    "views": 5760
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "机器人是否为 DR02、是否由云深处展出，云深处官方未确认",
+    "“装自动步枪”是发帖人对照片的描述，是否为真枪或模型不明",
+    "珠海航展机器人（“大圣”人形、机器狼）12-03 已收，本条是新角度，剪辑时注意别重复"
+  ],
+  "credit": "来源：X @mikekalilmfg",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1290,
+      "h": 1810,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 166858,
+      "sha256": "5c2257d601fb2b4f1b8ea8ff3fd14733622f3edd53217cd9514683c0ed3df50a",
+      "orig_name": "005_img1.jpg"
+    },
+    {
+      "file": "images/02.jpg",
+      "type": "image",
+      "w": 1290,
+      "h": 1330,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 88232,
+      "sha256": "25c266adf4b9e5412dad68f76b4066355e203e7b732dbecd45c7a71ce0b0a07c",
+      "orig_name": "005_img2.jpg"
+    },
+    {
+      "file": "images/03.jpg",
+      "type": "image",
+      "w": 1290,
+      "h": 2040,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 132230,
+      "sha256": "a4f1a940bab6ef9147ed8a24fd6e78f7e3bec4d9fae8f6a5b5a7da30e3dac1a1",
+      "orig_name": "005_img3.jpg"
+    }
+  ]
+}

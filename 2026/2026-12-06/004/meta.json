@@ -1,0 +1,79 @@
+{
+  "schema_version": 2,
+  "id": "004",
+  "date": "2026-12-06",
+  "title": "2026 人形机器人与具身智能实景实训挑战赛在马鞍山开幕：13 个赛项、百余支队伍",
+  "summary": "新华社中文账号 @XinhuaChinese 12 月 5 日 19:34（UTC+8）发布约 66 秒视频：12 月 5 日，2026 人形机器人与具身智能实景实训挑战赛在安徽马鞍山开幕，围绕“具身智能+物流、制造、服务、安全、文体”五大场景设 13 个赛项，吸引全国百余支队伍参赛。@techniahqrobot 补充的 48 秒视频称，人形机器人在比赛中给超市货架补货、分拣不同形状包裹、做家务、打乒乓球，四足机器人在崎岖地形上越障。",
+  "category": "人形机器人/赛事",
+  "company": "赛事（多家参赛）",
+  "source": "X：@XinhuaChinese（新华社中文）；补充视频 @techniahqrobot",
+  "source_url": "https://x.com/XinhuaChinese/status/2129177597619961951",
+  "published_at": "2026-12-05T19:34:32+08:00",
+  "collected_at": "2026-12-06T08:50:55+08:00",
+  "engagement": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 0,
+    "views": 1551
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "比赛结果尚未公布",
+    "@techniahqrobot 视频的原始出处不明"
+  ],
+  "credit": "来源：X @XinhuaChinese",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 608,
+      "codec": "h264",
+      "fps": 30.0,
+      "has_audio": true,
+      "duration": 66.47,
+      "transcoded": true,
+      "bytes": 11530049,
+      "sha256": "19a904f0a4079317e827731779dc54e7a037e4ae6784537619601a531b85056c",
+      "orig_name": "004_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 676,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 125360,
+      "sha256": "03c1411d3b4c0a4f15700c099e0175c88e122f7a2c3cf96ab2bbaa511f50365a",
+      "orig_name": "004_1_thumb.jpg"
+    },
+    {
+      "file": "videos/02.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 604,
+      "codec": "h264",
+      "fps": 30.0,
+      "has_audio": true,
+      "duration": 48.34,
+      "transcoded": true,
+      "bytes": 10653408,
+      "sha256": "1c3026f4e68282954f2b52f0ed6e28242bd10a408e6a85c2d6da07cbff2d7131",
+      "orig_name": "004_2.mp4"
+    },
+    {
+      "file": "images/02.jpg",
+      "type": "image",
+      "w": 1080,
+      "h": 608,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 49829,
+      "sha256": "835788e0c2a5c097b81e711f131227ee66cf4c2ff63a773a5d11b97b82c19df8",
+      "orig_name": "004_2_thumb.jpg"
+    }
+  ]
+}
