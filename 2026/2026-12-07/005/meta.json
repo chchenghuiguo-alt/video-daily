@@ -1,0 +1,54 @@
+{
+  "schema_version": 2,
+  "id": "005",
+  "date": "2026-12-07",
+  "title": "宇树 G1 学《蝙蝠侠：黑暗骑士崛起》“越狱一跳”：仿真里强化学习，自己学会攀爬和飞跃",
+  "summary": "@nirajpudasaini 12 月 6 日 09:38（UTC+8）发布约 35 秒横屏视频：他在仿真中让宇树 G1 人形机器人复刻电影《黑暗骑士崛起》里从地牢深坑攀爬、跃出的桥段。帖子称仿真使用 G1 真实的力矩限制，用强化学习训练，目标只是跟随关键姿态，物理没改，攀爬和跳跃要机器人自己学。视频中有不同训练迭代（Iteration 0 至 4000）对比画面，以及电影原片小窗对照。",
+  "category": "人形机器人/仿真",
+  "company": "个人项目（使用宇树 G1 模型）",
+  "source": "X：@nirajpudasaini（个人开发者，第一手）",
+  "source_url": "https://x.com/nirajpudasaini/status/2129390057970708988",
+  "published_at": "2026-12-06T09:38:46+08:00",
+  "collected_at": "2026-12-07T08:52:46+08:00",
+  "engagement": {
+    "likes": 110,
+    "reposts": 7,
+    "replies": 9,
+    "views": 5225
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "纯仿真，没有真机",
+    "画面含电影片段小窗，剪辑时注意版权，建议裁掉"
+  ],
+  "credit": "来源：X @nirajpudasaini",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 608,
+      "codec": "h264",
+      "fps": 24.0,
+      "has_audio": true,
+      "duration": 35.09,
+      "transcoded": true,
+      "bytes": 6696045,
+      "sha256": "b2835a479131670ac463242e29c1689108535299ab80f0fe7bf4b3dc50feac71",
+      "orig_name": "005_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 676,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 98725,
+      "sha256": "0030662cd3379c963f828fc5304670a0292d5234f306e8eec5748c1200bccbb2",
+      "orig_name": "005_1_thumb.jpg"
+    }
+  ]
+}

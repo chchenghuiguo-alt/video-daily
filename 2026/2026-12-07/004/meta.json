@@ -1,0 +1,55 @@
+{
+  "schema_version": 2,
+  "id": "004",
+  "date": "2026-12-07",
+  "title": "亚马逊与 UC 伯克利：宇树 G1 靠深度相机自己判断怎么过障碍，能爬上约 1.25 米高台",
+  "summary": "西语科技号 @houseperu 12 月 7 日 02:40（UTC+8）发布约 34 秒横屏视频，称亚马逊和加州大学伯克利分校让宇树 G1 人形机器人自主跑酷：用深度相机观察每个障碍，自己决定跨过、爬上、跳过还是翻滚下来；能爬上约 1.25 米、接近自身身高的障碍，障碍被临时挪动也能适应；目标是让这类机器人以后在工地、灾区干活。画面是 G1 在仓库式场地里跳上箱子、从高台落下。",
+  "category": "人形机器人/运动控制",
+  "company": "Amazon、UC Berkeley（使用宇树 G1）",
+  "source": "X：@houseperu（西语聚合号，原始出处未注明）",
+  "source_url": "https://x.com/houseperu/status/2129647238146101533",
+  "published_at": "2026-12-07T02:40:43+08:00",
+  "collected_at": "2026-12-07T08:52:46+08:00",
+  "engagement": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 0,
+    "views": 97
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "研究团队、论文名称和发布日期未注明，本次未找到原始出处",
+    "1.25 米等数字来自转述",
+    "帖子互动很低（约 3 赞、97 浏览）"
+  ],
+  "credit": "来源：X @houseperu",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 608,
+      "codec": "h264",
+      "fps": 30.0,
+      "has_audio": true,
+      "duration": 33.72,
+      "transcoded": true,
+      "bytes": 5521032,
+      "sha256": "3a4740c79a5a9b8ff44c8a7e67eb4f708ea9cf1d4805a64dabe9cb5aa0af9ef9",
+      "orig_name": "004_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 676,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 64270,
+      "sha256": "e6e65d0533e17aeed587e509050d914217b69fb0828192edbe70a5a86a63dae9",
+      "orig_name": "004_1_thumb.jpg"
+    }
+  ]
+}

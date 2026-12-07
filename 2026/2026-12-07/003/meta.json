@@ -1,0 +1,55 @@
+{
+  "schema_version": 2,
+  "id": "003",
+  "date": "2026-12-07",
+  "title": "Light Origins 人形机器人跑酷：一个策略完成跳上 75 厘米台子、攀爬、翻越",
+  "summary": "@ctorobotics 12 月 6 日 23:00（UTC+8）转发约 106 秒横屏视频：公司 Light Origins（@LightOrigins_）发布 Light-Loco-Parkour，帖子称其人形机器人用单一 AI 控制策略完成跳跃、攀爬、翻越，在陌生地形中移动，靠强化学习和机载深度感知，根据不同障碍调整动作，不依赖预设动作序列。画面里有“CLIMB AND STEP / 75CM”“HIGH PLATFORM / 90CM”“SKILL TRANSITIONS”等字幕，水印为 YouTube @LightOrigins，并带日文字幕。",
+  "category": "人形机器人/运动控制",
+  "company": "Light Origins",
+  "source": "X：@ctorobotics（媒体聚合号，注明视频来自 @ZappyZappy7、公司 @LightOrigins_）",
+  "source_url": "https://x.com/ctorobotics/status/2129591696740483177",
+  "published_at": "2026-12-06T23:00:01+08:00",
+  "collected_at": "2026-12-07T08:52:46+08:00",
+  "engagement": {
+    "likes": 15,
+    "reposts": 2,
+    "replies": 1,
+    "views": 577
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "视频首发日期未知，可能不是 24 小时内首发",
+    "“单一策略”“不依赖预设动作”为公司说法",
+    "机器人型号、公司所在地帖子未说明"
+  ],
+  "credit": "来源：X @ctorobotics",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 608,
+      "codec": "h264",
+      "fps": 30.0,
+      "has_audio": true,
+      "duration": 105.88,
+      "transcoded": true,
+      "bytes": 12328665,
+      "sha256": "1de4395ec7e260786456a9413283929dda1444e7b74490c24dd781a9dc0f082e",
+      "orig_name": "003_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 676,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 107558,
+      "sha256": "94997f1f61743e823a347d14e989e6abbd1abfe13a456e2a0580234142e98c1a",
+      "orig_name": "003_1_thumb.jpg"
+    }
+  ]
+}

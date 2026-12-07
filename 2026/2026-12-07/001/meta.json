@@ -1,0 +1,81 @@
+{
+  "schema_version": 2,
+  "id": "001",
+  "date": "2026-12-07",
+  "title": "珠海航展前央视探馆：弹链供弹“霰弹机枪”机器狗号称“无人机终结者”，还有搭火箭筒的“机器虎”",
+  "summary": "两段央视军事（画面带“央视军事”台标）的航展探馆短视频在 X 上流传。第一段（@smilesongmywc1 12 月 6 日 09:38 UTC+8 发布，约 27 秒竖屏）：轮足式四足机器人背上装着一挺弹链供弹的霰弹机枪，字幕称“全球首款弹链供弹的霰弹机枪”、弹量大、射速快、供弹和抛壳全约束，无人机靠近到 100 米范围内就能打。发帖人称普通霰弹枪打二十多发要停，它一口气 100 发。第二段（@zhangwei382752 12 月 6 日 15:05 UTC+8 发布，约 24 秒竖屏）：记者探馆“全国首款机器虎”，字幕称可搭载 93 毫米火箭筒和榴弹发射器，体型比机器狗大。Sputnik 引用《南华早报》称：CCTV 称这是中国首款反无人机机枪式霰弹枪，装在一台四轮机器人上，射程约 100 米、载弹 100 发；“机器虎”装有两具火箭发射器和一具榴弹发射器。",
+  "category": "军用机器人/航展",
+  "company": "珠海航展（参展方见画面 NORINCO 字样，未确认）",
+  "source": "X：@smilesongmywc1、@zhangwei382752（个人号搬运央视军事视频）；文字补充 @SputnikInt 转述《南华早报》",
+  "source_url": "https://x.com/smilesongmywc1/status/2129389945622352382",
+  "published_at": "2026-12-06T09:38:19+08:00",
+  "collected_at": "2026-12-07T08:52:46+08:00",
+  "engagement": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 4,
+    "views": 641
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "“全球首款”“全国首款”为节目字幕说法",
+    "射程 100 米、100 发等参数出自节目和媒体转述，未独立核实",
+    "研制/参展单位未在帖子里说明（画面背景有 NORINCO 字样）",
+    "珠海航展机器人此前已收：12-03“大圣”和机器狼、12-06 云深处 DR02 持枪；本条是新装备（霰弹机枪机器狗、机器虎）"
+  ],
+  "credit": "来源：X @smilesongmywc1",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 608,
+      "h": 1080,
+      "codec": "h264",
+      "fps": 30.0,
+      "has_audio": true,
+      "duration": 27.05,
+      "transcoded": true,
+      "bytes": 5092865,
+      "sha256": "05b55184195274b824d48ca7a66a4741fcc37c10b221ed1ea46f9f0502fb30a2",
+      "orig_name": "001_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 675,
+      "h": 1200,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 97975,
+      "sha256": "c0bcf5cbabf6dab9522bf7a3a08cdbe8cadeabffc26f92ef35d9c6e734e5ba6a",
+      "orig_name": "001_1_thumb.jpg"
+    },
+    {
+      "file": "videos/02.mp4",
+      "type": "video",
+      "w": 608,
+      "h": 1080,
+      "codec": "h264",
+      "fps": 25.0,
+      "has_audio": true,
+      "duration": 23.89,
+      "transcoded": true,
+      "bytes": 4308931,
+      "sha256": "6d816f7e0f1f54117f1845533e397c4278045b21f93c60ccecdf1a77f78e200d",
+      "orig_name": "001_2.mp4"
+    },
+    {
+      "file": "images/02.jpg",
+      "type": "image",
+      "w": 675,
+      "h": 1200,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 79853,
+      "sha256": "5026e5de63d63ad6b5a1f999da0b74546a963064b09a881cfbe4cd0a2e1a7b65",
+      "orig_name": "001_2_thumb.jpg"
+    }
+  ]
+}

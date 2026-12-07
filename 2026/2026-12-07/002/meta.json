@@ -1,0 +1,54 @@
+{
+  "schema_version": 2,
+  "id": "002",
+  "date": "2026-12-07",
+  "title": "MIT 与 EPFL 仿潜鸟机器人：水下扑翼游泳，再冲出水面直接飞走，不到 300 克",
+  "summary": "聚合号 @IlirAliu_ 12 月 7 日 01:00（UTC+8）发布约 24 秒横屏视频：MIT 与 EPFL 以潜鸟、海鹦等会潜水的鸟为原型，做了一台不到 300 克的机器人，由机身、两片柔性扑翼和可转向尾翼组成，能在水下游，再扑翼冲出水面飞起。帖子称团队在水槽和湖里测试，找出翼面大小、扑动频率和尾翼角度怎样组合才能顺利穿过水面；研究发表在《Science》，由 Raphael Zufferey 牵头。视频里有湖面出水和实验室水槽出水画面。",
+  "category": "仿生机器人/研究",
+  "company": "MIT、EPFL",
+  "source": "X：@IlirAliu_（聚合号）",
+  "source_url": "https://x.com/IlirAliu_/status/2129622131805729035",
+  "published_at": "2026-12-07T01:00:57+08:00",
+  "collected_at": "2026-12-07T08:52:46+08:00",
+  "engagement": {
+    "likes": 79,
+    "reposts": 9,
+    "replies": 4,
+    "views": 3909
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "论文发表日期、题目帖子未写明，本次未核对《Science》原文",
+    "重量、测试细节均来自转述"
+  ],
+  "credit": "来源：X @IlirAliu_",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 608,
+      "codec": "h264",
+      "fps": 30.0,
+      "has_audio": true,
+      "duration": 23.61,
+      "transcoded": true,
+      "bytes": 3585122,
+      "sha256": "1b4a44cbf87f79db4636dfb663d67c2f6a85683e1abb6f1fdb4c84cb8e145db7",
+      "orig_name": "002_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1138,
+      "h": 640,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 39980,
+      "sha256": "977c02df8ba8e383df8d4f6c61d84d1a781db519274a48b72b440fc8b56b871f",
+      "orig_name": "002_1_thumb.jpg"
+    }
+  ]
+}

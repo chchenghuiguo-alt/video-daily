@@ -1,0 +1,54 @@
+{
+  "schema_version": 2,
+  "id": "006",
+  "date": "2026-12-07",
+  "title": "成都一公寓外卖“最后一段”交给机器人：多付 0.99 元，机器人坐电梯送到家门口",
+  "summary": "@tongjun88 12 月 6 日 17:34（UTC+8）发布约 96 秒竖屏解说视频：成都锦江区一处公寓，外卖可以在大厅自取，也可以扫码多付 0.99 元，让送餐机器人坐电梯送到门口。视频展示骑手把餐放进机器人、机器人乘电梯上楼的画面，并讨论这 9 毛 9 替谁省了路、饭点高峰（“一台一次送一单”）要等多久。",
+  "category": "服务机器人/生活",
+  "company": "未注明（送餐机器人品牌不明）",
+  "source": "X：@tongjun88（个人号，解说类视频，水印“骏科技观察”）",
+  "source_url": "https://x.com/tongjun88/status/2129509858135409108",
+  "published_at": "2026-12-06T17:34:49+08:00",
+  "collected_at": "2026-12-07T08:52:46+08:00",
+  "engagement": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 2,
+    "views": 296
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "公寓名称、机器人品牌、上线时间均未说明",
+    "视频为图文解说格式，实拍画面嵌在框内，原始拍摄者不明"
+  ],
+  "credit": "来源：X @tongjun88",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 608,
+      "h": 1080,
+      "codec": "h264",
+      "fps": 30.0,
+      "has_audio": true,
+      "duration": 95.81,
+      "transcoded": true,
+      "bytes": 4984905,
+      "sha256": "41b4718fae2b7e12905a943e587afd8bd86e44aa3df9deca59a83585ad7afff0",
+      "orig_name": "006_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 675,
+      "h": 1200,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 96962,
+      "sha256": "f20b91dddee5bd03df68a61abdd3f2eb9cc16c9a277a430b43463d9851f5d51f",
+      "orig_name": "006_1_thumb.jpg"
+    }
+  ]
+}
