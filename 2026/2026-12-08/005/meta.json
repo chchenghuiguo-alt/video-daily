@@ -1,0 +1,56 @@
+{
+  "schema_version": 2,
+  "id": "005",
+  "date": "2026-12-08",
+  "title": "能折叠的家用双臂机器人 KNOWIN-X1：用时展开到 1.4 米，不用时缩到 40 厘米放沙发边",
+  "summary": "@XRoboHub 12 月 7 日 15:59（UTC+8）发布 76 秒竖屏视频（约 4200 浏览）：KNOWIN（@KNOWINai）的 X1 家用机器人可展开成 1.4 米高、带两条七轴机械臂的轮式机器人，收起时折到 40 厘米以下，像小边几一样放在沙发旁。帖子称它用摄像头和激光雷达感知环境，双臂合计可举 6 公斤；在深圳高交会上 KNOWIN 让 25 台 X1 同时做家务；它会按任务调整高度，站高收拾桌面、半蹲收鞋捡瓶子。KNOWIN 的 GLOW 模型号称看一次示范就能学会（例如看人浇一次花后换个水壶也能浇），无需重新训练。视频里有“2 x Speed”加速标记。",
+  "category": "家用机器人",
+  "company": "KNOWIN",
+  "source": "X：@XRoboHub（聚合号）；画面含 KNOWIN 演示及展会现场",
+  "source_url": "https://x.com/XRoboHub/status/2129848304490226150",
+  "published_at": "2026-12-07T15:59:41+08:00",
+  "collected_at": "2026-12-08T09:01:52+08:00",
+  "engagement": {
+    "likes": 93,
+    "reposts": 11,
+    "replies": 5,
+    "views": 4221
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "展开/折叠高度、6 公斤负载、“看一次就会”的 GLOW 能力均为厂商说法",
+    "部分画面是 2 倍速播放",
+    "深圳高交会 25 台同时演示是展会内容，时间较早（高交会在 11 月），本条为新发的介绍视频",
+    "是否量产、售价未提及"
+  ],
+  "credit": "来源：X @XRoboHub",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 608,
+      "h": 1080,
+      "codec": "h264",
+      "fps": 30.0,
+      "has_audio": true,
+      "duration": 76.2,
+      "transcoded": true,
+      "bytes": 14144093,
+      "sha256": "11e95abeaf21ad08dabf4b8756035b981ec528416d01a288794075212e3e5357",
+      "orig_name": "005_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 675,
+      "h": 1200,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 92432,
+      "sha256": "8c0d2d17554592169419c5acb1d410354474860e2ec46a9217bcd4feadbc553b",
+      "orig_name": "005_1_thumb.jpg"
+    }
+  ]
+}

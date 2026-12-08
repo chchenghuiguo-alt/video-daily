@@ -1,0 +1,55 @@
+{
+  "schema_version": 2,
+  "id": "003",
+  "date": "2026-12-08",
+  "title": "新华社放出 4K 视频：37 公斤人形机器人拉动 1.4 吨汽车走近 10 米，吉尼斯世界纪录",
+  "summary": "新华社英文账号 @XHNews 12 月 7 日 19:16（UTC+8）发布 57 秒视频（约 1.9 万浏览）：一台自重 37.15 公斤的人形机器人用绳索拉动 1434 公斤的汽车，双足行走 9.92 米，约为自重的 38.6 倍，创下“人形机器人拉动最重车辆（40 公斤以下级别）”吉尼斯世界纪录，地点北京。今日俄罗斯 @RT_on_X 等也转发了这段视频（约 2 万浏览）。据央广网 10 月 9 日报道和巴西《环球报》，挑战由星源智（XYZ Embodied AI）与北京智源研究院联合完成，用的是双方研发的 Thor 全身控制模型，地点北京亦庄，挑战发生在 9 月；新华社这次是新发的 4K 视频。",
+  "category": "人形机器人/纪录",
+  "company": "星源智、北京智源研究院",
+  "source": "X：@XHNews（新华社英文）；背景核对：央广网 2026-10-09、O Globo 2026-12-07",
+  "source_url": "https://x.com/XHNews/status/2129897866638557342",
+  "published_at": "2026-12-07T19:16:37+08:00",
+  "collected_at": "2026-12-08T09:01:52+08:00",
+  "engagement": {
+    "likes": 65,
+    "reposts": 19,
+    "replies": 7,
+    "views": 19295
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "纪录挑战本身发生在 2026 年 9 月下旬（央广网 10 月已报道），本次是新华社 12 月 7 日新发视频，不是新事件",
+    "不少 X 帖子说机器人是“宇树 G1”，新华社帖子没写型号；央广网只说是星源智 Thor 模型驱动的人形机器人，硬件型号待核实",
+    "吉尼斯纪录以官方证书为准，本条只引用媒体报道"
+  ],
+  "credit": "来源：X @XHNews",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 608,
+      "codec": "h264",
+      "fps": 30.0,
+      "has_audio": true,
+      "duration": 56.68,
+      "transcoded": true,
+      "bytes": 17915208,
+      "sha256": "5a66395fc24e5f8986be06b4c5c9fd7a4d6f5212c8a1cf4843fe6832e394daa5",
+      "orig_name": "003_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 676,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 185544,
+      "sha256": "329b1a3cb4fdc1fbb8157048829bbacc64a8a9a0276b41a6ca10cb2a13331beb",
+      "orig_name": "003_1_thumb.jpg"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 2,
+  "id": "006",
+  "date": "2026-12-08",
+  "title": "CES 2027 人形机器人展商统计：46 家人形机器人公司参展，多数来自中国",
+  "summary": "聚合号 @TheHumanoidHub 12 月 8 日 01:36（UTC+8）发布一张统计图（约 1.6 万浏览、208 赞），称 CES 2027 上人形机器人的存在感会比去年更大，尽管中美关系紧张，多数展商是中国公司。按类别统计的展商数：人形机器人 46、非人形机器人 105、具身智能 28、数据采集 22、零部件供应商 70、物理 AI（仿真/世界模型/导航）18、工业自动化 19、机器人材料 6、边缘计算 37。CES 2027 下个月（1 月）在拉斯维加斯举行。",
+  "category": "行业/展会",
+  "company": "CES 2027",
+  "source": "X：@TheHumanoidHub（聚合号）",
+  "source_url": "https://x.com/TheHumanoidHub/status/2129993390360314273",
+  "published_at": "2026-12-08T01:36:12+08:00",
+  "collected_at": "2026-12-08T09:01:52+08:00",
+  "engagement": {
+    "likes": 208,
+    "reposts": 51,
+    "replies": 30,
+    "views": 15860
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "展商数量为 @TheHumanoidHub 自行统计，统计口径和数据来源（是否来自 CES 官方展商名录）帖子没写",
+    "“多数是中国公司”未给出具体比例",
+    "纯统计图，无视频，适合作为口播配图"
+  ],
+  "credit": "来源：X @TheHumanoidHub",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1920,
+      "h": 1920,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 417604,
+      "sha256": "cdc3255ce2863392b656c71cb63bc1c10d5e4c6d5a043a7e7c78bfcd9eaf6266",
+      "orig_name": "006_img1.jpg"
+    }
+  ]
+}

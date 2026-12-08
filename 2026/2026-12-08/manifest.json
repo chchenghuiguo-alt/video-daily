@@ -1,0 +1,70 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-08",
+  "timezone": "Asia/Singapore",
+  "episode": 1,
+  "status": "pending",
+  "selection": "unknown",
+  "items": [
+    {
+      "id": "001",
+      "title": "成都人形机器人创新中心发布“鸿鹄贰号”：2.05 米高，号称全球最高全尺寸双足人形机器人，负载超 50 公斤",
+      "selected": null,
+      "bytes": 21335842,
+      "has_video": true,
+      "duration": 152.64
+    },
+    {
+      "id": "002",
+      "title": "IShowSpeed（甲亢哥）第二次中国行首日在上海：和小人形机器人牵手、一起做 C 罗“Siu”，还和智元 A3 学太极",
+      "selected": null,
+      "bytes": 39306117,
+      "has_video": true,
+      "duration": 145.13
+    },
+    {
+      "id": "003",
+      "title": "新华社放出 4K 视频：37 公斤人形机器人拉动 1.4 吨汽车走近 10 米，吉尼斯世界纪录",
+      "selected": null,
+      "bytes": 18100752,
+      "has_video": true,
+      "duration": 56.68
+    },
+    {
+      "id": "004",
+      "title": "GENISOM AI 的人形机器人 NE01 野外狂奔：冲下 40° 岩石坡、碎石路和石阶",
+      "selected": null,
+      "bytes": 10086643,
+      "has_video": true,
+      "duration": 29.68
+    },
+    {
+      "id": "005",
+      "title": "能折叠的家用双臂机器人 KNOWIN-X1：用时展开到 1.4 米，不用时缩到 40 厘米放沙发边",
+      "selected": null,
+      "bytes": 14236525,
+      "has_video": true,
+      "duration": 76.2
+    },
+    {
+      "id": "006",
+      "title": "CES 2027 人形机器人展商统计：46 家人形机器人公司参展，多数来自中国",
+      "selected": null,
+      "bytes": 417604,
+      "has_video": false,
+      "duration": null
+    },
+    {
+      "id": "007",
+      "title": "Agility 官方：CTO 讲 Digit 怎么做“操作”——从客户场景出发、用人已有的工具；12 月 16 日开业务更新电话会",
+      "selected": null,
+      "bytes": 6075026,
+      "has_video": true,
+      "duration": 41.69
+    }
+  ],
+  "order": [],
+  "total_bytes": 109558509,
+  "updated_at": "2026-12-08T09:01:52+08:00",
+  "notes": "用户尚未选择条目：上传了当天收集的全部条目，selected=null，order 为空。"
+}
