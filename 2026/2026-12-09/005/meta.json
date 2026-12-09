@@ -1,0 +1,54 @@
+{
+  "schema_version": 2,
+  "id": "005",
+  "date": "2026-12-09",
+  "title": "美国农业机器人公司 Burro 完成 3000 万美元 C 轮：“不摘水果”的机器人，负责拖、运、割草和喷洒",
+  "summary": "Burro 12 月 8 日（美东）通过 GlobeNewswire 宣布完成 3000 万美元 C 轮融资，由 Capri Ventures 和 Catalyst Investors 共同领投，Capagro、Voyager Capital、AT&T Ventures 等参投；资金用于扩大商业化、增加产能，以及训练其户外自动驾驶基础模型 Large Ground Model-140，并拓展国际市场。@robotics_biz 发的 58 秒竖屏视频（引用 Axios）称：Burro 的电动机器人在农场工人旁边拖拽、搬运、割草、喷药，加州十年间流失了 40% 的农场工人。",
+  "category": "农业机器人/融资",
+  "company": "Burro",
+  "source": "X：@robotics_biz（引用 Axios）；核对：GlobeNewswire 官方新闻稿 2026-12-08、SiliconANGLE、AgFunderNews",
+  "source_url": "https://x.com/robotics_biz/status/2130263613776543902",
+  "published_at": "2026-12-08T19:29:58+08:00",
+  "collected_at": "2026-12-09T08:49:30+08:00",
+  "engagement": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 1,
+    "views": 143
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "“加州十年流失 40% 农场工人”是帖子引用的说法，未独立核实",
+    "视频是媒体号制作的解说短片，画面来源未逐一标明"
+  ],
+  "credit": "来源：X @robotics_biz",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 608,
+      "h": 1080,
+      "codec": "h264",
+      "fps": 30.0,
+      "has_audio": true,
+      "duration": 58.49,
+      "transcoded": true,
+      "bytes": 11130643,
+      "sha256": "f0f778d52c13b48035a1eb7645f062902ddb8efe139ada0d76081423b6f9d509",
+      "orig_name": "005_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 675,
+      "h": 1200,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 71162,
+      "sha256": "b4a0d29b2c3d70f836135498a045e62caea19f19a4f7c407823d66753647beee",
+      "orig_name": "005_1_thumb.jpg"
+    }
+  ]
+}

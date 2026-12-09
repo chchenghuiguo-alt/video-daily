@@ -1,0 +1,55 @@
+{
+  "schema_version": 2,
+  "id": "004",
+  "date": "2026-12-09",
+  "title": "极智嘉 Geek+ 轮式双臂人形机器人 Gino 1 批量出货，进多家客户仓库做实景验证",
+  "summary": "聚合号 @XRoboHub 12 月 9 日 02:46（UTC+8）发布 31 秒视频（约 1300 浏览、33 赞）：极智嘉（Geek+）把轮式人形机器人 Gino 1 批量发给多家大客户做仓储试用；Gino 1 有两条手臂和夹爪，做拣货、打包等工作，是 Geek+ 无人化仓储计划的一部分。据新浪科技 12 月 4 日报道，极智嘉宣布 Gino 1 批量出货，从 WAIC 首次亮相到批量出货不到 5 个月，未披露数量和客户名称；Gino 1 在其《24/7 自主智能仓计划》中负责高柔性的人工操作环节。",
+  "category": "人形机器人/商业化",
+  "company": "极智嘉 Geek+",
+  "source": "X：@XRoboHub（聚合号）；核对：新浪科技 2026-12-04、Pandaily",
+  "source_url": "https://x.com/XRoboHub/status/2130373482274050242",
+  "published_at": "2026-12-09T02:46:33+08:00",
+  "collected_at": "2026-12-09T08:49:30+08:00",
+  "engagement": {
+    "likes": 33,
+    "reposts": 3,
+    "replies": 3,
+    "views": 1326
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "公司 12 月 4 日已宣布，本条为 12 月 9 日新发的视频介绍，不是当天新事件",
+    "出货数量、客户名称未披露",
+    "视频画面是否为实际客户现场，帖子没说"
+  ],
+  "credit": "来源：X @XRoboHub",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 608,
+      "codec": "h264",
+      "fps": 30.0,
+      "has_audio": true,
+      "duration": 31.05,
+      "transcoded": true,
+      "bytes": 3798277,
+      "sha256": "fd138f1d8cbcf3a4d7ae39bbc6c0ba9ccbef29227b104bb8dec34cd6abfb8290",
+      "orig_name": "004_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 676,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 14538,
+      "sha256": "562db90933b804198991730ce84e06273edcbb4a4bc8464fafb7f4be25d7478c",
+      "orig_name": "004_1_thumb.jpg"
+    }
+  ]
+}

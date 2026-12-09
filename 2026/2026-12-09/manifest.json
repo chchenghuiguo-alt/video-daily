@@ -1,0 +1,70 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-09",
+  "timezone": "Asia/Singapore",
+  "episode": 1,
+  "status": "pending",
+  "selection": "unknown",
+  "items": [
+    {
+      "id": "001",
+      "title": "甲亢哥中国行第二天到杭州：西湖画舫上遇到首形科技超仿生机器人“精灵·璇”，连问“你是人还是机器人”",
+      "selected": null,
+      "bytes": 18532978,
+      "has_video": true,
+      "duration": 125.82
+    },
+    {
+      "id": "002",
+      "title": "斯坦福 Chelsea Finn 团队“Live imitation”：边示范边在线更新策略，17 分钟教会机器人划火柴，成功率 75%",
+      "selected": null,
+      "bytes": 6106314,
+      "has_video": true,
+      "duration": 39.0
+    },
+    {
+      "id": "003",
+      "title": "Counterpoint：三季度全球人形机器人出货超 1.6 万台，今年累计超 3.8 万台；智元 28.8% 第一，宇树、优必选紧随",
+      "selected": null,
+      "bytes": 52610,
+      "has_video": false,
+      "duration": null
+    },
+    {
+      "id": "004",
+      "title": "极智嘉 Geek+ 轮式双臂人形机器人 Gino 1 批量出货，进多家客户仓库做实景验证",
+      "selected": null,
+      "bytes": 3812815,
+      "has_video": true,
+      "duration": 31.05
+    },
+    {
+      "id": "005",
+      "title": "美国农业机器人公司 Burro 完成 3000 万美元 C 轮：“不摘水果”的机器人，负责拖、运、割草和喷洒",
+      "selected": null,
+      "bytes": 11201805,
+      "has_video": true,
+      "duration": 58.49
+    },
+    {
+      "id": "006",
+      "title": "韩国 Bigwave Robotics 向三星重工供应人形机器人和物理 AI 平台“Hyper Foundry”，进船厂做自动化测试",
+      "selected": null,
+      "bytes": 127362,
+      "has_video": false,
+      "duration": null
+    },
+    {
+      "id": "007",
+      "title": "实习生 14 周造出小机器人 Brian：仿真里强化学习训练、迁移到真机，“加一点艺术魔法”",
+      "selected": null,
+      "bytes": 11861447,
+      "has_video": true,
+      "duration": 103.19
+    }
+  ],
+  "order": [],
+  "total_bytes": 51695331,
+  "updated_at": "2026-12-09T08:49:30+08:00",
+  "notes": "用户尚未选择条目：上传了当天收集的全部条目，selected=null，order 为空。"
+}

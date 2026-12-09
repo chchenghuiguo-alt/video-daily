@@ -1,0 +1,55 @@
+{
+  "schema_version": 2,
+  "id": "001",
+  "date": "2026-12-09",
+  "title": "甲亢哥中国行第二天到杭州：西湖画舫上遇到首形科技超仿生机器人“精灵·璇”，连问“你是人还是机器人”",
+  "summary": "美国主播 IShowSpeed（甲亢哥）12 月 8 日在杭州直播。快科技、什么值得买等报道：他在西湖游船/画舫上遇到一台女性外形、古风装扮的国产人形机器人，近距离交流时被仿真程度吓到，反复确认“这是机器人吗？太真了”；机器人唱了《茉莉花》，并用中文和英文与他实时对话，他还用中文夸“你看起来很漂亮”。报道称这台机器人是上海首形科技的超仿生机器人“精灵·璇”，今年 2 月在智元晚会《机器人奇妙夜》亮相。NDTV 报道称机器人自称 Xuan。X 上 @kykylin77 搬运的 126 秒片段约 13.4 万浏览、500 赞。同一天他还和宇树机器人跳舞（报道提及，本条未收该画面）。",
+  "category": "人形机器人/网红互动",
+  "company": "首形科技（据媒体报道）",
+  "source": "X：@kykylin77（个人号搬运直播片段，画面有其他水印，原始出处为 IShowSpeed 直播）；背景核对：快科技 2026-12-08、什么值得买、新浪新闻、NDTV",
+  "source_url": "https://x.com/kykylin77/status/2130187003249766429",
+  "published_at": "2026-12-08T14:25:33+08:00",
+  "collected_at": "2026-12-09T08:49:30+08:00",
+  "engagement": {
+    "likes": 500,
+    "reposts": 20,
+    "replies": 29,
+    "views": 133945
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "机器人型号“首形科技 精灵·璇”来自媒体报道，帖子本身没写，首形科技官方未在 X 上确认",
+    "对话是完全由 AI 驱动还是有后台/人工辅助，公司没有公开说明",
+    "视频为搬运号转发，非官方原片"
+  ],
+  "credit": "来源：X @kykylin77",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 608,
+      "codec": "h264",
+      "fps": 30.0,
+      "has_audio": true,
+      "duration": 125.82,
+      "transcoded": true,
+      "bytes": 18445250,
+      "sha256": "1d89309dffbcd58152f6b21d0e6620af34b843df842675a5f286c6110cfdbf5e",
+      "orig_name": "001_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 676,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 87728,
+      "sha256": "619231862ab93f39e5b21b1bb4e7d980ee177ec4cf288ea5d0c307e11464b821",
+      "orig_name": "001_1_thumb.jpg"
+    }
+  ]
+}

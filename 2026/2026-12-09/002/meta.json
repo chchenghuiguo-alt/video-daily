@@ -1,0 +1,54 @@
+{
+  "schema_version": 2,
+  "id": "002",
+  "date": "2026-12-09",
+  "title": "斯坦福 Chelsea Finn 团队“Live imitation”：边示范边在线更新策略，17 分钟教会机器人划火柴，成功率 75%",
+  "summary": "斯坦福教授 Chelsea Finn 12 月 8 日 10:08（UTC+8）发帖（约 1.9 万浏览、285 赞）介绍 Live imitation（实时模仿学习）：做法很简单——尽可能快地异步更新策略，人对最新策略做纠正干预。帖子称机器人 17 分钟学会划火柴，成功率 75%；论文和代码已公开。视频 39 秒，展示双臂机器人在人示范/干预下学习划火柴。@IlirAliu_ 也转述了这项工作。",
+  "category": "具身智能/研究",
+  "company": "斯坦福 AI Lab（Chelsea Finn 团队）",
+  "source": "X：@chelseabfinn（研究者本人）",
+  "source_url": "https://x.com/chelseabfinn/status/2130122238653550619",
+  "published_at": "2026-12-08T10:08:12+08:00",
+  "collected_at": "2026-12-09T08:49:30+08:00",
+  "engagement": {
+    "likes": 285,
+    "reposts": 19,
+    "replies": 18,
+    "views": 18743
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "“17 分钟、75% 成功率”为作者在帖中给出的结果，未独立复现",
+    "只展示划火柴一个任务，其他任务的效果需看论文"
+  ],
+  "credit": "来源：X @chelseabfinn",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 870,
+      "h": 494,
+      "codec": "h264",
+      "fps": 30.0,
+      "has_audio": false,
+      "duration": 39.0,
+      "transcoded": true,
+      "bytes": 6040565,
+      "sha256": "20a50791bba868d32a6385799b1fd41cf8d025577999fe869e387dd616bdd895",
+      "orig_name": "002_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 870,
+      "h": 494,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 65749,
+      "sha256": "24e5e5c9c745d5d2c2920f8c4bed67119148a08cf4815954915b3fde99db29a9",
+      "orig_name": "002_1_thumb.jpg"
+    }
+  ]
+}

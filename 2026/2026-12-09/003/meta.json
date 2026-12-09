@@ -1,0 +1,41 @@
+{
+  "schema_version": 2,
+  "id": "003",
+  "date": "2026-12-09",
+  "title": "Counterpoint：三季度全球人形机器人出货超 1.6 万台，今年累计超 3.8 万台；智元 28.8% 第一，宇树、优必选紧随",
+  "summary": "Counterpoint Research 12 月 3 日发布报告：2026 年第三季度全球人形机器人出货超过 16,000 台，今年累计超过 38,000 台；份额前五为智元 AGIBOT 28.8%、宇树 Unitree 26.1%、优必选 UBTECH 19.8%、加速进化 Booster Robotics 5.3%、银河通用 Galbot 5.0%，前五合计约 85%；服务场景（零售、主题乐园、公共交通等）成为新增长点。12 月 8 日智元官方美国账号 @AGIBOT_US 等在 X 上发图宣传这一排名。",
+  "category": "行业/数据",
+  "company": "Counterpoint Research；智元、宇树、优必选等",
+  "source": "X：@AGIBOT_US（智元官方，配图为 Counterpoint 份额图）；核对：Counterpoint Research 官网 2026-12-03",
+  "source_url": "https://x.com/AGIBOT_US/status/2130361772305739944",
+  "published_at": "2026-12-09T02:00:01+08:00",
+  "collected_at": "2026-12-09T08:49:30+08:00",
+  "engagement": {
+    "likes": 13,
+    "reposts": 4,
+    "replies": 0,
+    "views": 866
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "报告 12 月 3 日发布，X 上 12 月 8 日才集中传播，算稍旧的数据新闻",
+    "“出货”口径（是否含样机、科研、租赁）报告未细说，有网友质疑",
+    "纯图表，无视频，适合口播配图"
+  ],
+  "credit": "来源：X @AGIBOT_US",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 600,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 52610,
+      "sha256": "ef54bdfc219e5f9bf279131d48bdd12357c065d06b4b5ce072ce43403409d9a8",
+      "orig_name": "003_img1.jpg"
+    }
+  ]
+}
