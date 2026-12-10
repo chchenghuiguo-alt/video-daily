@@ -1,0 +1,54 @@
+{
+  "schema_version": 2,
+  "id": "006",
+  "date": "2026-12-10",
+  "title": "英伟达 GEAR × 伯克利 Dex-DAgger：人戴主动手套边看边纠正机器人手，成功率从 29% 提到 69%",
+  "summary": "伯克利 BAIR 博士生 @alvinyzhu 12 月 10 日 02:00（UTC+8）发布 57 秒视频（约 1.1 万浏览、112 赞）介绍 Dex-DAgger：机器人手失手也能变成好的训练样本，前提是人能精确纠正——策略运行时，人通过一只柔顺的主动手套实时纠正；在 6 个真机任务上端到端成功率从 29% 提到 69%。项目页挂在英伟达 GEAR 实验室网站。@pabbeel 转发评论：手套有 16 个主动关节，这是他在英伟达 GEAR 实习期间的工作。",
+  "category": "具身智能/研究",
+  "company": "NVIDIA GEAR、UC Berkeley BAIR",
+  "source": "X：@alvinyzhu（作者本人）；转发评论：@pabbeel；项目页：research.nvidia.com/labs/gear/dex-dagger",
+  "source_url": "https://x.com/alvinyzhu/status/2130724224105111698",
+  "published_at": "2026-12-10T02:00:16+08:00",
+  "collected_at": "2026-12-10T08:54:33+08:00",
+  "engagement": {
+    "likes": 112,
+    "reposts": 18,
+    "replies": 5,
+    "views": 10789
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "“29%→69%、6 个任务”是作者给出的结果，未独立复现",
+    "“手套 16 个主动关节”来自 @pabbeel 的评论"
+  ],
+  "credit": "来源：X @alvinyzhu",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 608,
+      "codec": "h264",
+      "fps": 30.0,
+      "has_audio": false,
+      "duration": 56.67,
+      "transcoded": true,
+      "bytes": 5895798,
+      "sha256": "6583289aca79bf61b3f91c9e8d430db6aa6695b393f3599533e0e016aade93db",
+      "orig_name": "006_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 676,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 117111,
+      "sha256": "d1c493d464b5d83815daec27af1ff35b65abb16c4fd9bebb82f997817ee5703a",
+      "orig_name": "006_1_thumb.jpg"
+    }
+  ]
+}

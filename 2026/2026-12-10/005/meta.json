@@ -1,0 +1,55 @@
+{
+  "schema_version": 2,
+  "id": "005",
+  "date": "2026-12-10",
+  "title": "深圳无人柠檬茶店：唯一的“店员”是 SwitchBot 母公司的人形机器人 H1，屏幕点单、现场做好递给你",
+  "summary": "@szuchans 12 月 9 日 09:00（UTC+8）发布 127 秒竖屏视频（约 7200 浏览、102 赞），第一人称讲述：在深圳一家没有人类员工的柠檬茶店，屏幕点单，唯一员工是一台约 5 英尺高、白色手臂的人形机器人，在几台茶饮机之间来回、当着路人的面做好饮品递给他。帖子称这台机器人叫 H1，由深圳公司 OneRobotics 制造（国际上以 SwitchBot 智能家居品牌出名），公司新闻稿称它是“全职茶饮店员”。第二天他在深圳 Upper Hills（深业上城）看到 EngineAI 众擎与京东合开的“全球首家人形机器人商店”。他的结论：中国先把人形机器人放到面向顾客的服务岗位上。",
+  "category": "人形机器人/服务业",
+  "company": "OneRobotics（SwitchBot）；众擎 EngineAI",
+  "source": "X：@szuchans（个人号，第一手讲述）",
+  "source_url": "https://x.com/szuchans/status/2130467467394736258",
+  "published_at": "2026-12-09T09:00:01+08:00",
+  "collected_at": "2026-12-10T08:54:33+08:00",
+  "engagement": {
+    "likes": 102,
+    "reposts": 4,
+    "replies": 9,
+    "views": 7209
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "机器人型号 H1 和 OneRobotics 的说法来自帖子，未找到公司官方确认",
+    "帖中“众擎造一台不到 1.5 万美元”“宇树 2025 年出货 5500 多台、Figure 和 Agility 各约 150 台”等数字是转述，未核实",
+    "视频是否全部为作者本人拍摄，帖子没明说"
+  ],
+  "credit": "来源：X @szuchans",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 608,
+      "h": 1080,
+      "codec": "h264",
+      "fps": 29.97,
+      "has_audio": true,
+      "duration": 127.17,
+      "transcoded": true,
+      "bytes": 20431597,
+      "sha256": "e59a5edb34d6360d907a37a32e5ac93aa5d948786a0801303e1df2e214a33544",
+      "orig_name": "005_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 675,
+      "h": 1200,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 88886,
+      "sha256": "32952f2c0053501b572bbf524e8582021ade966e67434b21fec81b4b53074cc3",
+      "orig_name": "005_1_thumb.jpg"
+    }
+  ]
+}

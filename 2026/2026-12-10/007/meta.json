@@ -1,0 +1,55 @@
+{
+  "schema_version": 2,
+  "id": "007",
+  "date": "2026-12-10",
+  "title": "AMD 收购波兰机器人仿真公司 Robotec.ai，要在物理 AI 上和英伟达抢开发者",
+  "summary": "AMD 官方新闻稿（标注 2026 年 12 月 7 日）宣布已收购总部在华沙的 Robotec.ai，这家公司做端到端机器人仿真、数字孪生和硬件在环测试。AMD 高级副总裁 Salil Raje 说：有些计算要贴着传感器或电机做，有些决策要综合多个部分，怎么分工影响机器人反应速度和功耗；收购后可以让客户先在仿真里评估软件跑在不同 AMD 硬件上的效果，再定设计。X 上 12 月 9 日开始集中传播，@ctorobotics 发了 11 秒短片（标注画面来自 AMD），多个账号称交易金额未披露。",
+  "category": "行业/并购",
+  "company": "AMD、Robotec.ai",
+  "source": "X：@ctorobotics（媒体号，画面标注来自 AMD）；核对：AMD Newsroom 新闻稿",
+  "source_url": "https://x.com/ctorobotics/status/2130527870791336324",
+  "published_at": "2026-12-09T13:00:02+08:00",
+  "collected_at": "2026-12-10T08:54:33+08:00",
+  "engagement": {
+    "likes": 6,
+    "reposts": 2,
+    "replies": 1,
+    "views": 416
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "交易金额未披露（来自转述帖，AMD 新闻稿摘录中未见金额）",
+    "“对标英伟达”是媒体和网友的解读，不是 AMD 原话",
+    "视频只有 11 秒，信息量少，适合做配图"
+  ],
+  "credit": "来源：X @ctorobotics",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 564,
+      "codec": "h264",
+      "fps": 30.0,
+      "has_audio": true,
+      "duration": 10.6,
+      "transcoded": true,
+      "bytes": 1115711,
+      "sha256": "7db54df1c5f1cfc03f97768e4da87a6daf4bf33bf99b4877cb804bd8569e0606",
+      "orig_name": "007_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 626,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 151041,
+      "sha256": "2147e4bb2c6f7b68ad9bc23548c6e685d5f515e09229129786bfb8a843197b8f",
+      "orig_name": "007_1_thumb.jpg"
+    }
+  ]
+}

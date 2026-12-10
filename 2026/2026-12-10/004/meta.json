@@ -1,0 +1,54 @@
+{
+  "schema_version": 2,
+  "id": "004",
+  "date": "2026-12-10",
+  "title": "“半个人形机器人”装在工业机械臂上：逐际动力上半身拿 Hilti 电钻拧螺丝、钉木框、喷漆",
+  "summary": "聚合号 @IlirAliu_ 12 月 10 日 01:02（UTC+8）发布 94 秒视频（约 2200 浏览）：一台逐际动力（@LimX_Dynamics）的人形上半身装在六轴工业机械臂末端、原本装夹爪的位置。有人把电钻递给它，它一只手拿螺丝、另一只手拧进去，接着钉木框、给木板喷漆。他评论：多数产线每换一个任务就要换夹爪和工装，有两只手的话，换工具就是拿起另一把工具；关键要看和快换夹爪比的节拍时间。",
+  "category": "人形机器人/工业应用",
+  "company": "逐际动力 LimX Dynamics",
+  "source": "X：@IlirAliu_（聚合号），原始拍摄方帖子未注明（来源网络）",
+  "source_url": "https://x.com/IlirAliu_/status/2130709641562571170",
+  "published_at": "2026-12-10T01:02:19+08:00",
+  "collected_at": "2026-12-10T08:54:33+08:00",
+  "engagement": {
+    "likes": 20,
+    "reposts": 3,
+    "replies": 6,
+    "views": 2172
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "原视频出处、是逐际动力官方还是集成商/客户拍摄，帖子没写",
+    "是自主执行还是遥操作、节拍时间多少，均未说明"
+  ],
+  "credit": "来源：X @IlirAliu_",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 608,
+      "codec": "h264",
+      "fps": 30.0,
+      "has_audio": true,
+      "duration": 94.06,
+      "transcoded": true,
+      "bytes": 9114456,
+      "sha256": "2de1ead199dfd529859432e12dbd8f4f5bd6722651877c3b2a7b010f1295a43f",
+      "orig_name": "004_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 676,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 51982,
+      "sha256": "e0ff87e855ce446a3a0d5f4a5826507997c87d0c1c91919960dff73747d3b692",
+      "orig_name": "004_1_thumb.jpg"
+    }
+  ]
+}

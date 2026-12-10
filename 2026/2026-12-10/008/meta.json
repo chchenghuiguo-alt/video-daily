@@ -1,0 +1,40 @@
+{
+  "schema_version": 2,
+  "id": "008",
+  "date": "2026-12-10",
+  "title": "机器人训练数据公司 Mecka 完成 1.26 亿美元 C 轮，估值 14 亿美元，距上一轮只隔两个月",
+  "summary": "Mecka CEO（@joshavata）12 月 9 日 01:46（UTC+8）发帖（约 100 万浏览、1224 赞）：Mecka 宣布 1.26 亿美元 C 轮，估值 14 亿美元，由 Lightspeed 领投、CapitalG 参投。TechCrunch 报道：这距离红杉领投的 6000 万美元 B 轮只有约两个月；Mecka 采集人做各种体力活的第一人称视频，处理后卖给 AI 实验室训练机器人模型；公司成立于 2025 年 4 月，称年化收入已超过 1 亿美元，目标年底达到 3 亿美元。",
+  "category": "行业/融资",
+  "company": "Mecka（@MeckaAI）",
+  "source": "X：@joshavata（公司 CEO）；核对：TechCrunch 2026-12-08",
+  "source_url": "https://x.com/joshavata/status/2130358491034554688",
+  "published_at": "2026-12-09T01:46:59+08:00",
+  "collected_at": "2026-12-10T08:54:33+08:00",
+  "engagement": {
+    "likes": 1224,
+    "reposts": 186,
+    "replies": 235,
+    "views": 1007601
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "年化收入超 1 亿美元、年底 3 亿美元是公司自己说的",
+    "只有一张图，无视频，适合做文字卡"
+  ],
+  "credit": "来源：X @joshavata",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 600,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 146123,
+      "sha256": "121154237fa93702ad77531f6dc9b6439d5ff870d9d28094ca409deff3fa67f3",
+      "orig_name": "008_img1.jpg"
+    }
+  ]
+}

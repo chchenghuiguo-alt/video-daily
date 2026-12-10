@@ -1,0 +1,78 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-10",
+  "timezone": "Asia/Singapore",
+  "episode": 1,
+  "status": "pending",
+  "selection": "unknown",
+  "items": [
+    {
+      "id": "001",
+      "title": "亚马逊新送货机器人实拍：RIVR 轮腿机器人自己钻出货车、爬上车道送包裹，旁边有人拿手柄操控",
+      "selected": null,
+      "bytes": 22666819,
+      "has_video": true,
+      "duration": 76.35
+    },
+    {
+      "id": "002",
+      "title": "Neuralink 官方视频：瘫痪受试者 Billy 用意念控制机械臂，打开冰箱拿饮料、自己用吸管喝",
+      "selected": null,
+      "bytes": 5690149,
+      "has_video": true,
+      "duration": 52.26
+    },
+    {
+      "id": "003",
+      "title": "UMA 发布第一代灵巧手：23 个自由度，CEO 称能轻松提起 20 公斤",
+      "selected": null,
+      "bytes": 1948666,
+      "has_video": true,
+      "duration": 28.57
+    },
+    {
+      "id": "004",
+      "title": "“半个人形机器人”装在工业机械臂上：逐际动力上半身拿 Hilti 电钻拧螺丝、钉木框、喷漆",
+      "selected": null,
+      "bytes": 9166438,
+      "has_video": true,
+      "duration": 94.06
+    },
+    {
+      "id": "005",
+      "title": "深圳无人柠檬茶店：唯一的“店员”是 SwitchBot 母公司的人形机器人 H1，屏幕点单、现场做好递给你",
+      "selected": null,
+      "bytes": 20520483,
+      "has_video": true,
+      "duration": 127.17
+    },
+    {
+      "id": "006",
+      "title": "英伟达 GEAR × 伯克利 Dex-DAgger：人戴主动手套边看边纠正机器人手，成功率从 29% 提到 69%",
+      "selected": null,
+      "bytes": 6012909,
+      "has_video": true,
+      "duration": 56.67
+    },
+    {
+      "id": "007",
+      "title": "AMD 收购波兰机器人仿真公司 Robotec.ai，要在物理 AI 上和英伟达抢开发者",
+      "selected": null,
+      "bytes": 1266752,
+      "has_video": true,
+      "duration": 10.6
+    },
+    {
+      "id": "008",
+      "title": "机器人训练数据公司 Mecka 完成 1.26 亿美元 C 轮，估值 14 亿美元，距上一轮只隔两个月",
+      "selected": null,
+      "bytes": 146123,
+      "has_video": false,
+      "duration": null
+    }
+  ],
+  "order": [],
+  "total_bytes": 67418339,
+  "updated_at": "2026-12-10T08:54:33+08:00",
+  "notes": "用户尚未选择条目：上传了当天收集的全部条目，selected=null，order 为空。"
+}
