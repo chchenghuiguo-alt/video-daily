@@ -1,0 +1,80 @@
+{
+  "schema_version": 2,
+  "id": "002",
+  "date": "2026-12-11",
+  "title": "甲亢哥深圳挑战北京人形机器人创新中心“天工 Ultra”跳远、跳高，完全比不过",
+  "summary": "@TheHumanoidHub 12 月 11 日 01:10（UTC+8）发 118 秒竖屏视频（约 1.5 万浏览）：IShowSpeed（甲亢哥）在深圳之行中向 X-Humanoid（北京人形机器人创新中心）的天工 Ultra 发起跳远和跳高挑战，差距明显；帖子说这台机器人在 2026 年人形机器人运动会上拿了包括 100 米（8.64 秒）在内的多枚金牌。X-Humanoid 官方账号 @Xhumanoid_BJ 12 月 10 日 19:27 也发了 47 秒视频，称天工 Ultra 凭“惊人弹跳力”成为全场 MVP。另有中文账号称机器人跳高达 3.4 米，此外还比了跑步和俯卧撑。",
+  "category": "人形机器人/运动",
+  "company": "X-Humanoid 北京人形机器人创新中心",
+  "source": "X：@TheHumanoidHub（聚合号）；官方：@Xhumanoid_BJ；补充：@zhangjun027 等",
+  "source_url": "https://x.com/TheHumanoidHub/status/2131074002261258630",
+  "published_at": "2026-12-11T01:10:10+08:00",
+  "collected_at": "2026-12-11T08:52:49+08:00",
+  "engagement": {
+    "likes": 144,
+    "reposts": 4,
+    "replies": 3,
+    "views": 14594
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "“跳高 3.4 米”来自中文转述账号，官方帖子没给具体数字",
+    "“100 米 8.64 秒”等金牌成绩来自 @TheHumanoidHub，本次未核对赛事官方成绩",
+    "甲亢哥中国行 12-08、12-09 已收（上海、杭州），本条是 12-10 深圳的新内容"
+  ],
+  "credit": "来源：X @TheHumanoidHub",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 608,
+      "h": 1080,
+      "codec": "h264",
+      "fps": 30.0,
+      "has_audio": true,
+      "duration": 117.54,
+      "transcoded": true,
+      "bytes": 25062084,
+      "sha256": "e1dc6981f413c441bfbc23f1257d276dbe6331760aebc14bdd98cc658a455108",
+      "orig_name": "002_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 675,
+      "h": 1200,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 78681,
+      "sha256": "dcd6f05ae78b2e652a17f897561e92da61c844d54705be3fcf907b5acd0cf2ec",
+      "orig_name": "002_1_thumb.jpg"
+    },
+    {
+      "file": "videos/02.mp4",
+      "type": "video",
+      "w": 720,
+      "h": 960,
+      "codec": "h264",
+      "fps": 25.0,
+      "has_audio": true,
+      "duration": 46.93,
+      "transcoded": true,
+      "bytes": 5787823,
+      "sha256": "2190ddfdb3598234438f20f3fee22e6206fc73b1a95a3bce79f95dc45a666e2c",
+      "orig_name": "002_2.mp4"
+    },
+    {
+      "file": "images/02.jpg",
+      "type": "image",
+      "w": 720,
+      "h": 960,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 158798,
+      "sha256": "412e5b4e2982e0683f5ad33b7bddb9244f5c190a4c6f703095717ea75dd05cc9",
+      "orig_name": "002_2_thumb.jpg"
+    }
+  ]
+}

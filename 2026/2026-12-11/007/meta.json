@@ -1,0 +1,54 @@
+{
+  "schema_version": 2,
+  "id": "007",
+  "date": "2026-12-11",
+  "title": "港科大 CURRY：宇树 G1 只靠头部相机接球、投球，不用动捕",
+  "summary": "@IlirAliu_ 12 月 11 日 01:02（UTC+8）发 40 秒竖屏视频（视频来源 @NliGjvJbycSeD6t）：宇树 G1 只用自身头部相机接住篮球再扔出去，不用动捕和外部相机。香港科技大学谭平团队的 CURRY 保留一个稳定的平衡基础策略，只学习基于视觉的小修正来掌握接触球的时机；以 50 Hz 运行，输入 224×224 深度图。真机上展示了抓放和接抛，运球目前只在仿真中实现。",
+  "category": "人形机器人/研究",
+  "company": "香港科技大学；宇树 Unitree G1",
+  "source": "X：@IlirAliu_（聚合号）；视频：@NliGjvJbycSeD6t",
+  "source_url": "https://x.com/IlirAliu_/status/2131072030346715443",
+  "published_at": "2026-12-11T01:02:20+08:00",
+  "collected_at": "2026-12-11T08:52:49+08:00",
+  "engagement": {
+    "likes": 17,
+    "reposts": 6,
+    "replies": 4,
+    "views": 1218
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "论文和项目页本次未核对",
+    "运球只在仿真中实现，真机只有抓放和接抛"
+  ],
+  "credit": "来源：X @IlirAliu_",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 608,
+      "h": 1080,
+      "codec": "h264",
+      "fps": 60.0,
+      "has_audio": true,
+      "duration": 39.83,
+      "transcoded": true,
+      "bytes": 6251718,
+      "sha256": "94f1b27015ff51abe043e8633116c22e8810cdbb00951eb3ff7b68c549b943c7",
+      "orig_name": "007_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 675,
+      "h": 1200,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 62072,
+      "sha256": "cee1f9b5d4a1316f40912b62f52ee75b6fc4cbf62deb5dc880ee2a36b9cd4ba8",
+      "orig_name": "007_1_thumb.jpg"
+    }
+  ]
+}

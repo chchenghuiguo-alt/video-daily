@@ -1,0 +1,79 @@
+{
+  "schema_version": 2,
+  "id": "004",
+  "date": "2026-12-11",
+  "title": "美国众议院外委会开听证会谈中国机器人：专家刚从深圳回来作证，现场还演示了波士顿动力 Spot",
+  "summary": "研究中国产业政策的 Kyle Chan（@kyleichan）12 月 10 日 23:51（UTC+8）发布在美国众议院外交事务委员会机器人听证会上的开场陈述视频（约 5 分钟，约 8.2 万浏览）。他说刚从深圳回来，参观了“机器人谷”，几百家机器人公司、执行器、精密减速器、传感器模组、人形机器人手等零部件厂商都在 30 分钟车程内，中心还有一座 100 万平方米、16 层的新制造中心；中国厂商上午设计新零件、下午就能拿到原型；他认为与美国明显领先的大模型不同，机器人领域发挥的是中国在制造、硬件供应链和工业应用上的长处。@mikekalilmfg 发了 38 秒视频，说听证会现场有波士顿动力 Spot 机器狗的简短演示。SCMP、Nextgov 等也报道了这场听证会。",
+  "category": "行业/政策",
+  "company": "美国国会；Boston Dynamics",
+  "source": "X：@kyleichan（作证者本人）；@mikekalilmfg；核对：SCMP、Nextgov/FCW、Congress.gov（2026-12-10）",
+  "source_url": "https://x.com/kyleichan/status/2131054277833495001",
+  "published_at": "2026-12-10T23:51:47+08:00",
+  "collected_at": "2026-12-11T08:52:49+08:00",
+  "engagement": {
+    "likes": 754,
+    "reposts": 199,
+    "replies": 65,
+    "views": 81823
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "陈述里关于深圳产业集群的描述是作证者个人观点",
+    "听证会时间按美国当地 12 月 10 日，对应新加坡时间约 12 月 10 日晚至 11 日"
+  ],
+  "credit": "来源：X @kyleichan",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 608,
+      "codec": "h264",
+      "fps": 59.94,
+      "has_audio": true,
+      "duration": 304.49,
+      "transcoded": true,
+      "bytes": 23815350,
+      "sha256": "95ce0eac2a60727b5f2a0f2b7cb176ee31d39a2cfd8c42780f30f95e47946c18",
+      "orig_name": "004_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 676,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 74980,
+      "sha256": "abed3790b8729eb7a006871efde153b7f06464d3e614689e934afc9b952d3cdb",
+      "orig_name": "004_1_thumb.jpg"
+    },
+    {
+      "file": "videos/02.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 608,
+      "codec": "h264",
+      "fps": 30.0,
+      "has_audio": true,
+      "duration": 38.38,
+      "transcoded": true,
+      "bytes": 4723845,
+      "sha256": "df6d63cce59d86fdc9af457de40c31b5930d0828c8bd3648b9907fbd95f2b7bd",
+      "orig_name": "004_2.mp4"
+    },
+    {
+      "file": "images/02.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 676,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 96848,
+      "sha256": "c0f42c7342114873c1488f78b3d94ddc5dfad1e96a1377240669d4701aceacd9",
+      "orig_name": "004_2_thumb.jpg"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-11",
+  "timezone": "Asia/Singapore",
+  "episode": 1,
+  "status": "pending",
+  "selection": "unknown",
+  "items": [
+    {
+      "id": "001",
+      "title": "FLUX 背后的 Black Forest Labs 收购苏黎世机器人公司 mimic，成立 Black Forest Labs Robotics",
+      "selected": null,
+      "bytes": 12202682,
+      "has_video": true,
+      "duration": 71.96
+    },
+    {
+      "id": "002",
+      "title": "甲亢哥深圳挑战北京人形机器人创新中心“天工 Ultra”跳远、跳高，完全比不过",
+      "selected": null,
+      "bytes": 31087386,
+      "has_video": true,
+      "duration": 164.47
+    },
+    {
+      "id": "003",
+      "title": "甲亢哥深圳八角笼“铁甲钢拳”：人形机器人实时复刻他的出拳、俯卧撑和后空翻",
+      "selected": null,
+      "bytes": 39078590,
+      "has_video": true,
+      "duration": 119.32
+    },
+    {
+      "id": "004",
+      "title": "美国众议院外委会开听证会谈中国机器人：专家刚从深圳回来作证，现场还演示了波士顿动力 Spot",
+      "selected": null,
+      "bytes": 28711023,
+      "has_video": true,
+      "duration": 342.87
+    },
+    {
+      "id": "005",
+      "title": "Runtime 发布机器人通用 Agent：用一句话下任务，先在仿真里并行练几百次再上真机",
+      "selected": null,
+      "bytes": 9977262,
+      "has_video": true,
+      "duration": 77.74
+    },
+    {
+      "id": "006",
+      "title": "Skild AI：两台机械臂一小时不剪辑连续组装 25 个 AirPods 盒，全程没人插手",
+      "selected": null,
+      "bytes": 7392568,
+      "has_video": true,
+      "duration": 119.45
+    },
+    {
+      "id": "007",
+      "title": "港科大 CURRY：宇树 G1 只靠头部相机接球、投球，不用动捕",
+      "selected": null,
+      "bytes": 6313790,
+      "has_video": true,
+      "duration": 39.83
+    }
+  ],
+  "order": [],
+  "total_bytes": 134763301,
+  "updated_at": "2026-12-11T08:52:49+08:00",
+  "notes": "用户尚未选择条目：上传了当天收集的全部条目，selected=null，order 为空。"
+}

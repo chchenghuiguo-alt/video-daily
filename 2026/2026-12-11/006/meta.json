@@ -1,0 +1,55 @@
+{
+  "schema_version": 2,
+  "id": "006",
+  "date": "2026-12-11",
+  "title": "Skild AI：两台机械臂一小时不剪辑连续组装 25 个 AirPods 盒，全程没人插手",
+  "summary": "Skild AI 12 月 9 日在官方博客《Self-Improvement in the Physical World》发布：两台 Franka 机械臂在一小时不剪辑的运行中连续处理 25 个 AirPods 盒、共 50 只耳机，没有人工干预；策略用 FlowDPG（面向流匹配策略的强化学习方法）训练，没有用 DAgger（策略运行时人工纠正）数据。聚合号 @IlirAliu_ 12 月 10 日 22:00（UTC+8）发了 119 秒视频转述：机器人从示范起步，在工位上持续练习，奖励模型给开盒到放耳机的每一步打分，更新后的策略定期下发。Unite.AI 等报道称成功率从 64% 提升到 92%。",
+  "category": "机械臂/强化学习",
+  "company": "Skild AI",
+  "source": "X：@IlirAliu_（聚合号）；核对：skild.ai 官方博客（2026-12-09）、arXiv FlowDPG、Unite.AI",
+  "source_url": "https://x.com/IlirAliu_/status/2131026380989100335",
+  "published_at": "2026-12-10T22:00:56+08:00",
+  "collected_at": "2026-12-11T08:52:49+08:00",
+  "engagement": {
+    "likes": 20,
+    "reposts": 5,
+    "replies": 7,
+    "views": 1298
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "“64%→92%”来自媒体报道，帖子没写",
+    "官方视频是压缩时间的版本，X 上这段是否经过剪辑未说明",
+    "Skild 官方博客 12 月 9 日发布，比 24 小时窗口略早，前几天未收"
+  ],
+  "credit": "来源：X @IlirAliu_",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 960,
+      "h": 720,
+      "codec": "h264",
+      "fps": 23.98,
+      "has_audio": true,
+      "duration": 119.45,
+      "transcoded": true,
+      "bytes": 7377956,
+      "sha256": "a19ca03fbed47d0e948a8b2d8de557c9565d370c90c9a06d95c27678a37a5be4",
+      "orig_name": "006_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 960,
+      "h": 720,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 14612,
+      "sha256": "303a0ad508465b47c8512d556599285519935233bee110258f8feec6547c3c2b",
+      "orig_name": "006_1_thumb.jpg"
+    }
+  ]
+}

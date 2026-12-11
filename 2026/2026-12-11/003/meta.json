@@ -1,0 +1,55 @@
+{
+  "schema_version": 2,
+  "id": "003",
+  "date": "2026-12-11",
+  "title": "甲亢哥深圳八角笼“铁甲钢拳”：人形机器人实时复刻他的出拳、俯卧撑和后空翻",
+  "summary": "多个账号 12 月 10 日发布同一场直播片段：甲亢哥在深圳的八角笼里做动作，一台人形机器人几乎同步跟做，出拳、俯卧撑一直到后空翻。阿拉伯语账号 @Eyaaaad 12 月 10 日 23:05（UTC+8）发的 119 秒片段约 55 万浏览。中文账号 @kykylin7、@onewdnmdsf 称系统来自众擎机器人（EngineAI）的“铁甲龙拳”平台，甲亢哥身上没有动捕设备，靠场边多台摄像头识别人体关键点，再由 EngineAI-BFM 2.0 模型约 60 毫秒同步给机器人、还原度超 99%。同日他还在深圳飞踹格斗机器人、和机器人赛跑。",
+  "category": "人形机器人/遥操作",
+  "company": "众擎 EngineAI（待核实）",
+  "source": "X：@Eyaaaad（搬运号，来源网络）；补充：@kykylin7、@onewdnmdsf、@ctorobotics",
+  "source_url": "https://x.com/Eyaaaad/status/2131042718868509164",
+  "published_at": "2026-12-10T23:05:51+08:00",
+  "collected_at": "2026-12-11T08:52:49+08:00",
+  "engagement": {
+    "likes": 2715,
+    "reposts": 188,
+    "replies": 118,
+    "views": 554708
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "机器人厂商说法不一：中文账号说是众擎 EngineAI，@Eyaaaad 写的是 AgiBot（智元），未找到官方确认",
+    "“60 毫秒、还原度 99%、不戴动捕”来自转述账号，未核实",
+    "视频是直播片段搬运，原始出处为甲亢哥直播"
+  ],
+  "credit": "来源：X @Eyaaaad",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 608,
+      "codec": "h264",
+      "fps": 60.0,
+      "has_audio": true,
+      "duration": 119.32,
+      "transcoded": true,
+      "bytes": 38932930,
+      "sha256": "6ee7fe8c3a98c0f4c67b3b3fb9cf6726d2897cc5d1977dd3bf0fee89d41f96dd",
+      "orig_name": "003_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 676,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 145660,
+      "sha256": "5eed779434da4cbe5d8e6223e53fa7d4976644110c7b2fa1ecfccc3c47864e15",
+      "orig_name": "003_1_thumb.jpg"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": 2,
+  "id": "005",
+  "date": "2026-12-11",
+  "title": "Runtime 发布机器人通用 Agent：用一句话下任务，先在仿真里并行练几百次再上真机",
+  "summary": "初创公司 Runtime（@runtimesi）12 月 10 日 08:35（UTC+8）发布 78 秒 4K 视频，宣布推出“机器人通用 Agent” Runtime：把语言变成真实机器人的动作。帖子说现在让机器人做新任务往往要采集示范、重训模型或写定制代码；Runtime 会为机器人构建环境作为“心智地图”，在里面并行练习几百次，策略在仿真中验证后再到真机执行，并记住有效的做法用于下一个任务；通过一个 API 向开发者提供。",
+  "category": "具身智能/软件",
+  "company": "Runtime（@runtimesi）",
+  "source": "X：@runtimesi（官方）",
+  "source_url": "https://x.com/runtimesi/status/2130823587569537331",
+  "published_at": "2026-12-10T08:35:06+08:00",
+  "collected_at": "2026-12-11T08:52:49+08:00",
+  "engagement": {
+    "likes": 109,
+    "reposts": 10,
+    "replies": 44,
+    "views": 5529
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "效果、成功率和支持哪些机器人，帖子都没给数据",
+    "公司背景和融资情况未查到"
+  ],
+  "credit": "来源：X @runtimesi",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 608,
+      "codec": "h264",
+      "fps": 60.0,
+      "has_audio": true,
+      "duration": 77.74,
+      "transcoded": true,
+      "bytes": 9939992,
+      "sha256": "44c38429bd27a266c601249ba5051b9514882dd365fca49ca1e918de4c1728b1",
+      "orig_name": "005_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 676,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 37270,
+      "sha256": "b8be1ed9497857146e3a5a6180aca9b95f34298455c9b006977cd1b8afb759ea",
+      "orig_name": "005_1_thumb.jpg"
+    }
+  ]
+}

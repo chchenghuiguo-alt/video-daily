@@ -1,0 +1,54 @@
+{
+  "schema_version": 2,
+  "id": "001",
+  "date": "2026-12-11",
+  "title": "FLUX 背后的 Black Forest Labs 收购苏黎世机器人公司 mimic，成立 Black Forest Labs Robotics",
+  "summary": "做 FLUX 图像/视频模型的 Black Forest Labs（@bfl_ai）12 月 10 日 16:05（UTC+8）官宣收购全栈机器人公司 mimic robotics，mimic 改名为 Black Forest Labs Robotics，目标是把前沿 AI 研究和工厂里的机器人部署结合起来，并称 FLUX 的工作继续、机器人建立在同一基础上（官方 72 秒视频，约 13 万浏览）。官方博客说 mimic 2024 年由苏黎世联邦理工研究者创立，做“视频-动作模型”。@lukas_m_ziegler 等账号称这是欧洲最大的机器人初创收购（九位数美元），客户包括奥迪、宝马和 Arvato，宝马工厂任务成功率超过 99%（公司自报）。SiliconANGLE、GlobeNewswire 新闻稿也有报道。",
+  "category": "行业/并购",
+  "company": "Black Forest Labs、mimic robotics",
+  "source": "X：@bfl_ai（官方）；转述：@lukas_m_ziegler、@ScalingEurope；核对：bfl.ai 官方博客、GlobeNewswire、SiliconANGLE（2026-12-10）",
+  "source_url": "https://x.com/bfl_ai/status/2130936846410518746",
+  "published_at": "2026-12-10T16:05:09+08:00",
+  "collected_at": "2026-12-11T08:52:49+08:00",
+  "engagement": {
+    "likes": 1221,
+    "reposts": 128,
+    "replies": 87,
+    "views": 131751
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "交易金额未在官方原帖中披露，“九位数、欧洲最大机器人初创收购”来自转述账号",
+    "宝马任务成功率超 99% 是公司自报数据"
+  ],
+  "credit": "来源：X @bfl_ai",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 694,
+      "codec": "h264",
+      "fps": 25.0,
+      "has_audio": true,
+      "duration": 71.96,
+      "transcoded": true,
+      "bytes": 12117178,
+      "sha256": "c36b4f4c66f1a4891c1fa833a9d491909c1e73dfc09619472d3b3e93c1b9a4c3",
+      "orig_name": "001_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 772,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 85504,
+      "sha256": "5c133628d30b3c130528562d6d3269a33f1aaf79a0f309fc5fb7c7d9ecbb0dce",
+      "orig_name": "001_1_thumb.jpg"
+    }
+  ]
+}
