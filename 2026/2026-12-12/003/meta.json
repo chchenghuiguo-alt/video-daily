@@ -1,0 +1,54 @@
+{
+  "schema_version": 2,
+  "id": "003",
+  "date": "2026-12-12",
+  "title": "GPT-6.3 Astra 在机器人零样本测试 AA-Robotics 拿 96 分，创最高纪录",
+  "summary": "独立评测机构 Artificial Analysis（@ArtificialAnlys）12 月 12 日 08:13（UTC+8）发 45 秒视频：OpenAI 的 GPT-6.3 Astra 在其 AA-Robotics v0.1 零样本研究预览任务上得 96 分，是他们测过的最高分，比 GPT-6.2 Astra（79 分）高 17 分；GPT-6 Astra 发布以来 14 周，Astra 系列分数涨了 27 分，单个任务耗时从 32 分钟降到 22 分钟。",
+  "category": "具身智能/大模型评测",
+  "company": "OpenAI；Artificial Analysis",
+  "source": "X：@ArtificialAnlys（评测机构）",
+  "source_url": "https://x.com/ArtificialAnlys/status/2131542968603668871",
+  "published_at": "2026-12-12T08:13:40+08:00",
+  "collected_at": "2026-12-12T08:52:53+08:00",
+  "engagement": {
+    "likes": 276,
+    "reposts": 29,
+    "replies": 9,
+    "views": 13140
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "AA-Robotics 是 Artificial Analysis 自建的研究预览基准，任务设置和机器人平台本次未核对",
+    "OpenAI 官方对此成绩没有表态"
+  ],
+  "credit": "来源：X @ArtificialAnlys",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 1080,
+      "codec": "h264",
+      "fps": 60.0,
+      "has_audio": true,
+      "duration": 45.31,
+      "transcoded": true,
+      "bytes": 12266190,
+      "sha256": "ed4393151e083225924b597275733162a3bf438b6bc689f705d91298dbc03a9a",
+      "orig_name": "003_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1080,
+      "h": 1080,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 17991,
+      "sha256": "5b7121f2a29b94071533bc8a21667b6f85c212c03289d389483d380c1cbf4925",
+      "orig_name": "003_1_thumb.jpg"
+    }
+  ]
+}

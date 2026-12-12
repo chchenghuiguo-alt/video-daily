@@ -1,0 +1,54 @@
+{
+  "schema_version": 2,
+  "id": "001",
+  "date": "2026-12-12",
+  "title": "宇树开源机器人技能框架 Unitree RobotSkills：写一个 skill 就能让机器人多一项本事",
+  "summary": "宇树官方（@UnitreeRobotics）12 月 11 日 18:34（UTC+8）发 177 秒视频，宣布完全开源、持续更新的机器人技能框架 Unitree RobotSkills，称它支持 R1-A7-D 等机器人在开放、复杂的真实环境里全自主完成多种任务（约 2.8 万浏览、363 赞）。GitHub 仓库 unitreerobotics/unitree_robotskills 的介绍写的是：开箱即用，支持 G1-D、R1-D、R1-7a，背后接 GPT-6 Astra、Claude、DeepSeek、Qwen 等前沿大模型，不用采数据、不用训练，写一个 skill 就能加一个新任务。",
+  "category": "人形机器人/开源",
+  "company": "宇树 Unitree",
+  "source": "X：@UnitreeRobotics（官方）；核对：GitHub unitreerobotics/unitree_robotskills",
+  "source_url": "https://x.com/UnitreeRobotics/status/2131336838388515136",
+  "published_at": "2026-12-11T18:34:35+08:00",
+  "collected_at": "2026-12-12T08:52:53+08:00",
+  "engagement": {
+    "likes": 363,
+    "reposts": 53,
+    "replies": 40,
+    "views": 27589
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "视频里各任务的成功率、是否有剪辑或遥操作，官方没说明",
+    "支持机型以 GitHub 介绍为准（G1-D、R1-D、R1-7a），原帖只点名 R1-A7-D"
+  ],
+  "credit": "来源：X @UnitreeRobotics",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 608,
+      "codec": "h264",
+      "fps": 50.0,
+      "has_audio": true,
+      "duration": 177.21,
+      "transcoded": true,
+      "bytes": 35435773,
+      "sha256": "473f5c9e5f5141f7ccc25e59282ff14427619175f8bf9fee3b280c32d4bf33d4",
+      "orig_name": "001_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 676,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 130896,
+      "sha256": "696ae152e4d68b3bffecf2bb53471f249cda4e8e84f8b53f1c297ac03c5359c6",
+      "orig_name": "001_1_thumb.jpg"
+    }
+  ]
+}

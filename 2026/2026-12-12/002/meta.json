@@ -1,0 +1,55 @@
+{
+  "schema_version": 2,
+  "id": "002",
+  "date": "2026-12-12",
+  "title": "法国 Wandercraft 人形机器人 Calvin 连续干活两小时：搬 2 吨料箱，号称零失误",
+  "summary": "@roboindexio 12 月 12 日 00:55（UTC+8）转发 Wandercraft 放出的延时视频：从外骨骼起家的法国公司 Wandercraft 的工业人形机器人 Calvin 连续 120 分钟在推车和传送带之间搬料箱，累计约 2000 公斤，帖子称亚厘米级精度、成功率 100%、全程没有性能下降。Humanoids Daily、Interesting Engineering 等 12 月 10 日起已有报道，@Humanoid_News 也发了文字消息。",
+  "category": "人形机器人/工业",
+  "company": "Wandercraft",
+  "source": "X：@roboindexio（转发号）；文字：@Humanoid_News；核对：Humanoids Daily、Interesting Engineering（2026-12-10）",
+  "source_url": "https://x.com/roboindexio/status/2131432690196885517",
+  "published_at": "2026-12-12T00:55:28+08:00",
+  "collected_at": "2026-12-12T08:52:53+08:00",
+  "engagement": {
+    "likes": 6,
+    "reposts": 2,
+    "replies": 0,
+    "views": 298
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "“100% 成功率、零失误、亚厘米精度”是厂商说法，没有第三方测试",
+    "视频是延时剪辑，不是两小时原片",
+    "没找到 Wandercraft 官方 X 原帖，视频经转发号获得；12 月 10 日已有报道，稍早于 24 小时窗口，前几天未收"
+  ],
+  "credit": "来源：X @roboindexio",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 608,
+      "codec": "h264",
+      "fps": 25.0,
+      "has_audio": true,
+      "duration": 45.0,
+      "transcoded": true,
+      "bytes": 3828023,
+      "sha256": "8382eafa9dd5a759c2862ed0f1071b45c6a96a0768148b0f853bb6a3021b36ef",
+      "orig_name": "002_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 676,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 56745,
+      "sha256": "b7b7fa1783e0411a70a8098a5ae6a62d5ff86030c4975532708212413849a198",
+      "orig_name": "002_1_thumb.jpg"
+    }
+  ]
+}

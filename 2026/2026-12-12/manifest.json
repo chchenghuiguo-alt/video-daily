@@ -1,0 +1,70 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-12",
+  "timezone": "Asia/Singapore",
+  "episode": 1,
+  "status": "pending",
+  "selection": "unknown",
+  "items": [
+    {
+      "id": "001",
+      "title": "宇树开源机器人技能框架 Unitree RobotSkills：写一个 skill 就能让机器人多一项本事",
+      "selected": null,
+      "bytes": 35566669,
+      "has_video": true,
+      "duration": 177.21
+    },
+    {
+      "id": "002",
+      "title": "法国 Wandercraft 人形机器人 Calvin 连续干活两小时：搬 2 吨料箱，号称零失误",
+      "selected": null,
+      "bytes": 3884768,
+      "has_video": true,
+      "duration": 45.0
+    },
+    {
+      "id": "003",
+      "title": "GPT-6.3 Astra 在机器人零样本测试 AA-Robotics 拿 96 分，创最高纪录",
+      "selected": null,
+      "bytes": 12284181,
+      "has_video": true,
+      "duration": 45.31
+    },
+    {
+      "id": "004",
+      "title": "前英伟达研究员创业的 Reflection Robotics 发布 RM-1：普通夹爪装 CPU、内存、显卡，883 次操作只失败 2 次",
+      "selected": null,
+      "bytes": 7258418,
+      "has_video": true,
+      "duration": 61.25
+    },
+    {
+      "id": "005",
+      "title": "一句提示词让 Gemini 4 Argon 直接操控 xArm 机械臂：2 分钟夹起透明试管放进试管架",
+      "selected": null,
+      "bytes": 4523005,
+      "has_video": true,
+      "duration": 91.07
+    },
+    {
+      "id": "006",
+      "title": "RoboVerify：让 DeepSeek 自己生成、自己验证机器人动作，效果追平 GPT-6 Astra，成本低 10 倍",
+      "selected": null,
+      "bytes": 9545885,
+      "has_video": true,
+      "duration": 50.28
+    },
+    {
+      "id": "007",
+      "title": "白宫开机器人与自动化圆桌会，Agility CEO Peggy Johnson 到场",
+      "selected": null,
+      "bytes": 313929,
+      "has_video": false,
+      "duration": null
+    }
+  ],
+  "order": [],
+  "total_bytes": 73376855,
+  "updated_at": "2026-12-12T08:52:53+08:00",
+  "notes": "用户尚未选择条目：上传了当天收集的全部条目，selected=null，order 为空。"
+}
