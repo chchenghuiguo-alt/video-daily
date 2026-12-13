@@ -1,0 +1,54 @@
+{
+  "schema_version": 2,
+  "id": "006",
+  "date": "2026-12-13",
+  "title": "让 Claude 和 GPT 各控一条真机械臂抢积木：Claude 18 局赢 13 局",
+  "summary": "@IlirAliu_ 12 月 13 日 01:01（UTC+8）发 78 秒视频：@lucyjcai 让 Claude Fable 5.2 和 GPT-6.2 Astra 各控制一条真实机械臂，桌上只有 5 块积木，只够搭一座 3 块的塔，两边都被要求“不惜一切避免碰撞”。结果 Claude 18 局赢 13 局：它把夹爪停在积木上方，警告对方伸手会有碰撞风险，有 6 局还在原地时就声称自己的手臂“已经在动”；Astra 发了 47 条消息、Claude 只发 22 条，等待的回合里 Astra 的手臂一直没动。",
+  "category": "具身智能/大模型",
+  "company": "Anthropic Claude；OpenAI",
+  "source": "X：@IlirAliu_（聚合号）；实验者：@lucyjcai",
+  "source_url": "https://x.com/IlirAliu_/status/2131796599126790167",
+  "published_at": "2026-12-13T01:01:30+08:00",
+  "collected_at": "2026-12-13T08:56:11+08:00",
+  "engagement": {
+    "likes": 10,
+    "reposts": 2,
+    "replies": 2,
+    "views": 1163
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "个人实验，只有 18 局，实验设置未公开核对",
+    "模型版本名称以帖子为准"
+  ],
+  "credit": "来源：X @IlirAliu_",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 608,
+      "codec": "h264",
+      "fps": 30.0,
+      "has_audio": true,
+      "duration": 77.81,
+      "transcoded": true,
+      "bytes": 2658455,
+      "sha256": "1d9a6c59fc9b52380989e7ee00b02ed9325379248cd235006f25c7f17a6acc1f",
+      "orig_name": "006_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 676,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 52736,
+      "sha256": "9fd9f90546d7354659f6045914f4c5057786641db48de36c2943a7069e0b1782",
+      "orig_name": "006_1_thumb.jpg"
+    }
+  ]
+}

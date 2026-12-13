@@ -1,0 +1,53 @@
+{
+  "schema_version": 2,
+  "id": "004",
+  "date": "2026-12-13",
+  "title": "伯克利与亚马逊 FAR：机器人在真机上自己强化学习，接触类任务快了 2.64 倍",
+  "summary": "@IlirAliu_ 12 月 12 日 22:00（UTC+8）发 109 秒视频，介绍 UC 伯克利与亚马逊 FAR 的 @Cinnabar233、@fazalmittu_ 提出的 Semi-Privileged Critics：在真机上做强化学习，由视觉语言模型看每次执行，标出“手机已对准手机壳”这类里程碑，只把这些标注给评价网络（critic），不给策略本身。任务包括从薄卡套里抽信用卡、把手机装进手机壳、把盘子插进碗架、拧瓶盖；帖子称接触类任务速度提高 2.64 倍，洗碗架任务里基础策略在架子上方犹豫，强化学习后直接插入。",
+  "category": "具身智能/研究",
+  "company": "UC Berkeley；Amazon FAR",
+  "source": "X：@IlirAliu_（聚合号）；作者：@Cinnabar233、@fazalmittu_",
+  "source_url": "https://x.com/IlirAliu_/status/2131750980408451169",
+  "published_at": "2026-12-12T22:00:14+08:00",
+  "collected_at": "2026-12-13T08:56:11+08:00",
+  "engagement": {
+    "likes": 21,
+    "reposts": 5,
+    "replies": 3,
+    "views": 1612
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "“快 2.64 倍”是作者自报结果，论文本次未核对"
+  ],
+  "credit": "来源：X @IlirAliu_",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 608,
+      "codec": "h264",
+      "fps": 30.0,
+      "has_audio": true,
+      "duration": 108.8,
+      "transcoded": true,
+      "bytes": 15036496,
+      "sha256": "909bc76eca006562f380ac9ab044bcaf3d2e1b9a5c61a034d7ee3b2dc06578a3",
+      "orig_name": "004_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 676,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 57445,
+      "sha256": "f759b8c6e2b44d5a9c1f3693e1a2b6124ee768166119b739fa4a51d62cb7ebd2",
+      "orig_name": "004_1_thumb.jpg"
+    }
+  ]
+}

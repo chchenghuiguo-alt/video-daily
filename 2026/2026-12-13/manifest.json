@@ -1,0 +1,78 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-13",
+  "timezone": "Asia/Singapore",
+  "episode": 1,
+  "status": "pending",
+  "selection": "unknown",
+  "items": [
+    {
+      "id": "001",
+      "title": "传特斯拉 Optimus 本月下旬要把周产量拉到 2000–2500 台，目前约 1000 台/周",
+      "selected": null,
+      "bytes": 283469,
+      "has_video": false,
+      "duration": null
+    },
+    {
+      "id": "002",
+      "title": "机器人格斗联赛 REK 宣布 2027 年自研人形机器人 BR0（Battle Robot Zero）",
+      "selected": null,
+      "bytes": 867754,
+      "has_video": true,
+      "duration": 6.27
+    },
+    {
+      "id": "003",
+      "title": "同一台人形机器人、同样 30 秒：强化学习策略开了 5 个箱子，人工遥操作只开了 1 个",
+      "selected": null,
+      "bytes": 4717667,
+      "has_video": true,
+      "duration": 36.2
+    },
+    {
+      "id": "004",
+      "title": "伯克利与亚马逊 FAR：机器人在真机上自己强化学习，接触类任务快了 2.64 倍",
+      "selected": null,
+      "bytes": 15093941,
+      "has_video": true,
+      "duration": 108.8
+    },
+    {
+      "id": "005",
+      "title": "只靠一个摄像头，机器人不到 2 分钟自主探索并建图陌生公寓的 96%（仿真，代码开源）",
+      "selected": null,
+      "bytes": 5752839,
+      "has_video": true,
+      "duration": 28.33
+    },
+    {
+      "id": "006",
+      "title": "让 Claude 和 GPT 各控一条真机械臂抢积木：Claude 18 局赢 13 局",
+      "selected": null,
+      "bytes": 2711191,
+      "has_video": true,
+      "duration": 77.81
+    },
+    {
+      "id": "007",
+      "title": "深圳 XAIR 2026 大会亮相“全球首款可变形飞行人形机器人”：人形、四足切换，还能飞",
+      "selected": null,
+      "bytes": 2887872,
+      "has_video": true,
+      "duration": 44.97
+    },
+    {
+      "id": "008",
+      "title": "德国 Pink Robotics 八周造出人形机器人 P0：1.75 米、82 公斤，瞄准仓储，目标每小时 4 欧元",
+      "selected": null,
+      "bytes": 11074785,
+      "has_video": true,
+      "duration": 53.94
+    }
+  ],
+  "order": [],
+  "total_bytes": 43389518,
+  "updated_at": "2026-12-13T08:56:11+08:00",
+  "notes": "用户尚未选择条目：上传了当天收集的全部条目，selected=null，order 为空。"
+}

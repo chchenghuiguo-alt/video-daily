@@ -1,0 +1,54 @@
+{
+  "schema_version": 2,
+  "id": "003",
+  "date": "2026-12-13",
+  "title": "同一台人形机器人、同样 30 秒：强化学习策略开了 5 个箱子，人工遥操作只开了 1 个",
+  "summary": "聚合号 @IlirAliu_ 12 月 12 日 15:00（UTC+8）发 36 秒并排对比视频，来自 Flexion（@FlexionAI）CTO David Hoeller（@HoellerDavid）：同一台人形机器人、同样 30 秒，强化学习训练出的策略直接找准纸箱缝、把两片盖子拉开，开了 5 个箱子；人工遥操作的机器人犹豫、试探，只开了 1 个。帖子认为，大多数人形团队还靠遥操作采集训练数据，而学出来的策略超过“老师”才是关键。",
+  "category": "人形机器人/强化学习",
+  "company": "Flexion",
+  "source": "X：@IlirAliu_（聚合号）；原始：Flexion CTO @HoellerDavid",
+  "source_url": "https://x.com/IlirAliu_/status/2131645372976029915",
+  "published_at": "2026-12-12T15:00:35+08:00",
+  "collected_at": "2026-12-13T08:56:11+08:00",
+  "engagement": {
+    "likes": 67,
+    "reposts": 10,
+    "replies": 15,
+    "views": 4253
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "5:1 只是一段对比片段，没有多次试验统计",
+    "原始帖子发布时间未单独核对，可能早于 24 小时窗口"
+  ],
+  "credit": "来源：X @IlirAliu_",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 608,
+      "codec": "h264",
+      "fps": 25.0,
+      "has_audio": true,
+      "duration": 36.2,
+      "transcoded": true,
+      "bytes": 4647269,
+      "sha256": "9bd7e31c6f0ee16b70415e4fd9140d1a3988789de00fd93f84bab2d2f8ec7d13",
+      "orig_name": "003_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 676,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 70398,
+      "sha256": "6795c6943116d5fea0c030f2c446fd8c061df8506e35c1aa15a5f6414f437d5f",
+      "orig_name": "003_1_thumb.jpg"
+    }
+  ]
+}

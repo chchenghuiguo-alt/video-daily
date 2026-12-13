@@ -1,0 +1,55 @@
+{
+  "schema_version": 2,
+  "id": "002",
+  "date": "2026-12-13",
+  "title": "机器人格斗联赛 REK 宣布 2027 年自研人形机器人 BR0（Battle Robot Zero）",
+  "summary": "人形机器人格斗赛事公司 REK 官方（@REK）12 月 13 日 08:21（UTC+8）发 6 秒预告片：“2026 年我们是全世界最火的运动，2027 年我们要造自己的机器人”，正式公布 BR0™（Battle Robot Zero），并配美国国旗。聚合号 @AtomsNotBits 称这是美国人形机器人赛道的又一个新玩家，计划 2027 年造出。此前 REK 的比赛多用中国厂商的人形机器人。",
+  "category": "人形机器人/赛事",
+  "company": "REK",
+  "source": "X：@REK（官方）；补充：@AtomsNotBits、Humanoids Daily 对 REK 的报道",
+  "source_url": "https://x.com/REK/status/2131907331848036772",
+  "published_at": "2026-12-13T08:21:31+08:00",
+  "collected_at": "2026-12-13T08:56:11+08:00",
+  "engagement": {
+    "likes": 20,
+    "reposts": 5,
+    "replies": 6,
+    "views": 837
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "预告片只有 6 秒，没有展示真机，参数、量产时间都没公布",
+    "“世界最火运动”是 REK 自我宣传",
+    "“此前比赛多用中国厂商机器人”依据 Humanoids Daily 的报道，本次只核对了标题"
+  ],
+  "credit": "来源：X @REK",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 608,
+      "codec": "h264",
+      "fps": 24.0,
+      "has_audio": true,
+      "duration": 6.27,
+      "transcoded": true,
+      "bytes": 832696,
+      "sha256": "c96c11e8fc4e0aa86da5e141e71ab6fd47f9e5feab154083c4eaa69fe042db27",
+      "orig_name": "002_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 676,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 35058,
+      "sha256": "92b2c6a575e59896ba0ba05eff2f508a3e683906e0c6bfc285afabd22370000b",
+      "orig_name": "002_1_thumb.jpg"
+    }
+  ]
+}
