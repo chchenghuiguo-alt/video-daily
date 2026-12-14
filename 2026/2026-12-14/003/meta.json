@@ -1,0 +1,54 @@
+{
+  "schema_version": 2,
+  "id": "003",
+  "date": "2026-12-14",
+  "title": "前沿大模型上真机比拼：1000 多次实测，桌面机械臂上差距 14 分，换到人形机器人差距扩大约 4 倍",
+  "summary": "@IlirAliu_ 12 月 13 日 18:00（UTC+8）发 149 秒视频：Current Robotics（@Curr_Robotics）在 4 种机器人本体、18 项任务上做了 1000 多次打分的真机实验，比较前沿 AI 模型控制机器人的能力。各模型平均进度分的差距：桌面机械臂上是 14 分，灵巧手上是 33 分，到人形机器人上扩大到约 4 倍。另一媒体号 @clankrmedia 转述：人形机器人任务是把毛巾放进洗衣机，按该公司自己的统计，GPT-6.3 Astra 在四种本体上都排第一，人形任务上 Astra 89 分、Gemini 4 Neon 36 分、Claude Fable 29 分。",
+  "category": "具身智能/模型评测",
+  "company": "Current Robotics",
+  "source": "X：@IlirAliu_（聚合号）；补充：@clankrmedia；评测方：@Curr_Robotics",
+  "source_url": "https://x.com/IlirAliu_/status/2132053064806707246",
+  "published_at": "2026-12-13T18:00:36+08:00",
+  "collected_at": "2026-12-14T08:58:49+08:00",
+  "engagement": {
+    "likes": 23,
+    "reposts": 3,
+    "replies": 12,
+    "views": 2133
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "分数为 Current Robotics 自己统计，评测方法未独立核实",
+    "@IlirAliu_ 原帖被截断，人形机器人上的具体差距分数没看到，只写“约 4 倍”"
+  ],
+  "credit": "来源：X @IlirAliu_",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 608,
+      "codec": "h264",
+      "fps": 30.0,
+      "has_audio": false,
+      "duration": 148.77,
+      "transcoded": true,
+      "bytes": 10925066,
+      "sha256": "57c78a8629e0c878a1a101dd0cdd6ba88a90d53fde31d5d0b34d68d1fe4bda88",
+      "orig_name": "003_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 676,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 90868,
+      "sha256": "bb98a43996509e45e73357867ededa1dc143967db443e96c90ac1cfa27f5eb51",
+      "orig_name": "003_1_thumb.jpg"
+    }
+  ]
+}

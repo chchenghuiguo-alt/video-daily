@@ -1,0 +1,62 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-14",
+  "timezone": "Asia/Singapore",
+  "episode": 1,
+  "status": "pending",
+  "selection": "unknown",
+  "items": [
+    {
+      "id": "001",
+      "title": "优必选官方发 Walker S3 救援演练视频：人形机器人和救援人员并肩钻洞、送物资、协助撤离",
+      "selected": null,
+      "bytes": 15474642,
+      "has_video": true,
+      "duration": 86.82
+    },
+    {
+      "id": "002",
+      "title": "NIST 在 IEEE Humanoids 2026 办“人形机器人移动操作挑战赛”，想做 DARPA 机器人挑战赛的现代版",
+      "selected": null,
+      "bytes": 93703168,
+      "has_video": true,
+      "duration": 385.22
+    },
+    {
+      "id": "003",
+      "title": "前沿大模型上真机比拼：1000 多次实测，桌面机械臂上差距 14 分，换到人形机器人差距扩大约 4 倍",
+      "selected": null,
+      "bytes": 11015934,
+      "has_video": true,
+      "duration": 148.77
+    },
+    {
+      "id": "004",
+      "title": "巴西医院试用人形机器人：在急诊中心给病人送餐、挥手打招呼",
+      "selected": null,
+      "bytes": 8443164,
+      "has_video": true,
+      "duration": 45.95
+    },
+    {
+      "id": "005",
+      "title": "EPFL 机器人手能从机械臂上“脱身”，用手指当腿爬走",
+      "selected": null,
+      "bytes": 20313115,
+      "has_video": true,
+      "duration": 102.29
+    },
+    {
+      "id": "006",
+      "title": "云深处发布灭火机器狗 Pulse，用于高危火场",
+      "selected": null,
+      "bytes": 3570229,
+      "has_video": true,
+      "duration": 14.66
+    }
+  ],
+  "order": [],
+  "total_bytes": 152520252,
+  "updated_at": "2026-12-14T08:58:49+08:00",
+  "notes": "用户尚未选择条目：上传了当天收集的全部条目，selected=null，order 为空。"
+}

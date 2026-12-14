@@ -1,0 +1,54 @@
+{
+  "schema_version": 2,
+  "id": "006",
+  "date": "2026-12-14",
+  "title": "云深处发布灭火机器狗 Pulse，用于高危火场",
+  "summary": "@Ronald_vanLoon 12 月 13 日 13:13（UTC+8）转发 15 秒视频（约 1 万浏览），标题称杭州云深处科技（DeepRobotics）推出 Pulse 灭火机器狗，面向高危环境的消防作业；视频转自 @XueJia24682。",
+  "category": "四足机器人/消防",
+  "company": "云深处 DeepRobotics",
+  "source": "X：@Ronald_vanLoon（转发号）；视频来自 @XueJia24682",
+  "source_url": "https://x.com/Ronald_vanLoon/status/2131980702912503822",
+  "published_at": "2026-12-13T13:13:04+08:00",
+  "collected_at": "2026-12-14T08:58:49+08:00",
+  "engagement": {
+    "likes": 41,
+    "reposts": 10,
+    "replies": 2,
+    "views": 10085
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "帖子只有标题，没有参数和发布日期，“发布”时间未核实",
+    "未在云深处官方渠道核对，搬运号发布"
+  ],
+  "credit": "来源：X @Ronald_vanLoon",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 608,
+      "codec": "h264",
+      "fps": 30.0,
+      "has_audio": true,
+      "duration": 14.66,
+      "transcoded": true,
+      "bytes": 3450755,
+      "sha256": "ecc83c70be5e2cf05c9f5b7e800bf270576e1434bd10f46cc11d9852511a89a6",
+      "orig_name": "006_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 676,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 119474,
+      "sha256": "8d060cb6bd1f01fc65615cd17ec111b837c6ba321221b1b1176dcb074f5a6973",
+      "orig_name": "006_1_thumb.jpg"
+    }
+  ]
+}

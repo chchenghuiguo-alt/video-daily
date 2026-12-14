@@ -1,0 +1,55 @@
+{
+  "schema_version": 2,
+  "id": "001",
+  "date": "2026-12-14",
+  "title": "优必选官方发 Walker S3 救援演练视频：人形机器人和救援人员并肩钻洞、送物资、协助撤离",
+  "summary": "优必选官方（@UBTECHRobotics）12 月 13 日 21:05（UTC+8）发 87 秒视频：“从工厂车间到救援演练”，Walker S3 与人类救援人员并肩工作。官方特意说明这“不是实际部署，而是能力测试”，目的是检验人形机器人能否在复杂、高风险环境里跟上人的节奏（约 1.2 万浏览、166 赞）。机器人媒体号 @CyberRobooo 同日转发的 57 秒版本写到的场景包括：钻进洞穴、运送物资、紧急疏散、与救援队协作和同步信息数据。",
+  "category": "人形机器人/应急救援",
+  "company": "优必选 UBTECH",
+  "source": "X：@UBTECHRobotics（官方）；补充：@CyberRobooo",
+  "source_url": "https://x.com/UBTECHRobotics/status/2132099713671606544",
+  "published_at": "2026-12-13T21:05:58+08:00",
+  "collected_at": "2026-12-14T08:58:49+08:00",
+  "engagement": {
+    "likes": 166,
+    "reposts": 48,
+    "replies": 23,
+    "views": 12277
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "官方明确是能力测试，不是真实救援部署",
+    "画面可能与 11 月 26 日 Walker S3 发布时的救援障碍赛视频部分重复（Walker S3 发布已在 11-27 收过）",
+    "具体演练地点、时间、参与的救援单位帖子没写"
+  ],
+  "credit": "来源：X @UBTECHRobotics",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 608,
+      "codec": "h264",
+      "fps": 30.0,
+      "has_audio": true,
+      "duration": 86.82,
+      "transcoded": true,
+      "bytes": 15390015,
+      "sha256": "76aa20cb09dd8430b6594cbf4709e7db7d526d3509fd495d4774806b6db06607",
+      "orig_name": "001_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 676,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 84627,
+      "sha256": "89d66a8869d5ea3eeef65371070548f4e9e018a0d538a4766b308cc8a166a78d",
+      "orig_name": "001_1_thumb.jpg"
+    }
+  ]
+}

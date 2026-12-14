@@ -1,0 +1,53 @@
+{
+  "schema_version": 2,
+  "id": "005",
+  "date": "2026-12-14",
+  "title": "EPFL 机器人手能从机械臂上“脱身”，用手指当腿爬走",
+  "summary": "@IlirAliu_ 12 月 13 日 15:00（UTC+8）发 102 秒视频：瑞士洛桑联邦理工（EPFL）Aude Billard 实验室做了一只能和机械臂分离的机器人手。手指可以反向弯曲，所以正反两面都能抓握；同一组手指既用来抓东西，也能撑着手在地上爬行——它从机械臂上脱离，爬过去完成任务。",
+  "category": "机器人/研究",
+  "company": "EPFL",
+  "source": "X：@IlirAliu_（聚合号）；研究方：EPFL Aude Billard 实验室",
+  "source_url": "https://x.com/IlirAliu_/status/2132007749366005928",
+  "published_at": "2026-12-13T15:00:32+08:00",
+  "collected_at": "2026-12-14T08:58:49+08:00",
+  "engagement": {
+    "likes": 31,
+    "reposts": 6,
+    "replies": 7,
+    "views": 2899
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "原帖被截断，研究发表时间和论文出处未核对，可能不是本周新成果"
+  ],
+  "credit": "来源：X @IlirAliu_",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 608,
+      "codec": "h264",
+      "fps": 60.0,
+      "has_audio": true,
+      "duration": 102.29,
+      "transcoded": true,
+      "bytes": 20193196,
+      "sha256": "50317bbf6ef27ed5fe707ea6d721759447917cafbf5684c86a75cbccb99bc32b",
+      "orig_name": "005_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 676,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 119919,
+      "sha256": "3a0dd3a51a7c8746fdccaac99927460d812d6443e710815ae7d68bdd53e4e0e0",
+      "orig_name": "005_1_thumb.jpg"
+    }
+  ]
+}

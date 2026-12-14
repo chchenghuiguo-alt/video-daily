@@ -1,0 +1,55 @@
+{
+  "schema_version": 2,
+  "id": "002",
+  "date": "2026-12-14",
+  "title": "NIST 在 IEEE Humanoids 2026 办“人形机器人移动操作挑战赛”，想做 DARPA 机器人挑战赛的现代版",
+  "summary": "聚合号 @TheHumanoidHub 12 月 13 日 09:46（UTC+8）发 6 分 25 秒视频：美国国家标准与技术研究院（NIST）和 Ultimate Bots 上周在 IEEE Humanoids 2026 大会上举办了“移动操作挑战赛”（Loco-Manipulation Challenge），定位是 DARPA 机器人挑战赛的现代继任者；视频里博主在一次挑战尝试期间采访了 Ultimate Bots（@UFBots）联合创始人兼 CEO Xenia Bulatov。背景：The Robot Report 此前报道，NIST 提出了自 2015 年 DARPA 机器人挑战赛以来第一套人形机器人标准化性能基准，用一组占地小的行走和操作任务衡量商用人形机器人的最低能力。",
+  "category": "人形机器人/评测标准",
+  "company": "NIST；Ultimate Bots",
+  "source": "X：@TheHumanoidHub（聚合号，现场采访）；背景：The Robot Report《NIST proposes a baseline performance benchmark for humanoid robots》、IEEE Humanoids 2026 官网竞赛页",
+  "source_url": "https://x.com/TheHumanoidHub/status/2131928601973182838",
+  "published_at": "2026-12-13T09:46:02+08:00",
+  "collected_at": "2026-12-14T08:58:49+08:00",
+  "engagement": {
+    "likes": 52,
+    "reposts": 9,
+    "replies": 13,
+    "views": 5869
+  },
+  "selected": null,
+  "verify_status": "unverified",
+  "verification": [
+    "比赛成绩、参赛队伍帖子没写",
+    "“DARPA 挑战赛现代继任者”是主办方定位",
+    "原片为 4K，为控制体积下载的是 720p 版本"
+  ],
+  "credit": "来源：X @TheHumanoidHub",
+  "license_note": "素材版权归原作者；剪辑时须在画面标注来源，非官方/搬运素材有版权风险",
+  "media": [
+    {
+      "file": "videos/01.mp4",
+      "type": "video",
+      "w": 1080,
+      "h": 608,
+      "codec": "h264",
+      "fps": 24.0,
+      "has_audio": true,
+      "duration": 385.22,
+      "transcoded": true,
+      "bytes": 93595474,
+      "sha256": "a5109551b250d0d8b441dc140b201d17dfd7600f1641f87915552706b31f0f53",
+      "orig_name": "002_1.mp4"
+    },
+    {
+      "file": "images/01.jpg",
+      "type": "image",
+      "w": 1200,
+      "h": 676,
+      "duration": null,
+      "transcoded": true,
+      "bytes": 107694,
+      "sha256": "391f4885e73c6a409a54913fecbb9b86b758b56538b106dc886f152215c820f8",
+      "orig_name": "002_1_thumb.jpg"
+    }
+  ]
+}
